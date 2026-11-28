@@ -7,12 +7,12 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 15:10:40 PT** |
-| Balance, by the desk's own count after costs | **$29.68** (started at $100.00) |
-| Cash | $16.37 |
-| Open paper trades | 1 of 4 allowed |
-| Coins waiting for a dip | 7 |
-| Rows in the ledger | 97 (48 closed trades) |
+| Last read of the market | **Nov 28, 15:26:18 PT** |
+| Balance, by the desk's own count after costs | **$28.63** (started at $100.00) |
+| Cash | $6.37 |
+| Open paper trades | 2 of 4 allowed |
+| Coins waiting for a dip | 6 |
+| Rows in the ledger | 98 (48 closed trades) |
 
 **Score:** 48 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
@@ -22,12 +22,14 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00688 | $13.31 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00716 | $13.87 |
+| STEADY | Nov 28, 15:16:00 PT | $10.00 | $0.000218 | $0.000188 | $8.39 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 98 | Nov 28, 15:16:00 PT | STEADY | dip buy | $0.000218 | -$10.00 |  |
 | 97 | Nov 28, 14:48:00 PT | MoonBoy | stop | $0.000823 | +$7.18 | -$2.82 |
 | 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
 | 95 | Nov 28, 13:19:00 PT | JIMMY | trail | $0.000604 | +$10.36 | +$0.36 |
@@ -37,7 +39,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 91 | Nov 28, 07:26:00 PT | Split | dip buy | $0.000178 | -$10.00 |  |
 | 90 | Nov 28, 07:26:00 PT | Snowball | stop | $0.000222 | +$7.27 | -$2.73 |
 | 89 | Nov 28, 05:46:00 PT | Snowball | dip buy | $0.000297 | -$10.00 |  |
-| 88 | Nov 28, 05:14:00 PT | WASTED | stop | $0.000670 | +$7.26 | -$2.74 |
 
 <!-- END OF STATUS -->
 
