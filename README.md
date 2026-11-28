@@ -7,11 +7,11 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 13:19:16 PT** |
-| Balance, by the desk's own count after costs | **$30.49** (started at $100.00) |
+| Last read of the market | **Nov 28, 13:31:18 PT** |
+| Balance, by the desk's own count after costs | **$29.95** (started at $100.00) |
 | Cash | $9.19 |
 | Open paper trades | 2 of 4 allowed |
-| Coins waiting for a dip | 1 |
+| Coins waiting for a dip | 0 |
 | Rows in the ledger | 96 (47 closed trades) |
 
 **Score:** 47 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
@@ -22,8 +22,8 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00599 | $11.59 |
-| MoonBoy | Nov 28, 13:19:00 PT | $10.00 | $0.00111 | $0.00111 | $9.70 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00601 | $11.63 |
+| MoonBoy | Nov 28, 13:19:00 PT | $10.00 | $0.00111 | $0.00105 | $9.13 |
 
 ### Last 10 rows of the ledger
 
