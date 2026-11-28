@@ -7,14 +7,14 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 08:22:17 PT** |
-| Balance, by the desk's own count after costs | **$35.61** (started at $100.00) |
-| Cash | $4.43 |
+| Last read of the market | **Nov 28, 08:38:19 PT** |
+| Balance, by the desk's own count after costs | **$34.48** (started at $100.00) |
+| Cash | $1.61 |
 | Open paper trades | 3 of 4 allowed |
-| Coins waiting for a dip | 5 |
-| Rows in the ledger | 91 (44 closed trades) |
+| Coins waiting for a dip | 4 |
+| Rows in the ledger | 93 (45 closed trades) |
 
-**Score:** 44 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 45 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
@@ -22,14 +22,16 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00572 | $11.06 |
-| JIMMY | Nov 26, 16:02:00 PT | $10.00 | $0.000566 | $0.000664 | $11.39 |
-| Split | Nov 28, 07:26:00 PT | $10.00 | $0.000178 | $0.000160 | $8.72 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00570 | $11.03 |
+| JIMMY | Nov 26, 16:02:00 PT | $10.00 | $0.000566 | $0.000755 | $12.95 |
+| FIONA | Nov 28, 08:29:00 PT | $10.00 | $0.00121 | $0.00111 | $8.88 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 93 | Nov 28, 08:29:00 PT | FIONA | dip buy | $0.00121 | -$10.00 |  |
+| 92 | Nov 28, 08:29:00 PT | Split | stop | $0.000132 | +$7.18 | -$2.82 |
 | 91 | Nov 28, 07:26:00 PT | Split | dip buy | $0.000178 | -$10.00 |  |
 | 90 | Nov 28, 07:26:00 PT | Snowball | stop | $0.000222 | +$7.27 | -$2.73 |
 | 89 | Nov 28, 05:46:00 PT | Snowball | dip buy | $0.000297 | -$10.00 |  |
@@ -38,8 +40,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 86 | Nov 26, 16:02:00 PT | JIMMY | dip buy | $0.000566 | -$10.00 |  |
 | 85 | Nov 26, 16:02:00 PT | Zero | trail | $0.0000992 | +$9.60 | -$0.40 |
 | 84 | Nov 26, 11:33:00 PT | Zero | dip buy | $0.000100 | -$10.00 |  |
-| 83 | Nov 26, 11:33:00 PT | PAIR | stop | $0.000134 | +$6.90 | -$3.10 |
-| 82 | Nov 26, 11:03:00 PT | PAIR | dip buy | $0.000189 | -$10.00 |  |
 
 <!-- END OF STATUS -->
 
