@@ -7,14 +7,14 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 15:26:18 PT** |
-| Balance, by the desk's own count after costs | **$28.63** (started at $100.00) |
-| Cash | $6.37 |
-| Open paper trades | 2 of 4 allowed |
-| Coins waiting for a dip | 6 |
-| Rows in the ledger | 98 (48 closed trades) |
+| Last read of the market | **Nov 28, 15:42:29 PT** |
+| Balance, by the desk's own count after costs | **$21.98** (started at $100.00) |
+| Cash | $8.66 |
+| Open paper trades | 1 of 4 allowed |
+| Coins waiting for a dip | 5 |
+| Rows in the ledger | 101 (50 closed trades) |
 
-**Score:** 48 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 50 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
@@ -22,13 +22,15 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00716 | $13.87 |
-| STEADY | Nov 28, 15:16:00 PT | $10.00 | $0.000218 | $0.000188 | $8.39 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00688 | $13.33 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 101 | Nov 28, 15:40:00 PT | BITCOINU | stop | $0.000125 | +$5.03 | -$4.97 |
+| 100 | Nov 28, 15:38:00 PT | BITCOINU | dip buy | $0.000242 | -$10.00 |  |
+| 99 | Nov 28, 15:38:00 PT | STEADY | stop | $0.000163 | +$7.26 | -$2.74 |
 | 98 | Nov 28, 15:16:00 PT | STEADY | dip buy | $0.000218 | -$10.00 |  |
 | 97 | Nov 28, 14:48:00 PT | MoonBoy | stop | $0.000823 | +$7.18 | -$2.82 |
 | 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
@@ -36,9 +38,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 94 | Nov 28, 10:32:00 PT | FIONA | stop | $0.000904 | +$7.22 | -$2.78 |
 | 93 | Nov 28, 08:29:00 PT | FIONA | dip buy | $0.00121 | -$10.00 |  |
 | 92 | Nov 28, 08:29:00 PT | Split | stop | $0.000132 | +$7.18 | -$2.82 |
-| 91 | Nov 28, 07:26:00 PT | Split | dip buy | $0.000178 | -$10.00 |  |
-| 90 | Nov 28, 07:26:00 PT | Snowball | stop | $0.000222 | +$7.27 | -$2.73 |
-| 89 | Nov 28, 05:46:00 PT | Snowball | dip buy | $0.000297 | -$10.00 |  |
 
 <!-- END OF STATUS -->
 
