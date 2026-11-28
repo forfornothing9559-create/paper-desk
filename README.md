@@ -7,8 +7,8 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 10:39:15 PT** |
-| Balance, by the desk's own count after costs | **$34.62** (started at $100.00) |
+| Last read of the market | **Nov 28, 10:53:22 PT** |
+| Balance, by the desk's own count after costs | **$33.92** (started at $100.00) |
 | Cash | $8.83 |
 | Open paper trades | 2 of 4 allowed |
 | Coins waiting for a dip | 3 |
@@ -22,8 +22,8 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00576 | $11.14 |
-| JIMMY | Nov 26, 16:02:00 PT | $10.00 | $0.000566 | $0.000854 | $14.64 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00585 | $11.32 |
+| JIMMY | Nov 26, 16:02:00 PT | $10.00 | $0.000566 | $0.000803 | $13.77 |
 
 ### Last 10 rows of the ledger
 
