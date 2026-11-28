@@ -7,14 +7,14 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 14:43:15 PT** |
-| Balance, by the desk's own count after costs | **$29.96** (started at $100.00) |
-| Cash | $9.19 |
-| Open paper trades | 2 of 4 allowed |
-| Coins waiting for a dip | 0 |
-| Rows in the ledger | 96 (47 closed trades) |
+| Last read of the market | **Nov 28, 14:55:17 PT** |
+| Balance, by the desk's own count after costs | **$29.57** (started at $100.00) |
+| Cash | $16.37 |
+| Open paper trades | 1 of 4 allowed |
+| Coins waiting for a dip | 7 |
+| Rows in the ledger | 97 (48 closed trades) |
 
-**Score:** 47 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 48 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
@@ -22,13 +22,13 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00669 | $12.96 |
-| MoonBoy | Nov 28, 13:19:00 PT | $10.00 | $0.00111 | $0.000896 | $7.81 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00682 | $13.20 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 97 | Nov 28, 14:48:00 PT | MoonBoy | stop | $0.000823 | +$7.18 | -$2.82 |
 | 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
 | 95 | Nov 28, 13:19:00 PT | JIMMY | trail | $0.000604 | +$10.36 | +$0.36 |
 | 94 | Nov 28, 10:32:00 PT | FIONA | stop | $0.000904 | +$7.22 | -$2.78 |
@@ -38,7 +38,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 90 | Nov 28, 07:26:00 PT | Snowball | stop | $0.000222 | +$7.27 | -$2.73 |
 | 89 | Nov 28, 05:46:00 PT | Snowball | dip buy | $0.000297 | -$10.00 |  |
 | 88 | Nov 28, 05:14:00 PT | WASTED | stop | $0.000670 | +$7.26 | -$2.74 |
-| 87 | Nov 27, 01:58:00 PT | Rings | trail | $0.00162 | +$8.64 | -$1.36 |
 
 <!-- END OF STATUS -->
 
