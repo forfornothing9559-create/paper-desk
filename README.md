@@ -7,14 +7,14 @@
 
 | | |
 |---|---|
-| Last read of the market | **Nov 28, 13:07:18 PT** |
-| Balance, by the desk's own count after costs | **$31.40** (started at $100.00) |
-| Cash | $8.83 |
+| Last read of the market | **Nov 28, 13:19:16 PT** |
+| Balance, by the desk's own count after costs | **$30.49** (started at $100.00) |
+| Cash | $9.19 |
 | Open paper trades | 2 of 4 allowed |
-| Coins waiting for a dip | 2 |
-| Rows in the ledger | 94 (46 closed trades) |
+| Coins waiting for a dip | 1 |
+| Rows in the ledger | 96 (47 closed trades) |
 
-**Score:** 46 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 47 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
@@ -22,13 +22,15 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00594 | $11.50 |
-| JIMMY | Nov 26, 16:02:00 PT | $10.00 | $0.000566 | $0.000645 | $11.07 |
+| mihao | Nov 24, 07:28:00 PT | $10.00 | $0.00501 | $0.00599 | $11.59 |
+| MoonBoy | Nov 28, 13:19:00 PT | $10.00 | $0.00111 | $0.00111 | $9.70 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
+| 95 | Nov 28, 13:19:00 PT | JIMMY | trail | $0.000604 | +$10.36 | +$0.36 |
 | 94 | Nov 28, 10:32:00 PT | FIONA | stop | $0.000904 | +$7.22 | -$2.78 |
 | 93 | Nov 28, 08:29:00 PT | FIONA | dip buy | $0.00121 | -$10.00 |  |
 | 92 | Nov 28, 08:29:00 PT | Split | stop | $0.000132 | +$7.18 | -$2.82 |
@@ -37,8 +39,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 89 | Nov 28, 05:46:00 PT | Snowball | dip buy | $0.000297 | -$10.00 |  |
 | 88 | Nov 28, 05:14:00 PT | WASTED | stop | $0.000670 | +$7.26 | -$2.74 |
 | 87 | Nov 27, 01:58:00 PT | Rings | trail | $0.00162 | +$8.64 | -$1.36 |
-| 86 | Nov 26, 16:02:00 PT | JIMMY | dip buy | $0.000566 | -$10.00 |  |
-| 85 | Nov 26, 16:02:00 PT | Zero | trail | $0.0000992 | +$9.60 | -$0.40 |
 
 <!-- END OF STATUS -->
 
