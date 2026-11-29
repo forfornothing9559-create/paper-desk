@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005836220130202143,
-   "marketCap": 5478242.13738663,
-   "liquidity": 307777.0577,
+   "lastPrice": 0.005865052776572063,
+   "marketCap": 5517830.09811073,
+   "liquidity": 308462.4455,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.0008766333889076713,
+   "lastPrice": 0.0008394887795110568,
    "score": 75,
    "queuedAt": 1795906517214,
-   "marketCap": 856360.55423964,
-   "liquidity": 97609.0257,
+   "marketCap": 820074.943064468,
+   "liquidity": 94898.7952,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1795979353548,
+   "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
+   "pool": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
+   "symbol": "Artcoin",
+   "name": "Artcoin",
+   "marketCap": 124449.056778389,
+   "liquidity": 30730.6237,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013203885015747023,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1795979353548-HnRPNw-risk: block",
+   "pacific": "Nov 29, 11:09:13 PT"
+  },
   {
    "at": 1795978636639,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
@@ -3222,22 +3238,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1795918098281-HAP9Fc-risk: block",
    "pacific": "Nov 28, 18:08:18 PT"
-  },
-  {
-   "at": 1795918098281,
-   "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-   "pool": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-   "symbol": "Artcoin",
-   "name": "Artcoin",
-   "marketCap": 149453.613541869,
-   "liquidity": 31972.6226,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00016158666825222823,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1795918098281-HnRPNw-risk: block",
-   "pacific": "Nov 28, 18:08:18 PT"
   }
  ],
  "trades": [
@@ -4649,7 +4649,7 @@
   "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": "scanner: liquidity",
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": "scanner: market cap",
   "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump": "drop:score",
-  "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": "analyst: score",
+  "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": "risk:Cash is under the $10 ticket.",
   "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": "analyst: score",
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": "risk:Cash is under the $10 ticket.",
   "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": "scanner: market cap",
@@ -4680,5 +4680,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1795978636639
+ "lastScanAt": 1795979353548
 }
