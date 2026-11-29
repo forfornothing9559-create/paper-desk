@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.006063627722214161,
-   "marketCap": 5715505.1398736,
-   "liquidity": 308556.1147,
+   "lastPrice": 0.006022439164091403,
+   "marketCap": 5665900.35712334,
+   "liquidity": 306220.6502,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.0010257363396902585,
-   "score": 77,
+   "lastPrice": 0.0010225726543856859,
+   "score": 86,
    "queuedAt": 1795906517214,
-   "marketCap": 1001440.6445707,
-   "liquidity": 104685.5778,
+   "marketCap": 998924.85937429,
+   "liquidity": 104513.719,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1795944738875,
+   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+   "pool": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
+   "symbol": "nelson",
+   "name": "nelson",
+   "marketCap": 85096.8412699999,
+   "liquidity": 22245.1531,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008509684126881303,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1795944738875-ChMSoi-risk: block",
+   "pacific": "Nov 29, 01:32:18 PT"
+  },
   {
    "at": 1795944021584,
    "mint": "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump",
@@ -3222,22 +3238,6 @@
    "why": "Score 52, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1795880067390-9TKbd3-analyst: score",
    "pacific": "Nov 28, 07:34:27 PT"
-  },
-  {
-   "at": 1795879560000,
-   "mint": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
-   "pool": "7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
-   "symbol": "Split",
-   "name": "Split",
-   "marketCap": 162262.966930819,
-   "liquidity": 36347.0231,
-   "rule": "executor: paper buy",
-   "side": "buy",
-   "paperSize": 10,
-   "paperPrice": 0.00017793492958646773,
-   "why": "PAPER ONLY. All five gates said yes and price is 15% under the high on the deepest pool. Fill is $0.000178 in pool 7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD, not a lower print from a smaller pool. 1.5% buy cost is taken. A later sell takes another 1.5%. No order sent. Ticket stays $10.",
-   "id": "1795879560000-HAP9Fc-executor: paper buy",
-   "pacific": "Nov 28, 07:26:00 PT"
   }
  ],
  "trades": [
@@ -4653,7 +4653,7 @@
   "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": "analyst: score",
   "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": "risk:Cash is under the $10 ticket.",
   "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": "scanner: market cap",
-  "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": "analyst: score",
+  "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": "risk:Cash is under the $10 ticket.",
   "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": "scanner: market cap",
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "risk:Cash is under the $10 ticket.",
   "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "risk:Cash is under the $10 ticket.",
@@ -4678,5 +4678,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1795944021584
+ "lastScanAt": 1795944738875
 }
