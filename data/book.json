@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005547882604581087,
-   "marketCap": 5239102.31844011,
-   "liquidity": 296729.8461,
+   "lastPrice": 0.005463499327468266,
+   "marketCap": 5178098.18565327,
+   "liquidity": 294601.1288,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.0007498139719915905,
+   "lastPrice": 0.0006988344485702026,
    "score": 86,
    "queuedAt": 1795906517214,
-   "marketCap": 735769.144335593,
-   "liquidity": 90610.1487,
+   "marketCap": 683623.797593025,
+   "liquidity": 87021.8806,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1795988718488,
+   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+   "symbol": "JIMMY",
+   "name": "JIMMY",
+   "marketCap": 487199.136302424,
+   "liquidity": 68409.6388,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005217466897898647,
+   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1795988718488-38M2z4-analyst: score",
+   "pacific": "Nov 29, 13:45:18 PT"
+  },
   {
    "at": 1795988003140,
    "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
@@ -3222,22 +3238,6 @@
    "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
    "id": "1795931066226-B34nXK-risk: block",
    "pacific": "Nov 28, 21:44:26 PT"
-  },
-  {
-   "at": 1795930342642,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 2597333.3404603,
-   "liquidity": 177784.6594,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0026615012339460276,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1795930342642-9Pq7aL-risk: block",
-   "pacific": "Nov 28, 21:32:22 PT"
   }
  ],
  "trades": [
@@ -4599,7 +4599,7 @@
   "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump": "analyst: score",
   "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": "scanner: liquidity",
   "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": "risk:Night loss stop. No new tickets.",
-  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "risk:Cash is under the $10 ticket.",
+  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "analyst: score",
   "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": "scanner: market cap",
   "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump": "risk:Night loss stop. No new tickets.",
   "488SaFq6wHF2z2k6NLSD3PtoSkXDNZaPkJwxze11pump": "analyst: score",
@@ -4680,5 +4680,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1795988003140
+ "lastScanAt": 1795988718488
 }
