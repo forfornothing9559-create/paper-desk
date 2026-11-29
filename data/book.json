@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005969060722060037,
-   "marketCap": 5583998.7363547,
-   "liquidity": 310378.2826,
+   "lastPrice": 0.005931077866612345,
+   "marketCap": 5579946.93239448,
+   "liquidity": 309567.0542,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.0009415674204441167,
-   "score": 77,
+   "lastPrice": 0.0009197864247738677,
+   "score": 86,
    "queuedAt": 1795906517214,
-   "marketCap": 912832.642561418,
-   "liquidity": 100639.6819,
+   "marketCap": 898515.642339601,
+   "liquidity": 99794.7397,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1795967841551,
+   "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+   "pool": "9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii",
+   "symbol": "MemeGuys",
+   "name": "MemeGuys",
+   "marketCap": 642161.948017184,
+   "liquidity": 59522.2377,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006510612728267346,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1795967841551-5psLpC-analyst: score",
+   "pacific": "Nov 29, 07:57:21 PT"
+  },
+  {
+   "at": 1795967841551,
+   "mint": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
+   "pool": "7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
+   "symbol": "Split",
+   "name": "Split",
+   "marketCap": 44601.8367568653,
+   "liquidity": 19222.8822,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00004633359360824176,
+   "why": "Liquidity $19.2K is under the $20K floor. No order sent.",
+   "id": "1795967841551-HAP9Fc-scanner: liquidity",
+   "pacific": "Nov 29, 07:57:21 PT"
+  },
   {
    "at": 1795967115064,
    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
@@ -3206,38 +3238,6 @@
    "why": "Cleared scanner, analyst (74), brain, and risk. Executor is waiting for a 15% dip off the deepest-pool high. The queue price is not a fill. No order sent. Ticket stays $10.",
    "id": "1795906517214-38M2z4-executor: dip wait",
    "pacific": "Nov 28, 14:55:17 PT"
-  },
-  {
-   "at": 1795906517214,
-   "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
-   "pool": "AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2",
-   "symbol": "Snowball",
-   "name": "Snowball",
-   "marketCap": 225382.563909883,
-   "liquidity": 39983.8865,
-   "rule": "executor: dip wait",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0002294907616684721,
-   "why": "Cleared scanner, analyst (74), brain, and risk. Executor is waiting for a 15% dip off the deepest-pool high. The queue price is not a fill. No order sent. Ticket stays $10.",
-   "id": "1795906517214-9TKbd3-executor: dip wait",
-   "pacific": "Nov 28, 14:55:17 PT"
-  },
-  {
-   "at": 1795906517214,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 744427.178159929,
-   "liquidity": 98734.4116,
-   "rule": "executor: dip wait",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007493365821297479,
-   "why": "Cleared scanner, analyst (75), brain, and risk. Executor is waiting for a 15% dip off the deepest-pool high. The queue price is not a fill. No order sent. Ticket stays $10.",
-   "id": "1795906517214-B34nXK-executor: dip wait",
-   "pacific": "Nov 28, 14:55:17 PT"
   }
  ],
  "trades": [
@@ -4639,7 +4639,7 @@
   "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": "scanner: liquidity",
   "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump": "scanner: liquidity",
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": "analyst: score",
-  "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "analyst: score",
+  "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "scanner: liquidity",
   "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "executor: dip wait",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
@@ -4660,7 +4660,7 @@
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": "risk:Cash is under the $10 ticket.",
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "risk:Cash is under the $10 ticket.",
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "risk:Cash is under the $10 ticket.",
-  "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "risk:Cash is under the $10 ticket."
+  "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-11-29",
@@ -4680,5 +4680,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1795967115064
+ "lastScanAt": 1795967841551
 }
