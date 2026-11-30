@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005319956584113747,
-   "marketCap": 4964381.93144667,
-   "liquidity": 291114.9595,
+   "lastPrice": 0.005251534405092896,
+   "marketCap": 4949259.15607087,
+   "liquidity": 289844.1577,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796039955848,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
+   "symbol": "CEO",
+   "name": "CEO",
+   "marketCap": 446722.8324,
+   "liquidity": 116086.1889,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004375167634789713,
+   "why": "Score 60, need 70. Weakest layer: Flow (67 buys / 85 sells). No order sent.",
+   "id": "1796039955848-FfpFYB-analyst: score",
+   "pacific": "Nov 30, 03:59:15 PT"
+  },
+  {
+   "at": 1796039955848,
+   "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+   "pool": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+   "symbol": "Fortnite2",
+   "name": "Fortnite2",
+   "marketCap": 598135.360629236,
+   "liquidity": 66041.3764,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00059337563106268,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796039955848-Ht6NzH-risk: block",
+   "pacific": "Nov 30, 03:59:15 PT"
+  },
   {
    "at": 1796039233891,
    "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
@@ -3188,38 +3220,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1795977916596-HnRPNw-analyst: score",
    "pacific": "Nov 29, 10:45:16 PT"
-  },
-  {
-   "at": 1795977916596,
-   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
-   "symbol": "CEO",
-   "name": "CEO",
-   "marketCap": 536431.9853,
-   "liquidity": 127005.1409,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005364982521591316,
-   "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1795977916596-FfpFYB-analyst: score",
-   "pacific": "Nov 29, 10:45:16 PT"
-  },
-  {
-   "at": 1795977916596,
-   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
-   "pool": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
-   "symbol": "nelson",
-   "name": "nelson",
-   "marketCap": 56446.7295199999,
-   "liquidity": 18814.5944,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000056404865204964826,
-   "why": "Liquidity $18.8K is under the $20K floor. No order sent.",
-   "id": "1795977916596-ChMSoi-scanner: liquidity",
-   "pacific": "Nov 29, 10:45:16 PT"
   }
  ],
  "trades": [
@@ -4637,10 +4637,10 @@
   "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": "scanner: market cap",
   "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": "scanner: liquidity",
   "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": "scanner: market cap",
-  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "risk:Cash is under the $10 ticket.",
+  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "analyst: score",
   "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "risk:Cash is under the $10 ticket.",
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": "risk:Cash is under the $10 ticket.",
-  "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "analyst: score",
+  "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "risk:Cash is under the $10 ticket.",
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "risk:Cash is under the $10 ticket.",
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score",
   "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796039233891
+ "lastScanAt": 1796039955848
 }
