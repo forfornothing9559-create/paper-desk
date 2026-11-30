@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.0051539713674465725,
-   "marketCap": 4888692.37830098,
-   "liquidity": 287594.2835,
+   "lastPrice": 0.005318104287654869,
+   "marketCap": 4970249.72978303,
+   "liquidity": 292363.8266,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796043558101,
+   "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+   "pool": "6iep3EgqksbZwgzMBCyAJtiVtVYkCgL9BnPBEwLR8AGQ",
+   "symbol": "DOPE",
+   "name": "DOPE",
+   "marketCap": 867839.823373399,
+   "liquidity": 111615.3597,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000879113450159286,
+   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796043558101-33jENU-analyst: score",
+   "pacific": "Nov 30, 04:59:18 PT"
+  },
   {
    "at": 1796042838587,
    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
    "id": "1795980072696-zcRvzm-risk: block",
    "pacific": "Nov 29, 11:21:12 PT"
-  },
-  {
-   "at": 1795980072696,
-   "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
-   "pool": "AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2",
-   "symbol": "Snowball",
-   "name": "Snowball",
-   "marketCap": 334129.737900218,
-   "liquidity": 50660.9719,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00034907977496219513,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1795980072696-9TKbd3-risk: block",
-   "pacific": "Nov 29, 11:21:12 PT"
   }
  ],
  "trades": [
@@ -4646,7 +4646,7 @@
   "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
   "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "risk:Cash is under the $10 ticket.",
   "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": "risk:Cash is under the $10 ticket.",
-  "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "risk:Cash is under the $10 ticket.",
+  "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score",
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap"
  },
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796042838587
+ "lastScanAt": 1796043558101
 }
