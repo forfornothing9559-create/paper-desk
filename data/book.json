@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.0049331602427791655,
-   "marketCap": 4613931.71551993,
-   "liquidity": 280043.804,
+   "lastPrice": 0.00494845205606542,
+   "marketCap": 4627455.017404,
+   "liquidity": 279957.5435,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796053645936,
+   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+   "pool": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
+   "symbol": "DUCK",
+   "name": "DUCK",
+   "marketCap": 146766.323999999,
+   "liquidity": 28934.7055,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00014667143165147543,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1796053645936-7jx6yA-risk: block",
+   "pacific": "Nov 30, 07:47:25 PT"
+  },
+  {
+   "at": 1796053645936,
+   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+   "symbol": "JIMMY",
+   "name": "JIMMY",
+   "marketCap": 560034.010448764,
+   "liquidity": 74184.3491,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000599746343347532,
+   "why": "Cash is under the $10 ticket. Score was 85. No order sent.",
+   "id": "1796053645936-38M2z4-risk: block",
+   "pacific": "Nov 30, 07:47:25 PT"
+  },
   {
    "at": 1796052914568,
    "mint": "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1795990156804-9TKbd3-risk: block",
    "pacific": "Nov 29, 14:09:16 PT"
-  },
-  {
-   "at": 1795990156804,
-   "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-   "pool": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
-   "symbol": "XRP1000",
-   "name": "XRP1000",
-   "marketCap": 178511.136669502,
-   "liquidity": 29982.9973,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00018150354363255378,
-   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
-   "id": "1795990156804-BeE2fe-risk: block",
-   "pacific": "Nov 29, 14:09:16 PT"
-  },
-  {
-   "at": 1795990156804,
-   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
-   "symbol": "CEO",
-   "name": "CEO",
-   "marketCap": 406527.5817,
-   "liquidity": 110415.4983,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00040652758167472527,
-   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1795990156804-FfpFYB-analyst: score",
-   "pacific": "Nov 29, 14:09:16 PT"
   }
  ],
  "trades": [
@@ -4581,7 +4581,7 @@
   "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump": "analyst: score",
   "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": "scanner: liquidity",
   "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": "risk:Night loss stop. No new tickets.",
-  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "analyst: score",
+  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "risk:Cash is under the $10 ticket.",
   "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": "scanner: market cap",
   "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump": "risk:Night loss stop. No new tickets.",
   "488SaFq6wHF2z2k6NLSD3PtoSkXDNZaPkJwxze11pump": "analyst: score",
@@ -4651,7 +4651,7 @@
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap",
   "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "scanner: liquidity",
   "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "analyst: score",
-  "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "analyst: score",
+  "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "risk:Cash is under the $10 ticket.",
   "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -4672,5 +4672,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796052914568
+ "lastScanAt": 1796053645936
 }
