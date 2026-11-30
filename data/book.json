@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.0051782110004561475,
-   "marketCap": 4851832.09834521,
-   "liquidity": 288883.7249,
+   "lastPrice": 0.005197844226792218,
+   "marketCap": 4890121.34717704,
+   "liquidity": 289869.686,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.0006266792402071359,
+   "lastPrice": 0.0006569847240578603,
    "score": 76,
    "queuedAt": 1795906517214,
-   "marketCap": 612186.791266933,
-   "liquidity": 82826.1321,
+   "marketCap": 641797.536783497,
+   "liquidity": 84444.1322,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1796011157537,
+   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "symbol": "FIONA",
+   "name": "FIONA",
+   "marketCap": 504781.893704625,
+   "liquidity": 83263.6798,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005129959013290696,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796011157537-B34nXK-risk: block",
+   "pacific": "Nov 29, 19:59:17 PT"
+  },
   {
    "at": 1796010436033,
    "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
@@ -3222,22 +3238,6 @@
    "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1795954158449-38M2z4-analyst: score",
    "pacific": "Nov 29, 04:09:18 PT"
-  },
-  {
-   "at": 1795953437159,
-   "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
-   "pool": "AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2",
-   "symbol": "Snowball",
-   "name": "Snowball",
-   "marketCap": 250417.940862389,
-   "liquidity": 42696.2706,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0002583371972753759,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1795953437159-9TKbd3-analyst: score",
-   "pacific": "Nov 29, 03:57:17 PT"
   }
  ],
  "trades": [
@@ -4560,7 +4560,7 @@
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "analyst: score",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
-  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
+  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "risk:Cash is under the $10 ticket.",
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "executor: paper buy",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
@@ -4682,5 +4682,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796010436033
+ "lastScanAt": 1796011157537
 }
