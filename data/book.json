@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005105099106888704,
-   "marketCap": 4766381.99205077,
-   "liquidity": 284167.9081,
+   "lastPrice": 0.005127179077312352,
+   "marketCap": 4795098.39623702,
+   "liquidity": 284344.9977,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796051473527,
+   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+   "pool": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
+   "symbol": "DUCK",
+   "name": "DUCK",
+   "marketCap": 139097.232499999,
+   "liquidity": 27487.2418,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001355771045753202,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796051473527-7jx6yA-analyst: score",
+   "pacific": "Nov 30, 07:11:13 PT"
+  },
+  {
+   "at": 1796051473527,
+   "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+   "pool": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
+   "symbol": "XRP1000",
+   "name": "XRP1000",
+   "marketCap": 204927.600746596,
+   "liquidity": 33062.0422,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002148287892674871,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796051473527-BeE2fe-risk: block",
+   "pacific": "Nov 30, 07:11:13 PT"
+  },
   {
    "at": 1796050754417,
    "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
    "id": "1795988003140-FfpFYB-risk: block",
    "pacific": "Nov 29, 13:33:23 PT"
-  },
-  {
-   "at": 1795988003140,
-   "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-   "pool": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
-   "symbol": "WOJAK",
-   "name": "WOJAK",
-   "marketCap": 1530355.27687316,
-   "liquidity": 253903.7441,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0015026135283409143,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1795988003140-8J69rb-risk: block",
-   "pacific": "Nov 29, 13:33:23 PT"
-  },
-  {
-   "at": 1795987274629,
-   "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-   "pool": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-   "symbol": "Artcoin",
-   "name": "Artcoin",
-   "marketCap": 156202.293154889,
-   "liquidity": 34593.6906,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00016467607665336345,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1795987274629-HnRPNw-risk: block",
-   "pacific": "Nov 29, 13:21:14 PT"
   }
  ],
  "trades": [
@@ -4638,7 +4638,7 @@
   "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": "scanner: liquidity",
   "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": "scanner: market cap",
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "analyst: score",
-  "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "analyst: score",
+  "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "risk:Cash is under the $10 ticket.",
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": "risk:Cash is under the $10 ticket.",
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "risk:Cash is under the $10 ticket.",
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "analyst: score",
@@ -4650,7 +4650,8 @@
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap",
   "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "analyst: score",
-  "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "risk:Cash is under the $10 ticket."
+  "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "risk:Cash is under the $10 ticket.",
+  "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-11-30",
@@ -4670,5 +4671,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796050754417
+ "lastScanAt": 1796051473527
 }
