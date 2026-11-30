@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005183615682081578,
-   "marketCap": 4880927.35054042,
-   "liquidity": 288668.0687,
+   "lastPrice": 0.005228466098501386,
+   "marketCap": 4918929.25648325,
+   "liquidity": 289493.0933,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796042115434,
+   "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+   "pool": "6iep3EgqksbZwgzMBCyAJtiVtVYkCgL9BnPBEwLR8AGQ",
+   "symbol": "DOPE",
+   "name": "DOPE",
+   "marketCap": 905656.239837175,
+   "liquidity": 113267.4921,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0009174211188365717,
+   "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
+   "id": "1796042115434-33jENU-risk: block",
+   "pacific": "Nov 30, 04:35:15 PT"
+  },
+  {
+   "at": 1796042115434,
+   "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+   "pool": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+   "symbol": "WOJAK",
+   "name": "WOJAK",
+   "marketCap": 1295312.73134087,
+   "liquidity": 234656.0376,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0012955278835960606,
+   "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796042115434-8J69rb-analyst: score",
+   "pacific": "Nov 30, 04:35:15 PT"
+  },
   {
    "at": 1796041396225,
    "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
    "id": "1795979353548-HnRPNw-risk: block",
    "pacific": "Nov 29, 11:09:13 PT"
-  },
-  {
-   "at": 1795978636639,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 648631.588280891,
-   "liquidity": 94532.2993,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0006677765060013528,
-   "why": "Cash is under the $10 ticket. Score was 86. No order sent.",
-   "id": "1795978636639-B34nXK-risk: block",
-   "pacific": "Nov 29, 10:57:16 PT"
-  },
-  {
-   "at": 1795978636639,
-   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
-   "symbol": "CEO",
-   "name": "CEO",
-   "marketCap": 574728.8469,
-   "liquidity": 132456.1343,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005662357982937713,
-   "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
-   "id": "1795978636639-FfpFYB-risk: block",
-   "pacific": "Nov 29, 10:57:16 PT"
   }
  ],
  "trades": [
@@ -4641,12 +4641,12 @@
   "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "risk:Cash is under the $10 ticket.",
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": "risk:Cash is under the $10 ticket.",
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "risk:Cash is under the $10 ticket.",
-  "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "risk:Cash is under the $10 ticket.",
+  "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "analyst: score",
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score",
   "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
   "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "analyst: score",
   "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": "risk:Cash is under the $10 ticket.",
-  "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score",
+  "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "risk:Cash is under the $10 ticket.",
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap"
  },
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796041396225
+ "lastScanAt": 1796042115434
 }
