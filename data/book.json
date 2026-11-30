@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005132064446020673,
-   "marketCap": 4815375.09461887,
-   "liquidity": 287498.7942,
+   "lastPrice": 0.0052949962543513565,
+   "marketCap": 4981520.88168839,
+   "liquidity": 292294.9149,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796037793998,
+   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "symbol": "FIONA",
+   "name": "FIONA",
+   "marketCap": 402181.898720081,
+   "liquidity": 73199.1575,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004039783753020052,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796037793998-B34nXK-risk: block",
+   "pacific": "Nov 30, 03:23:13 PT"
+  },
+  {
+   "at": 1796037793998,
+   "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+   "pool": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+   "symbol": "Fortnite2",
+   "name": "Fortnite2",
+   "marketCap": 627186.218497416,
+   "liquidity": 67754.695,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006273488704291663,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796037793998-Ht6NzH-risk: block",
+   "pacific": "Nov 30, 03:23:13 PT"
+  },
   {
    "at": 1796037073241,
    "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
@@ -3188,38 +3220,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1795976478435-8J69rb-analyst: score",
    "pacific": "Nov 29, 10:21:18 PT"
-  },
-  {
-   "at": 1795976478435,
-   "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-   "pool": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-   "symbol": "Artcoin",
-   "name": "Artcoin",
-   "marketCap": 138520.489545541,
-   "liquidity": 31880.2836,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014548715107963965,
-   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
-   "id": "1795976478435-HnRPNw-risk: block",
-   "pacific": "Nov 29, 10:21:18 PT"
-  },
-  {
-   "at": 1795976478435,
-   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
-   "symbol": "CEO",
-   "name": "CEO",
-   "marketCap": 533956.2644,
-   "liquidity": 128589.1877,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005223231627761524,
-   "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1795976478435-FfpFYB-analyst: score",
-   "pacific": "Nov 29, 10:21:18 PT"
   }
  ],
  "trades": [
@@ -4542,7 +4542,7 @@
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "analyst: score",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
-  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
+  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "risk:Cash is under the $10 ticket.",
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "executor: paper buy",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
@@ -4640,7 +4640,7 @@
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "risk:Cash is under the $10 ticket.",
   "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "risk:Cash is under the $10 ticket.",
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": "risk:Cash is under the $10 ticket.",
-  "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "analyst: score",
+  "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "risk:Cash is under the $10 ticket.",
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "analyst: score",
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score",
   "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796037073241
+ "lastScanAt": 1796037793998
 }
