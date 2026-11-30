@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.0052271884819418395,
-   "marketCap": 4881110.51645684,
-   "liquidity": 289395.414,
+   "lastPrice": 0.005259484522971527,
+   "marketCap": 4948111.5534947,
+   "liquidity": 290522.9701,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796034919127,
+   "mint": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
+   "pool": "7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
+   "symbol": "Split",
+   "name": "Split",
+   "marketCap": 41164.6089439005,
+   "liquidity": 18493.0117,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00004406411681899921,
+   "why": "Liquidity $18.5K is under the $20K floor. No order sent.",
+   "id": "1796034919127-HAP9Fc-scanner: liquidity",
+   "pacific": "Nov 30, 02:35:19 PT"
+  },
   {
    "at": 1796034195771,
    "mint": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
    "id": "1795975759733-B34nXK-risk: block",
    "pacific": "Nov 29, 10:09:19 PT"
-  },
-  {
-   "at": 1795975759733,
-   "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-   "pool": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-   "symbol": "Artcoin",
-   "name": "Artcoin",
-   "marketCap": 122703.622693428,
-   "liquidity": 29960.1075,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012791611610908713,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1795975759733-HnRPNw-analyst: score",
-   "pacific": "Nov 29, 10:09:19 PT"
   }
  ],
  "trades": [
@@ -4621,7 +4621,7 @@
   "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": "scanner: liquidity",
   "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump": "scanner: liquidity",
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": "analyst: score",
-  "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "analyst: score",
+  "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "scanner: liquidity",
   "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796034195771
+ "lastScanAt": 1796034919127
 }
