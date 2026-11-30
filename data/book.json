@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005079328162507869,
-   "marketCap": 4778296.04373538,
-   "liquidity": 286677.5097,
+   "lastPrice": 0.005088561771815496,
+   "marketCap": 4787308.49541818,
+   "liquidity": 286708.2682,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.000639930210428481,
-   "score": 85,
+   "lastPrice": 0.00058148526419686,
+   "score": 65,
    "queuedAt": 1795906517214,
-   "marketCap": 625131.322388345,
-   "liquidity": 83811.2969,
+   "marketCap": 582679.282892046,
+   "liquidity": 80871.3775,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1796021957048,
+   "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+   "pool": "APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
+   "symbol": "SOLBRO",
+   "name": "SOLBRO",
+   "marketCap": 80332.7506399999,
+   "liquidity": 21707.3459,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008033275064300457,
+   "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
+   "id": "1796021957048-FsptCE-risk: block",
+   "pacific": "Nov 29, 22:59:17 PT"
+  },
   {
    "at": 1796021239059,
    "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
@@ -3222,22 +3238,6 @@
    "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1795964957207-AvvXpC-analyst: score",
    "pacific": "Nov 29, 07:09:17 PT"
-  },
-  {
-   "at": 1795964957207,
-   "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
-   "pool": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
-   "symbol": "nelson",
-   "name": "nelson",
-   "marketCap": 95093.2241499999,
-   "liquidity": 24083.3595,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000095093224152792,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1795964957207-ChMSoi-analyst: score",
-   "pacific": "Nov 29, 07:09:17 PT"
   }
  ],
  "trades": [
@@ -4662,7 +4662,7 @@
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "analyst: score",
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score",
   "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
-  "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "analyst: score",
+  "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "risk:Cash is under the $10 ticket.",
   "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": "risk:Cash is under the $10 ticket.",
   "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score"
  },
@@ -4684,5 +4684,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796021239059
+ "lastScanAt": 1796021957048
 }
