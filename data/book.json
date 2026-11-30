@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005183283283819896,
-   "marketCap": 4857774.23176095,
-   "liquidity": 287537.5691,
+   "lastPrice": 0.005183615682081578,
+   "marketCap": 4880927.35054042,
+   "liquidity": 288668.0687,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796041396225,
+   "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+   "pool": "APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
+   "symbol": "SOLBRO",
+   "name": "SOLBRO",
+   "marketCap": 85841.3310799999,
+   "liquidity": 22313.1424,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008608627322154209,
+   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796041396225-FsptCE-analyst: score",
+   "pacific": "Nov 30, 04:23:16 PT"
+  },
+  {
+   "at": 1796041396225,
+   "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+   "pool": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
+   "symbol": "MoonBoy",
+   "name": "MoonBoy",
+   "marketCap": 604127.109403958,
+   "liquidity": 81165.826,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006184287595086552,
+   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
+   "id": "1796041396225-GXjSWD-risk: block",
+   "pacific": "Nov 30, 04:23:16 PT"
+  },
   {
    "at": 1796040682864,
    "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
    "id": "1795978636639-FfpFYB-risk: block",
    "pacific": "Nov 29, 10:57:16 PT"
-  },
-  {
-   "at": 1795977916596,
-   "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-   "pool": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
-   "symbol": "SIDOOR",
-   "name": "SIDOOR",
-   "marketCap": 852342.460531498,
-   "liquidity": 74411.2727,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0009476403557060211,
-   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1795977916596-zcRvzm-analyst: score",
-   "pacific": "Nov 29, 10:45:16 PT"
-  },
-  {
-   "at": 1795977916596,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 663997.278588792,
-   "liquidity": 94891.9769,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0006668543057705301,
-   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1795977916596-B34nXK-analyst: score",
-   "pacific": "Nov 29, 10:45:16 PT"
   }
  ],
  "trades": [
@@ -4622,7 +4622,7 @@
   "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump": "scanner: liquidity",
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": "analyst: score",
   "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "scanner: liquidity",
-  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
+  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "risk:Cash is under the $10 ticket.",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
   "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
@@ -4644,7 +4644,7 @@
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "risk:Cash is under the $10 ticket.",
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score",
   "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
-  "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "risk:Cash is under the $10 ticket.",
+  "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "analyst: score",
   "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": "risk:Cash is under the $10 ticket.",
   "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score",
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796040682864
+ "lastScanAt": 1796041396225
 }
