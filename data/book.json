@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.0053009862720276146,
-   "marketCap": 4987156.27750687,
-   "liquidity": 292150.7057,
+   "lastPrice": 0.005319956584113747,
+   "marketCap": 4964381.93144667,
+   "liquidity": 291114.9595,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796039233891,
+   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
+   "symbol": "CEO",
+   "name": "CEO",
+   "marketCap": 441215.7791,
+   "liquidity": 115637.2864,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004430053653079007,
+   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
+   "id": "1796039233891-FfpFYB-risk: block",
+   "pacific": "Nov 30, 03:47:13 PT"
+  },
   {
    "at": 1796038513271,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
@@ -3204,22 +3220,6 @@
    "why": "Liquidity $18.8K is under the $20K floor. No order sent.",
    "id": "1795977916596-ChMSoi-scanner: liquidity",
    "pacific": "Nov 29, 10:45:16 PT"
-  },
-  {
-   "at": 1795977195409,
-   "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-   "pool": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
-   "symbol": "SIDOOR",
-   "name": "SIDOOR",
-   "marketCap": 867152.310510607,
-   "liquidity": 72181.784,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0009641060513097931,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1795977195409-zcRvzm-risk: block",
-   "pacific": "Nov 29, 10:33:15 PT"
   }
  ],
  "trades": [
@@ -4637,7 +4637,7 @@
   "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": "scanner: market cap",
   "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": "scanner: liquidity",
   "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": "scanner: market cap",
-  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "analyst: score",
+  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "risk:Cash is under the $10 ticket.",
   "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": "risk:Cash is under the $10 ticket.",
   "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": "risk:Cash is under the $10 ticket.",
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "analyst: score",
@@ -4668,5 +4668,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796038513271
+ "lastScanAt": 1796039233891
 }
