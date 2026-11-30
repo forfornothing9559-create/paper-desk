@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.004933391847167692,
-   "marketCap": 4628814.52860343,
-   "liquidity": 283041.7356,
+   "lastPrice": 0.0049411037436633,
+   "marketCap": 4657441.06375863,
+   "liquidity": 283062.0073,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796078114537,
+   "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+   "pool": "tMoxwiLyD19iefezqDqct9K6HJDgkXaFpVgDb6tv9b2",
+   "symbol": "RIKU",
+   "name": "RIKU",
+   "marketCap": 63340.52613,
+   "liquidity": 18069.7722,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00006334052612586461,
+   "why": "Liquidity $18.1K is under the $20K floor. No order sent.",
+   "id": "1796078114537-CST6ai-scanner: liquidity",
+   "pacific": "Nov 30, 14:35:14 PT"
+  },
+  {
+   "at": 1796078114537,
+   "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+   "pool": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
+   "symbol": "MoonBoy",
+   "name": "MoonBoy",
+   "marketCap": 675674.056671032,
+   "liquidity": 88565.3966,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006916694552714388,
+   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796078114537-GXjSWD-analyst: score",
+   "pacific": "Nov 30, 14:35:14 PT"
+  },
   {
    "at": 1796077397319,
    "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1796011157537-B34nXK-risk: block",
    "pacific": "Nov 29, 19:59:17 PT"
-  },
-  {
-   "at": 1796010436033,
-   "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-   "pool": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
-   "symbol": "SIDOOR",
-   "name": "SIDOOR",
-   "marketCap": 931404.437442437,
-   "liquidity": 77948.7251,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0010377258837001473,
-   "why": "Score 59, need 70. Weakest layer: Flow (37 buys / 51 sells). No order sent.",
-   "id": "1796010436033-zcRvzm-analyst: score",
-   "pacific": "Nov 29, 19:47:16 PT"
-  },
-  {
-   "at": 1796010436033,
-   "mint": "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump",
-   "pool": "3UMUTZeeVSLywQjeZ6sjngu3jc6oQSxpy2ApNH3xL8sf",
-   "symbol": "SLOPCORE",
-   "name": "SLOPCORE",
-   "marketCap": 223586.600095284,
-   "liquidity": 49149.581,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00022945232015879842,
-   "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796010436033-EkFRff-analyst: score",
-   "pacific": "Nov 29, 19:47:16 PT"
   }
  ],
  "trades": [
@@ -4622,7 +4622,7 @@
   "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump": "scanner: liquidity",
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": "analyst: score",
   "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "scanner: liquidity",
-  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "risk:Cash is under the $10 ticket.",
+  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
   "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
@@ -4649,7 +4649,7 @@
   "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score",
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap",
-  "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "risk:Cash is under the $10 ticket.",
+  "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "scanner: liquidity",
   "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "scanner: liquidity",
   "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "scanner: liquidity",
   "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump": "scanner: liquidity",
@@ -4674,5 +4674,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796077397319
+ "lastScanAt": 1796078114537
 }
