@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005148571991171415,
-   "marketCap": 4843766.1301221,
-   "liquidity": 286786.3708,
+   "lastPrice": 0.005015641072992956,
+   "marketCap": 4718156.98366254,
+   "liquidity": 283070.1679,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -26,11 +26,11 @@
    "name": "MoonBoy",
    "firstPrice": 0.0008367516077373527,
    "highPrice": 0.0013373896974841868,
-   "lastPrice": 0.0006326592334779487,
-   "score": 74,
+   "lastPrice": 0.0006155846978628879,
+   "score": 65,
    "queuedAt": 1795906517214,
-   "marketCap": 618028.492531772,
-   "liquidity": 82625.3931,
+   "marketCap": 593452.514717343,
+   "liquidity": 81017.7482,
    "url": "https://dexscreener.com/solana/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "dex": "pumpswap",
    "pairCreatedAt": 1795811964000,
@@ -39,6 +39,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1796004682522,
+   "mint": "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump",
+   "pool": "3UMUTZeeVSLywQjeZ6sjngu3jc6oQSxpy2ApNH3xL8sf",
+   "symbol": "SLOPCORE",
+   "name": "SLOPCORE",
+   "marketCap": 221395.184435688,
+   "liquidity": 48473.2604,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00022720321254792204,
+   "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796004682522-EkFRff-analyst: score",
+   "pacific": "Nov 29, 18:11:22 PT"
+  },
+  {
+   "at": 1796004682522,
+   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+   "pool": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
+   "symbol": "STEADY",
+   "name": "STEADY",
+   "marketCap": 500604.013714459,
+   "liquidity": 104426.7093,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005116180244042793,
+   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796004682522-AvvXpC-analyst: score",
+   "pacific": "Nov 29, 18:11:22 PT"
+  },
   {
    "at": 1796003956020,
    "mint": "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump",
@@ -3206,38 +3238,6 @@
    "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1795949056495-B34nXK-analyst: score",
    "pacific": "Nov 29, 02:44:16 PT"
-  },
-  {
-   "at": 1795948339821,
-   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
-   "symbol": "PUMPCHAN",
-   "name": "PUMPCHAN",
-   "marketCap": 7868278.33344662,
-   "liquidity": 214461.8102,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007967488050147768,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1795948339821-Fo2HAw-risk: block",
-   "pacific": "Nov 29, 02:32:19 PT"
-  },
-  {
-   "at": 1795948339821,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 763799.194726663,
-   "liquidity": 99445.4573,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007743225927507924,
-   "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
-   "id": "1795948339821-B34nXK-risk: block",
-   "pacific": "Nov 29, 02:32:19 PT"
   }
  ],
  "trades": [
@@ -4651,7 +4651,7 @@
   "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump": "drop:score",
   "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": "risk:Cash is under the $10 ticket.",
   "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": "analyst: score",
-  "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": "risk:Cash is under the $10 ticket.",
+  "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": "analyst: score",
   "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": "scanner: market cap",
   "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": "scanner: liquidity",
   "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": "scanner: market cap",
@@ -4661,7 +4661,7 @@
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": "risk:Cash is under the $10 ticket.",
   "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": "analyst: score",
   "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump": "analyst: score",
-  "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "risk:Cash is under the $10 ticket.",
+  "EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": "analyst: score",
   "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "analyst: score"
  },
  "tradesTonight": 0,
@@ -4682,5 +4682,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796003956020
+ "lastScanAt": 1796004682522
 }
