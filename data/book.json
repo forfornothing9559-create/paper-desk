@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005127179077312352,
-   "marketCap": 4795098.39623702,
-   "liquidity": 284344.9977,
+   "lastPrice": 0.005003776720939858,
+   "marketCap": 4707541.98944847,
+   "liquidity": 281425.5425,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796052195644,
+   "mint": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+   "pool": "DUwtJPMrZge9p45uV1bh7VaY1sdxxrhuToawFGH2VEgy",
+   "symbol": "GROKTIMUS",
+   "name": "GROKTIMUS",
+   "marketCap": 161728.5945,
+   "liquidity": 37468.5545,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00016172859446041257,
+   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796052195644-4uA8Hh-analyst: score",
+   "pacific": "Nov 30, 07:23:15 PT"
+  },
+  {
+   "at": 1796052195644,
+   "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+   "pool": "tMoxwiLyD19iefezqDqct9K6HJDgkXaFpVgDb6tv9b2",
+   "symbol": "RIKU",
+   "name": "RIKU",
+   "marketCap": 89689.22085,
+   "liquidity": 21385.4837,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008972349388130031,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1796052195644-CST6ai-risk: block",
+   "pacific": "Nov 30, 07:23:15 PT"
+  },
   {
    "at": 1796051473527,
    "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
@@ -3188,38 +3220,6 @@
    "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1795988718488-38M2z4-analyst: score",
    "pacific": "Nov 29, 13:45:18 PT"
-  },
-  {
-   "at": 1795988003140,
-   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "pool": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
-   "symbol": "STEADY",
-   "name": "STEADY",
-   "marketCap": 537712.869711504,
-   "liquidity": 110849.1626,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005812696277981737,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1795988003140-AvvXpC-risk: block",
-   "pacific": "Nov 29, 13:33:23 PT"
-  },
-  {
-   "at": 1795988003140,
-   "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-   "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
-   "symbol": "CEO",
-   "name": "CEO",
-   "marketCap": 432624.2317,
-   "liquidity": 114310.4629,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004315762685560286,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1795988003140-FfpFYB-risk: block",
-   "pacific": "Nov 29, 13:33:23 PT"
   }
  ],
  "trades": [
@@ -4649,8 +4649,8 @@
   "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score",
   "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap",
-  "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "analyst: score",
-  "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "risk:Cash is under the $10 ticket.",
+  "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "risk:Cash is under the $10 ticket.",
+  "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "analyst: score",
   "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "analyst: score"
  },
  "tradesTonight": 0,
@@ -4671,5 +4671,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796051473527
+ "lastScanAt": 1796052195644
 }
