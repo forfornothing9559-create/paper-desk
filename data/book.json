@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.004745353044491846,
-   "marketCap": 4481877.96892462,
-   "liquidity": 278091.1572,
+   "lastPrice": 0.004694901058925366,
+   "marketCap": 4430552.20359654,
+   "liquidity": 277224.2445,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796086035864,
+   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "symbol": "JOB",
+   "name": "JOB",
+   "marketCap": 2460652.67387036,
+   "liquidity": 178128.9273,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.002526074020266302,
+   "why": "Cash is under the $10 ticket. Score was 88. No order sent.",
+   "id": "1796086035864-9Pq7aL-risk: block",
+   "pacific": "Nov 30, 16:47:15 PT"
+  },
+  {
+   "at": 1796086035864,
+   "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+   "pool": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
+   "symbol": "MoonBoy",
+   "name": "MoonBoy",
+   "marketCap": 647790.559185721,
+   "liquidity": 86860.569,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006631258649040218,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1796086035864-GXjSWD-risk: block",
+   "pacific": "Nov 30, 16:47:15 PT"
+  },
   {
    "at": 1796085315369,
    "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1796020520023-8J69rb-risk: block",
    "pacific": "Nov 29, 22:35:20 PT"
-  },
-  {
-   "at": 1796019798878,
-   "mint": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
-   "pool": "2RDD2diB2Wnat4w95etrtRrytTGMueRfd1kFAW78YQuw",
-   "symbol": "Bully",
-   "name": "Bully",
-   "marketCap": 221916.9319,
-   "liquidity": 34489.4837,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00022245427912890415,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796019798878-MkjKUZ-risk: block",
-   "pacific": "Nov 29, 22:23:18 PT"
-  },
-  {
-   "at": 1796019798878,
-   "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
-   "pool": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
-   "symbol": "SIDOOR",
-   "name": "SIDOOR",
-   "marketCap": 957666.051989167,
-   "liquidity": 78913.046,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001067211126973913,
-   "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796019798878-zcRvzm-analyst: score",
-   "pacific": "Nov 29, 22:23:18 PT"
   }
  ],
  "trades": [
@@ -4622,10 +4622,10 @@
   "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump": "scanner: liquidity",
   "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": "analyst: score",
   "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump": "scanner: liquidity",
-  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
+  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "risk:Cash is under the $10 ticket.",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
-  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
+  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "risk:Cash is under the $10 ticket.",
   "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6": "scanner: liquidity",
   "4HdH4EKBKCVaPD9f4TxdGhcWyhm259qKa7JHSGhMpump": "scanner: liquidity",
   "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": "scanner: liquidity",
@@ -4674,5 +4674,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796085315369
+ "lastScanAt": 1796086035864
 }
