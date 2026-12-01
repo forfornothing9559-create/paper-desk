@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005135425617504255,
-   "marketCap": 4831851.58226802,
-   "liquidity": 294053.7396,
+   "lastPrice": 0.005162368786351641,
+   "marketCap": 4812571.71638395,
+   "liquidity": 293972.3709,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796153836897,
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+   "symbol": "Pois",
+   "name": "Pois",
+   "marketCap": 913910.276134522,
+   "liquidity": 85584.802,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0009338016114327402,
+   "why": "Score 66, need 70. Weakest layer: Flow (219 buys / 278 sells). No order sent.",
+   "id": "1796153836897-CM65K3-analyst: score",
+   "pacific": "Dec 01, 11:37:16 PT"
+  },
+  {
+   "at": 1796153836897,
+   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+   "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+   "symbol": "PUMPCHAN",
+   "name": "PUMPCHAN",
+   "marketCap": 1786710.97038638,
+   "liquidity": 107153.7977,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0017576786781693357,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1796153836897-Fo2HAw-risk: block",
+   "pacific": "Dec 01, 11:37:16 PT"
+  },
   {
    "at": 1796153114747,
    "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1796093955592-Ht6NzH-risk: block",
    "pacific": "Nov 30, 18:59:15 PT"
-  },
-  {
-   "at": 1796093955592,
-   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
-   "symbol": "GROKTIMUS",
-   "name": "GROKTIMUS",
-   "marketCap": 1764124.29170582,
-   "liquidity": 102988.0841,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001790471498612544,
-   "why": "Cash is under the $10 ticket. Score was 86. No order sent.",
-   "id": "1796093955592-569Mcf-risk: block",
-   "pacific": "Nov 30, 18:59:15 PT"
-  },
-  {
-   "at": 1796093244454,
-   "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
-   "pool": "AkoemBrSBXWPGMpPAaSBGuJQKxcuNhCcRGttmxpofykr",
-   "symbol": "geeg",
-   "name": "geeg",
-   "marketCap": 66081.4802,
-   "liquidity": 19551.1024,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00006839683857745756,
-   "why": "Liquidity $19.6K is under the $20K floor. No order sent.",
-   "id": "1796093244454-FFGYqq-scanner: liquidity",
-   "pacific": "Nov 30, 18:47:24 PT"
   }
  ],
  "trades": [
@@ -4604,7 +4604,7 @@
   "Bg74niwsyZFFxPhY8J47crDtDSUctKZEb1AuZL93pump": "scanner: liquidity",
   "DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump": "risk:Cash is under the $10 ticket.",
   "6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump": "analyst: score",
-  "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": "analyst: score",
+  "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": "risk:Cash is under the $10 ticket.",
   "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ": "analyst: score",
   "J9eBkCb4UtquAMQqB6duwBmR99fFSMoTnDcaMB9Wpump": "scanner: liquidity",
   "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump": "scanner: liquidity",
@@ -4661,7 +4661,7 @@
   "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": "scanner: liquidity",
   "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump": "scanner: liquidity",
   "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump": "scanner: liquidity",
-  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "risk:Cash is under the $10 ticket."
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-01",
@@ -4681,5 +4681,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796153114747
+ "lastScanAt": 1796153836897
 }
