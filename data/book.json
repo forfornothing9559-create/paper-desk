@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.0056219162941274665,
-   "marketCap": 5296652.65587358,
-   "liquidity": 306489.5356,
+   "lastPrice": 0.005579620498355292,
+   "marketCap": 5208936.2836824,
+   "liquidity": 303189.4047,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796148078074,
+   "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+   "pool": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
+   "symbol": "DCTY",
+   "name": "DCTY",
+   "marketCap": 856923.377616912,
+   "liquidity": 152856.2034,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000904656287183853,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1796148078074-9hjBLB-risk: block",
+   "pacific": "Dec 01, 10:01:18 PT"
+  },
+  {
+   "at": 1796148078074,
+   "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+   "pool": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+   "symbol": "INFINITE",
+   "name": "INFINITE",
+   "marketCap": 409597.19306726,
+   "liquidity": 59285.3303,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00041526392664335794,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1796148078074-daKZvB-risk: block",
+   "pacific": "Dec 01, 10:01:18 PT"
+  },
   {
    "at": 1796147358105,
    "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
@@ -3188,38 +3220,6 @@
    "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796090352991-daKZvB-analyst: score",
    "pacific": "Nov 30, 17:59:12 PT"
-  },
-  {
-   "at": 1796089635330,
-   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-   "pool": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
-   "symbol": "DUCK",
-   "name": "DUCK",
-   "marketCap": 70691.1039299996,
-   "liquidity": 19582.731,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007074968709081862,
-   "why": "Liquidity $19.6K is under the $20K floor. No order sent.",
-   "id": "1796089635330-7jx6yA-scanner: liquidity",
-   "pacific": "Nov 30, 17:47:15 PT"
-  },
-  {
-   "at": 1796089635330,
-   "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-   "pool": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
-   "symbol": "WOJAK",
-   "name": "WOJAK",
-   "marketCap": 1172505.98078266,
-   "liquidity": 224626.9494,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0011727011044266786,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1796089635330-8J69rb-risk: block",
-   "pacific": "Nov 30, 17:47:15 PT"
   }
  ],
  "trades": [
@@ -4540,7 +4540,7 @@
  "priorGap": null,
  "lastSig": {
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
-  "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "analyst: score",
+  "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "executor: paper buy",
@@ -4654,7 +4654,7 @@
   "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "scanner: liquidity",
   "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump": "scanner: liquidity",
   "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump": "risk:Cash is under the $10 ticket.",
-  "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "analyst: score",
+  "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "risk:Cash is under the $10 ticket.",
   "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": "risk:Cash is under the $10 ticket.",
   "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": "risk:Cash is under the $10 ticket.",
   "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump": "scanner: liquidity",
@@ -4681,5 +4681,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796147358105
+ "lastScanAt": 1796148078074
 }
