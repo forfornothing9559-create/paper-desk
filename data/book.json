@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.004914432210941858,
-   "marketCap": 4645124.57775558,
-   "liquidity": 285523.6239,
+   "lastPrice": 0.004922272844902331,
+   "marketCap": 4631819.89535755,
+   "liquidity": 286480.6908,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796110513924,
+   "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+   "pool": "H4jeJ9wfQ69Yw2rok28Fhnj9MHPKUts4AZbKifKN8XKm",
+   "symbol": "LMSM",
+   "name": "LMSM",
+   "marketCap": 48138.2441732849,
+   "liquidity": 16048.9213,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000047664751825191495,
+   "why": "Liquidity $16K is under the $20K floor. No order sent.",
+   "id": "1796110513924-8i7J5P-scanner: liquidity",
+   "pacific": "Nov 30, 23:35:13 PT"
+  },
   {
    "at": 1796109795781,
    "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
    "id": "1796052195644-CST6ai-risk: block",
    "pacific": "Nov 30, 07:23:15 PT"
-  },
-  {
-   "at": 1796051473527,
-   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-   "pool": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
-   "symbol": "DUCK",
-   "name": "DUCK",
-   "marketCap": 139097.232499999,
-   "liquidity": 27487.2418,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001355771045753202,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796051473527-7jx6yA-analyst: score",
-   "pacific": "Nov 30, 07:11:13 PT"
   }
  ],
  "trades": [
@@ -4656,7 +4656,8 @@
   "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump": "risk:Cash is under the $10 ticket.",
   "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "risk:Cash is under the $10 ticket.",
   "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": "scanner: liquidity",
-  "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": "analyst: score"
+  "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": "analyst: score",
+  "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump": "scanner: liquidity"
  },
  "tradesTonight": 0,
  "nightKey": "2026-11-30",
@@ -4676,5 +4677,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796109795781
+ "lastScanAt": 1796110513924
 }
