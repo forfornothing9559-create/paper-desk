@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.004818036196236502,
-   "marketCap": 4532792.7482563,
-   "liquidity": 283445.6223,
+   "lastPrice": 0.004825170922811813,
+   "marketCap": 4535064.83761159,
+   "liquidity": 282844.451,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796114835920,
+   "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+   "pool": "5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s",
+   "symbol": "PEGE",
+   "name": "PEGE",
+   "marketCap": 1141942.21013296,
+   "liquidity": 80587.2402,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0011468624451478815,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1796114835920-3SGauS-risk: block",
+   "pacific": "Dec 01, 00:47:15 PT"
+  },
+  {
+   "at": 1796114835920,
+   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+   "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
+   "symbol": "GROKTIMUS",
+   "name": "GROKTIMUS",
+   "marketCap": 1031323.20448856,
+   "liquidity": 79485.3999,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.001035143718585292,
+   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796114835920-569Mcf-analyst: score",
+   "pacific": "Dec 01, 00:47:15 PT"
+  },
   {
    "at": 1796114118288,
    "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 86. No order sent.",
    "id": "1796055796055-GXjSWD-risk: block",
    "pacific": "Nov 30, 08:23:16 PT"
-  },
-  {
-   "at": 1796055078190,
-   "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "pool": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
-   "symbol": "STEADY",
-   "name": "STEADY",
-   "marketCap": 549168.054562356,
-   "liquidity": 109244.1336,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005900845412832144,
-   "why": "Score 55, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796055078190-AvvXpC-analyst: score",
-   "pacific": "Nov 30, 08:11:18 PT"
-  },
-  {
-   "at": 1796055078190,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 525200.14372245,
-   "liquidity": 84839.0966,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005337465889096502,
-   "why": "Score 68, need 70. Weakest layer: Flow (221 buys / 273 sells). No order sent.",
-   "id": "1796055078190-B34nXK-analyst: score",
-   "pacific": "Nov 30, 08:11:18 PT"
   }
  ],
  "trades": [
@@ -4647,7 +4647,7 @@
   "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": "scanner: liquidity",
   "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": "scanner: liquidity",
   "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": "analyst: score",
-  "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "risk:Cash is under the $10 ticket.",
+  "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": "analyst: score",
   "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": "scanner: market cap",
   "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": "scanner: liquidity",
   "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": "scanner: liquidity",
@@ -4656,7 +4656,7 @@
   "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump": "risk:Cash is under the $10 ticket.",
   "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "risk:Cash is under the $10 ticket.",
   "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": "risk:Cash is under the $10 ticket.",
-  "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": "analyst: score",
+  "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": "risk:Cash is under the $10 ticket.",
   "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -4677,5 +4677,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796114118288
+ "lastScanAt": 1796114835920
 }
