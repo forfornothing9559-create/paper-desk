@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.004934729626923001,
-   "marketCap": 4586283.10318242,
-   "liquidity": 283958.0458,
+   "lastPrice": 0.004949531204873751,
+   "marketCap": 4656498.63898501,
+   "liquidity": 286458.7844,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796181198146,
+   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+   "symbol": "Warren",
+   "name": "Warren",
+   "marketCap": 2480142.8127,
+   "liquidity": 159721.914,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.11317549639156144,
+   "why": "Score 66, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
+   "id": "1796181198146-F48FcV-analyst: score",
+   "pacific": "Dec 01, 19:13:18 PT"
+  },
+  {
+   "at": 1796181198146,
+   "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+   "pool": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+   "symbol": "BUFFETT",
+   "name": "BUFFETT",
+   "marketCap": 125243.8563,
+   "liquidity": 34474.1527,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013002218036722965,
+   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796181198146-GeGrjn-analyst: score",
+   "pacific": "Dec 01, 19:13:18 PT"
+  },
   {
    "at": 1796180475424,
    "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1796107638572-Ht6NzH-risk: block",
    "pacific": "Nov 30, 22:47:18 PT"
-  },
-  {
-   "at": 1796107638572,
-   "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
-   "pool": "5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s",
-   "symbol": "PEGE",
-   "name": "PEGE",
-   "marketCap": 1278115.48050815,
-   "liquidity": 84853.5825,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0012830021703634396,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796107638572-3SGauS-risk: block",
-   "pacific": "Nov 30, 22:47:18 PT"
-  },
-  {
-   "at": 1796107638572,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 2627922.76768816,
-   "liquidity": 184105.209,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0026678232491481827,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1796107638572-9Pq7aL-risk: block",
-   "pacific": "Nov 30, 22:47:18 PT"
   }
  ],
  "trades": [
@@ -4664,8 +4664,9 @@
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score",
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": "risk:Cash is under the $10 ticket.",
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
-  "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "risk:Cash is under the $10 ticket.",
-  "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "scanner: liquidity"
+  "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "analyst: score",
+  "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "scanner: liquidity",
+  "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-01",
@@ -4685,5 +4686,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796180475424
+ "lastScanAt": 1796181198146
 }
