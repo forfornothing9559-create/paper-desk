@@ -7,7 +7,7 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 11:25:22 PT** |
+| Last read of the market | **Dec 02, 11:37:18 PT** |
 | Balance, by the desk's own count after costs | **$18.28** (started at $100.00) |
 | Cash | $8.66 |
 | Open paper trades | 1 of 4 allowed |
