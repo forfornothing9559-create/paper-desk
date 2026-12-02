@@ -7,11 +7,11 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 15:26:22 PT** |
+| Last read of the market | **Dec 02, 15:38:23 PT** |
 | Balance, by the desk's own count after costs | **$16.98** (started at $100.00) |
 | Cash | $16.98 |
 | Open paper trades | 0 of 4 allowed |
-| Coins waiting for a dip | 3 |
+| Coins waiting for a dip | 6 |
 | Rows in the ledger | 102 (51 closed trades) |
 
 **Score:** 51 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
