@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005176612886221464,
-   "marketCap": 4897369.25281942,
-   "liquidity": 292792.8061,
+   "lastPrice": 0.005176032810423512,
+   "marketCap": 4854951.58758998,
+   "liquidity": 292580.8869,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796209275766,
+   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+   "symbol": "JIMMY",
+   "name": "JIMMY",
+   "marketCap": 222564.593078939,
+   "liquidity": 47508.4057,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00023834694875733632,
+   "why": "Score 64, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796209275766-38M2z4-analyst: score",
+   "pacific": "Dec 02, 03:01:15 PT"
+  },
   {
    "at": 1796208558368,
    "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
@@ -3204,22 +3220,6 @@
    "why": "Score 62, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1796127076713-BeE2fe-analyst: score",
    "pacific": "Dec 01, 04:11:16 PT"
-  },
-  {
-   "at": 1796127076713,
-   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
-   "symbol": "PUMPCHAN",
-   "name": "PUMPCHAN",
-   "marketCap": 4263739.29702671,
-   "liquidity": 164329.0908,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0043076400058299005,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796127076713-Fo2HAw-risk: block",
-   "pacific": "Dec 01, 04:11:16 PT"
   }
  ],
  "trades": [
@@ -4581,7 +4581,7 @@
   "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump": "analyst: score",
   "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": "scanner: liquidity",
   "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": "risk:Night loss stop. No new tickets.",
-  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "risk:Cash is under the $10 ticket.",
+  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "analyst: score",
   "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": "scanner: market cap",
   "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump": "risk:Night loss stop. No new tickets.",
   "488SaFq6wHF2z2k6NLSD3PtoSkXDNZaPkJwxze11pump": "analyst: score",
@@ -4689,5 +4689,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796208558368
+ "lastScanAt": 1796209275766
 }
