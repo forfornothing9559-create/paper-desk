@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005095185290772646,
-   "marketCap": 4794809.40135301,
-   "liquidity": 290578.4484,
+   "lastPrice": 0.005135568997037552,
+   "marketCap": 4838975.63773736,
+   "liquidity": 291444.4443,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796222238720,
+   "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+   "pool": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+   "symbol": "CatBoy",
+   "name": "CatBoy",
+   "marketCap": 2081845.74846945,
+   "liquidity": 107612.549,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0020873466913022883,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1796222238720-7u5N2a-risk: block",
+   "pacific": "Dec 02, 06:37:18 PT"
+  },
+  {
+   "at": 1796222238720,
+   "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+   "pool": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+   "symbol": "DELIA",
+   "name": "DELIA",
+   "marketCap": 173610.243086181,
+   "liquidity": 32850.8313,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00017585444498842163,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796222238720-3gZmTY-risk: block",
+   "pacific": "Dec 02, 06:37:18 PT"
+  },
   {
    "at": 1796221518666,
    "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1796132836452-B34nXK-risk: block",
    "pacific": "Dec 01, 05:47:16 PT"
-  },
-  {
-   "at": 1796132836452,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 3373553.98845491,
-   "liquidity": 211675.8642,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0034907330855414916,
-   "why": "Score 68, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1796132836452-9Pq7aL-analyst: score",
-   "pacific": "Dec 01, 05:47:16 PT"
-  },
-  {
-   "at": 1796132836452,
-   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
-   "symbol": "PUMPCHAN",
-   "name": "PUMPCHAN",
-   "marketCap": 2448319.54368065,
-   "liquidity": 124405.904,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0024735281593752496,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796132836452-Fo2HAw-risk: block",
-   "pacific": "Dec 01, 05:47:16 PT"
   }
  ],
  "trades": [
@@ -4669,9 +4669,9 @@
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "risk:Cash is under the $10 ticket.",
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "analyst: score",
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
-  "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "analyst: score",
+  "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket.",
   "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "analyst: score",
-  "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "analyst: score"
+  "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-02",
@@ -4691,5 +4691,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796221518666
+ "lastScanAt": 1796222238720
 }
