@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005291674434320778,
-   "marketCap": 5010984.87288736,
-   "liquidity": 296713.0975,
+   "lastPrice": 0.005304068528925881,
+   "marketCap": 4997849.72635852,
+   "liquidity": 298063.3392,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796217921646,
+   "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+   "pool": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+   "symbol": "BUFFETT",
+   "name": "BUFFETT",
+   "marketCap": 57866.64337,
+   "liquidity": 22686.1734,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000057335241359622344,
+   "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
+   "id": "1796217921646-GeGrjn-risk: block",
+   "pacific": "Dec 02, 05:25:21 PT"
+  },
   {
    "at": 1796217198488,
    "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
    "id": "1796130675512-3SGauS-risk: block",
    "pacific": "Dec 01, 05:11:15 PT"
-  },
-  {
-   "at": 1796130675512,
-   "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
-   "symbol": "GROKTIMUS",
-   "name": "GROKTIMUS",
-   "marketCap": 1075910.72199405,
-   "liquidity": 81293.1574,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0010798964098026336,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796130675512-569Mcf-risk: block",
-   "pacific": "Dec 01, 05:11:15 PT"
   }
  ],
  "trades": [
@@ -4664,7 +4664,7 @@
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score",
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": "risk:Cash is under the $10 ticket.",
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
-  "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "scanner: liquidity",
+  "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "risk:Cash is under the $10 ticket.",
   "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "scanner: liquidity",
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "risk:Cash is under the $10 ticket.",
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "risk:Cash is under the $10 ticket.",
@@ -4690,5 +4690,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796217198488
+ "lastScanAt": 1796217921646
 }
