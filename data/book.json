@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005276221714309252,
-   "marketCap": 4988189.8140939,
-   "liquidity": 296821.4651,
+   "lastPrice": 0.005248506161522861,
+   "marketCap": 4994433.47418388,
+   "liquidity": 296701.0484,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796220076503,
+   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+   "symbol": "Jellykit",
+   "name": "Jellykit",
+   "marketCap": 828757.638038996,
+   "liquidity": 75181.851,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0008522448541711647,
+   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796220076503-As3rxG-analyst: score",
+   "pacific": "Dec 02, 06:01:16 PT"
+  },
   {
    "at": 1796219359484,
    "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
@@ -3204,22 +3220,6 @@
    "why": "Score 68, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1796130675512-9Pq7aL-analyst: score",
    "pacific": "Dec 01, 05:11:15 PT"
-  },
-  {
-   "at": 1796130675512,
-   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
-   "symbol": "PUMPCHAN",
-   "name": "PUMPCHAN",
-   "marketCap": 2208561.54032641,
-   "liquidity": 118743.8501,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.002231301537239978,
-   "why": "Score 65, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796130675512-Fo2HAw-analyst: score",
-   "pacific": "Dec 01, 05:11:15 PT"
   }
  ],
  "trades": [
@@ -4670,7 +4670,7 @@
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "risk:Cash is under the $10 ticket.",
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
   "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket.",
-  "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "risk:Cash is under the $10 ticket."
+  "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-02",
@@ -4690,5 +4690,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796219359484
+ "lastScanAt": 1796220076503
 }
