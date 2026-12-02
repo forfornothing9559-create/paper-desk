@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005196750312168087,
-   "marketCap": 4889080.04092743,
-   "liquidity": 293539.1978,
+   "lastPrice": 0.0051711347144403645,
+   "marketCap": 4873319.37230022,
+   "liquidity": 292103.4211,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796202797501,
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+   "symbol": "Pois",
+   "name": "Pois",
+   "marketCap": 898537.542169706,
+   "liquidity": 85343.3112,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0008999874834238636,
+   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796202797501-CM65K3-analyst: score",
+   "pacific": "Dec 02, 01:13:17 PT"
+  },
+  {
+   "at": 1796202797501,
+   "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+   "pool": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+   "symbol": "DELIA",
+   "name": "DELIA",
+   "marketCap": 129150.770961674,
+   "liquidity": 28285.4262,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013234210646818323,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796202797501-3gZmTY-analyst: score",
+   "pacific": "Dec 02, 01:13:17 PT"
+  },
   {
    "at": 1796199914857,
    "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
@@ -3188,38 +3220,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796122755526-3SGauS-analyst: score",
    "pacific": "Dec 01, 02:59:15 PT"
-  },
-  {
-   "at": 1796122033879,
-   "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-   "pool": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
-   "symbol": "XRP1000",
-   "name": "XRP1000",
-   "marketCap": 119008.156997556,
-   "liquidity": 25009.9572,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012428689130899428,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1796122033879-BeE2fe-risk: block",
-   "pacific": "Dec 01, 02:47:13 PT"
-  },
-  {
-   "at": 1796122033879,
-   "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-   "pool": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
-   "symbol": "WINSTON",
-   "name": "WINSTON",
-   "marketCap": 186025.570991353,
-   "liquidity": 39263.9353,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001887176168522686,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796122033879-7Y2CVb-risk: block",
-   "pacific": "Dec 01, 02:47:13 PT"
   }
  ],
  "trades": [
@@ -4661,7 +4661,7 @@
   "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": "scanner: liquidity",
   "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump": "scanner: liquidity",
   "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump": "scanner: liquidity",
-  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "risk:Cash is under the $10 ticket.",
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score",
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": "risk:Cash is under the $10 ticket.",
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
   "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "analyst: score",
@@ -4669,7 +4669,7 @@
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "risk:Cash is under the $10 ticket.",
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "risk:Cash is under the $10 ticket.",
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
-  "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket."
+  "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-02",
@@ -4689,5 +4689,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796202083911
+ "lastScanAt": 1796202797501
 }
