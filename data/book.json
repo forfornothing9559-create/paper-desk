@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005135568997037552,
-   "marketCap": 4838975.63773736,
-   "liquidity": 291444.4443,
+   "lastPrice": 0.005147650919529692,
+   "marketCap": 4867892.24671562,
+   "liquidity": 292587.3644,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796222954995,
+   "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+   "pool": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+   "symbol": "DELIA",
+   "name": "DELIA",
+   "marketCap": 164392.919858089,
+   "liquidity": 32305.8785,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00016923810104083856,
+   "why": "Score 63, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796222954995-3gZmTY-analyst: score",
+   "pacific": "Dec 02, 06:49:14 PT"
+  },
+  {
+   "at": 1796222954995,
+   "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+   "pool": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+   "symbol": "BUFFETT",
+   "name": "BUFFETT",
+   "marketCap": 51380.08363,
+   "liquidity": 22341.37,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00005138008363215589,
+   "why": "Score 59, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796222954995-GeGrjn-analyst: score",
+   "pacific": "Dec 02, 06:49:14 PT"
+  },
   {
    "at": 1796222238720,
    "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1796133559402-BeE2fe-risk: block",
    "pacific": "Dec 01, 05:59:19 PT"
-  },
-  {
-   "at": 1796133559402,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 3472892.71675582,
-   "liquidity": 212818.7254,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.003565226478070073,
-   "why": "Cash is under the $10 ticket. Score was 88. No order sent.",
-   "id": "1796133559402-9Pq7aL-risk: block",
-   "pacific": "Dec 01, 05:59:19 PT"
-  },
-  {
-   "at": 1796132836452,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 357247.499825093,
-   "liquidity": 71430.7898,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00036306145670138247,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796132836452-B34nXK-risk: block",
-   "pacific": "Dec 01, 05:47:16 PT"
   }
  ],
  "trades": [
@@ -4664,12 +4664,12 @@
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score",
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": "risk:Cash is under the $10 ticket.",
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
-  "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "risk:Cash is under the $10 ticket.",
+  "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "analyst: score",
   "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "scanner: liquidity",
   "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "risk:Cash is under the $10 ticket.",
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "analyst: score",
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
-  "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket.",
+  "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "analyst: score",
   "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "analyst: score",
   "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "risk:Cash is under the $10 ticket."
  },
@@ -4691,5 +4691,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796222238720
+ "lastScanAt": 1796222954995
 }
