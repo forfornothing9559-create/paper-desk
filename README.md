@@ -7,12 +7,12 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 15:38:23 PT** |
-| Balance, by the desk's own count after costs | **$16.98** (started at $100.00) |
-| Cash | $16.98 |
-| Open paper trades | 0 of 4 allowed |
-| Coins waiting for a dip | 6 |
-| Rows in the ledger | 102 (51 closed trades) |
+| Last read of the market | **Dec 02, 15:52:48 PT** |
+| Balance, by the desk's own count after costs | **$16.88** (started at $100.00) |
+| Cash | $6.98 |
+| Open paper trades | 1 of 4 allowed |
+| Coins waiting for a dip | 5 |
+| Rows in the ledger | 103 (51 closed trades) |
 
 **Score:** 51 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
@@ -20,12 +20,15 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 ### Open paper trades
 
-None.
+| Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
+|---|---|---|---|---|---|
+| Jellykit | Dec 02, 15:41:00 PT | $10.00 | $0.000579 | $0.000591 | $9.91 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 103 | Dec 02, 15:41:00 PT | Jellykit | dip buy | $0.000579 | -$10.00 |  |
 | 102 | Dec 02, 15:23:00 PT | mihao | trail | $0.00430 | +$8.32 | -$1.68 |
 | 101 | Nov 28, 15:40:00 PT | BITCOINU | stop | $0.000125 | +$5.03 | -$4.97 |
 | 100 | Nov 28, 15:38:00 PT | BITCOINU | dip buy | $0.000242 | -$10.00 |  |
@@ -35,7 +38,6 @@ None.
 | 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
 | 95 | Nov 28, 13:19:00 PT | JIMMY | trail | $0.000604 | +$10.36 | +$0.36 |
 | 94 | Nov 28, 10:32:00 PT | FIONA | stop | $0.000904 | +$7.22 | -$2.78 |
-| 93 | Nov 28, 08:29:00 PT | FIONA | dip buy | $0.00121 | -$10.00 |  |
 
 <!-- END OF STATUS -->
 
