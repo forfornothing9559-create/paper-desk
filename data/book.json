@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.00516980719311959,
-   "marketCap": 4870834.39326669,
-   "liquidity": 293822.7435,
+   "lastPrice": 0.0052729424444896405,
+   "marketCap": 4957877.13431027,
+   "liquidity": 296005.6283,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796204235805,
+   "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+   "pool": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+   "symbol": "INFINITE",
+   "name": "INFINITE",
+   "marketCap": 179481.520230694,
+   "liquidity": 39444.7241,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00018470816125670215,
+   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796204235805-daKZvB-analyst: score",
+   "pacific": "Dec 02, 01:37:15 PT"
+  },
   {
    "at": 1796203516302,
    "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
@@ -3204,22 +3220,6 @@
    "why": "Score 58, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796122755526-9Pq7aL-analyst: score",
    "pacific": "Dec 01, 02:59:15 PT"
-  },
-  {
-   "at": 1796122755526,
-   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "pool": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
-   "symbol": "PUMPCHAN",
-   "name": "PUMPCHAN",
-   "marketCap": 8076309.84962742,
-   "liquidity": 227577.9045,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0081594659019284,
-   "why": "Market cap $8.1M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1796122755526-Fo2HAw-scanner: market cap",
-   "pacific": "Dec 01, 02:59:15 PT"
   }
  ],
  "trades": [
@@ -4654,7 +4654,7 @@
   "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": "scanner: liquidity",
   "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump": "scanner: liquidity",
   "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump": "risk:Cash is under the $10 ticket.",
-  "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "risk:Cash is under the $10 ticket.",
+  "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": "analyst: score",
   "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": "scanner: liquidity",
   "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": "analyst: score",
   "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump": "scanner: liquidity",
@@ -4689,5 +4689,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796203516302
+ "lastScanAt": 1796204235805
 }
