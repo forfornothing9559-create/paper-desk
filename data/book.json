@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005084651514612984,
-   "marketCap": 4783616.38068593,
-   "liquidity": 290383.9133,
+   "lastPrice": 0.004915802004947052,
+   "marketCap": 4639521.46976519,
+   "liquidity": 286379.3415,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,22 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796230886453,
+   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+   "symbol": "Jellykit",
+   "name": "Jellykit",
+   "marketCap": 466861.587385767,
+   "liquidity": 56946.2644,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004873571771504169,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796230886453-As3rxG-risk: block",
+   "pacific": "Dec 02, 09:01:26 PT"
+  },
   {
    "at": 1796230171240,
    "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1796140876098-8J69rb-risk: block",
    "pacific": "Dec 01, 08:01:16 PT"
-  },
-  {
-   "at": 1796140876098,
-   "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-   "pool": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
-   "symbol": "WINSTON",
-   "name": "WINSTON",
-   "marketCap": 123556.846374666,
-   "liquidity": 31396.4388,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001231408330265735,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1796140876098-7Y2CVb-risk: block",
-   "pacific": "Dec 01, 08:01:16 PT"
   }
  ],
  "trades": [
@@ -4670,7 +4670,7 @@
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "risk:Cash is under the $10 ticket.",
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
   "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket.",
-  "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "analyst: score",
+  "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "risk:Cash is under the $10 ticket.",
   "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "analyst: score"
  },
  "tradesTonight": 0,
@@ -4691,5 +4691,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796230171240
+ "lastScanAt": 1796230886453
 }
