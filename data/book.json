@@ -10,9 +10,9 @@
    "sizeUsd": 10,
    "openedAt": 1795534080000,
    "peakPrice": 0.007220292407475445,
-   "lastPrice": 0.005053582910006384,
-   "marketCap": 4754387.18231027,
-   "liquidity": 289621.4069,
+   "lastPrice": 0.005072210328744069,
+   "marketCap": 4771911.7710447,
+   "liquidity": 289587.8108,
    "score": 87,
    "url": "https://dexscreener.com/solana/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "dex": "pumpswap",
@@ -21,6 +21,38 @@
  ],
  "watches": [],
  "log": [
+  {
+   "at": 1796228724471,
+   "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+   "pool": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+   "symbol": "CatBoy",
+   "name": "CatBoy",
+   "marketCap": 1935494.14771487,
+   "liquidity": 103822.3464,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0019425666956882817,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1796228724471-7u5N2a-risk: block",
+   "pacific": "Dec 02, 08:25:24 PT"
+  },
+  {
+   "at": 1796228724471,
+   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "symbol": "JOB",
+   "name": "JOB",
+   "marketCap": 3852840.14848199,
+   "liquidity": 228040.5439,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.003981069858228575,
+   "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
+   "id": "1796228724471-9Pq7aL-risk: block",
+   "pacific": "Dec 02, 08:25:24 PT"
+  },
   {
    "at": 1796228003809,
    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
@@ -3188,38 +3220,6 @@
    "why": "Score 66, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
    "id": "1796140160090-3SGauS-analyst: score",
    "pacific": "Dec 01, 07:49:20 PT"
-  },
-  {
-   "at": 1796139435742,
-   "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-   "pool": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
-   "symbol": "WINSTON",
-   "name": "WINSTON",
-   "marketCap": 119407.809311548,
-   "liquidity": 30817.1417,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012110618348679527,
-   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796139435742-7Y2CVb-analyst: score",
-   "pacific": "Dec 01, 07:37:15 PT"
-  },
-  {
-   "at": 1796139435742,
-   "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
-   "pool": "5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s",
-   "symbol": "PEGE",
-   "name": "PEGE",
-   "marketCap": 1320467.90353434,
-   "liquidity": 90053.8383,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0013110122065223709,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1796139435742-3SGauS-risk: block",
-   "pacific": "Dec 01, 07:37:15 PT"
   }
  ],
  "trades": [
@@ -4625,7 +4625,7 @@
   "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
-  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
+  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "risk:Cash is under the $10 ticket.",
   "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6": "scanner: liquidity",
   "4HdH4EKBKCVaPD9f4TxdGhcWyhm259qKa7JHSGhMpump": "scanner: liquidity",
   "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": "scanner: liquidity",
@@ -4671,7 +4671,7 @@
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
   "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket.",
   "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": "risk:Cash is under the $10 ticket.",
-  "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "analyst: score"
+  "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-02",
@@ -4691,5 +4691,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796228003809
+ "lastScanAt": 1796228724471
 }
