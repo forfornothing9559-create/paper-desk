@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 574.7819481020199,
-   "score": 74,
+   "lastPrice": 574.0228843824855,
+   "score": 65,
    "queuedAt": 1796253982818,
-   "marketCap": 2321999.82922827,
-   "liquidity": 73280.7957,
+   "marketCap": 2321633.13344777,
+   "liquidity": 72979.5644,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1796299641723,
+   "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+   "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
+   "symbol": "QTC",
+   "name": "QTC",
+   "marketCap": 23775585.8477286,
+   "liquidity": 1745119.6107,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 63.33849826900049,
+   "why": "Market cap $23.8M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1796299641723-Bn9oW3-scanner: market cap",
+   "pacific": "Dec 03, 04:07:21 PT"
+  },
   {
    "at": 1796298919466,
    "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1796206406856-GeGrjn-risk: block",
    "pacific": "Dec 02, 02:13:26 PT"
-  },
-  {
-   "at": 1796205674540,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 3098162.29055983,
-   "liquidity": 204074.7231,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0031759302678347236,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1796205674540-9Pq7aL-risk: block",
-   "pacific": "Dec 02, 02:01:14 PT"
   }
  ],
  "trades": [
@@ -4773,7 +4773,8 @@
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "risk:Cash is under the $10 ticket.",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "risk:Cash is under the $10 ticket.",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "risk:Cash is under the $10 ticket.",
-  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket."
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
+  "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-03",
@@ -4793,5 +4794,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796298919466
+ "lastScanAt": 1796299641723
 }
