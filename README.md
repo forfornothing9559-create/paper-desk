@@ -7,27 +7,26 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 18:28:17 PT** |
-| Balance, by the desk's own count after costs | **$11.48** (started at $100.00) |
-| Cash | $4.17 |
-| Open paper trades | 1 of 4 allowed |
-| Coins waiting for a dip | 2 |
-| Rows in the ledger | 105 (52 closed trades) |
+| Last read of the market | **Dec 02, 18:40:18 PT** |
+| Balance, by the desk's own count after costs | **$11.36** (started at $100.00) |
+| Cash | $11.36 |
+| Open paper trades | 0 of 4 allowed |
+| Coins waiting for a dip | 5 |
+| Rows in the ledger | 106 (53 closed trades) |
 
-**Score:** 52 closed trades over 8 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 53 closed trades over 8 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
 ### Open paper trades
 
-| Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
-|---|---|---|---|---|---|
-| Warren | Dec 02, 17:10:00 PT | $10.00 | $0.0414 | $0.0312 | $7.31 |
+None.
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 106 | Dec 02, 18:29:00 PT | Warren | stop | $0.0307 | +$7.19 | -$2.81 |
 | 105 | Dec 02, 17:10:00 PT | Warren | dip buy | $0.0414 | -$10.00 |  |
 | 104 | Dec 02, 17:10:00 PT | Jellykit | stop | $0.000429 | +$7.19 | -$2.81 |
 | 103 | Dec 02, 15:41:00 PT | Jellykit | dip buy | $0.000579 | -$10.00 |  |
@@ -37,7 +36,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 99 | Nov 28, 15:38:00 PT | STEADY | stop | $0.000163 | +$7.26 | -$2.74 |
 | 98 | Nov 28, 15:16:00 PT | STEADY | dip buy | $0.000218 | -$10.00 |  |
 | 97 | Nov 28, 14:48:00 PT | MoonBoy | stop | $0.000823 | +$7.18 | -$2.82 |
-| 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
 
 <!-- END OF STATUS -->
 
