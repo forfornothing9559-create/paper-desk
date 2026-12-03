@@ -7,14 +7,14 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 17:03:38 PT** |
-| Balance, by the desk's own count after costs | **$14.41** (started at $100.00) |
-| Cash | $6.98 |
+| Last read of the market | **Dec 02, 17:22:19 PT** |
+| Balance, by the desk's own count after costs | **$12.91** (started at $100.00) |
+| Cash | $4.17 |
 | Open paper trades | 1 of 4 allowed |
-| Coins waiting for a dip | 5 |
-| Rows in the ledger | 103 (51 closed trades) |
+| Coins waiting for a dip | 4 |
+| Rows in the ledger | 105 (52 closed trades) |
 
-**Score:** 51 closed trades over 7 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 52 closed trades over 8 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
@@ -22,12 +22,14 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| Jellykit | Dec 02, 15:41:00 PT | $10.00 | $0.000579 | $0.000444 | $7.43 |
+| Warren | Dec 02, 17:10:00 PT | $10.00 | $0.0414 | $0.0373 | $8.74 |
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 105 | Dec 02, 17:10:00 PT | Warren | dip buy | $0.0414 | -$10.00 |  |
+| 104 | Dec 02, 17:10:00 PT | Jellykit | stop | $0.000429 | +$7.19 | -$2.81 |
 | 103 | Dec 02, 15:41:00 PT | Jellykit | dip buy | $0.000579 | -$10.00 |  |
 | 102 | Dec 02, 15:23:00 PT | mihao | trail | $0.00430 | +$8.32 | -$1.68 |
 | 101 | Nov 28, 15:40:00 PT | BITCOINU | stop | $0.000125 | +$5.03 | -$4.97 |
@@ -36,8 +38,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 98 | Nov 28, 15:16:00 PT | STEADY | dip buy | $0.000218 | -$10.00 |  |
 | 97 | Nov 28, 14:48:00 PT | MoonBoy | stop | $0.000823 | +$7.18 | -$2.82 |
 | 96 | Nov 28, 13:19:00 PT | MoonBoy | dip buy | $0.00111 | -$10.00 |  |
-| 95 | Nov 28, 13:19:00 PT | JIMMY | trail | $0.000604 | +$10.36 | +$0.36 |
-| 94 | Nov 28, 10:32:00 PT | FIONA | stop | $0.000904 | +$7.22 | -$2.78 |
 
 <!-- END OF STATUS -->
 
