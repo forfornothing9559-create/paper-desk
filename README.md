@@ -7,8 +7,8 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 21:13:16 PT** |
-| Balance, by the desk's own count after costs | **$10.28** (started at $100.00) |
+| Last read of the market | **Dec 02, 21:27:16 PT** |
+| Balance, by the desk's own count after costs | **$10.10** (started at $100.00) |
 | Cash | $1.36 |
 | Open paper trades | 1 of 4 allowed |
 | Coins waiting for a dip | 4 |
@@ -22,7 +22,7 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| Warren | Dec 02, 19:48:00 PT | $10.00 | $0.0271 | $0.0249 | $8.92 |
+| Warren | Dec 02, 19:48:00 PT | $10.00 | $0.0271 | $0.0244 | $8.74 |
 
 ### Last 10 rows of the ledger
 
