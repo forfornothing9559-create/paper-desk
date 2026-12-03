@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 572.5130235731596,
+   "lastPrice": 574.7819481020199,
    "score": 74,
    "queuedAt": 1796253982818,
-   "marketCap": 2316464.41964168,
-   "liquidity": 73274.9171,
+   "marketCap": 2321999.82922827,
+   "liquidity": 73280.7957,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1796298919466,
+   "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+   "pool": "8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
+   "symbol": "WEIRDCORE",
+   "name": "WEIRDCORE",
+   "marketCap": 154031.729358853,
+   "liquidity": 28255.245,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00015700689710664695,
+   "why": "Score 69, need 70. Weakest layer: Momentum (already extended). No order sent.",
+   "id": "1796298919466-5Bca3o-analyst: score",
+   "pacific": "Dec 03, 03:55:19 PT"
+  },
   {
    "at": 1796298200432,
    "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
    "id": "1796205674540-9Pq7aL-risk: block",
    "pacific": "Dec 02, 02:01:14 PT"
-  },
-  {
-   "at": 1796205674540,
-   "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-   "pool": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
-   "symbol": "INFINITE",
-   "name": "INFINITE",
-   "marketCap": 156490.623961077,
-   "liquidity": 37031.3948,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00016335073089696907,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796205674540-daKZvB-analyst: score",
-   "pacific": "Dec 02, 02:01:14 PT"
   }
  ],
  "trades": [
@@ -4765,7 +4765,7 @@
   "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": "analyst: score",
   "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump": "scanner: liquidity",
   "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump": "scanner: liquidity",
-  "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump": "risk:Cash is under the $10 ticket.",
+  "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump": "analyst: score",
   "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": "risk:Cash is under the $10 ticket.",
   "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6": "analyst: score",
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": "scanner: liquidity",
@@ -4793,5 +4793,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796298200432
+ "lastScanAt": 1796298919466
 }
