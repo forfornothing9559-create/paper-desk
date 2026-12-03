@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 574.3196603677987,
+   "lastPrice": 575.2289309291363,
    "score": 83,
    "queuedAt": 1796253982818,
-   "marketCap": 2313194.78772531,
-   "liquidity": 83424.1942,
+   "marketCap": 2315427.00607082,
+   "liquidity": 83403.2251,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,54 @@
   }
  ],
  "log": [
+  {
+   "at": 1796338520065,
+   "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+   "pool": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
+   "symbol": "STRK",
+   "name": "STRK",
+   "marketCap": 283620616.814951,
+   "liquidity": 115961.1269,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.03584905009847851,
+   "why": "Market cap $283.6M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1796338520065-HsRpHQ-scanner: market cap",
+   "pacific": "Dec 03, 14:55:20 PT"
+  },
+  {
+   "at": 1796338520065,
+   "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+   "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+   "symbol": "q",
+   "name": "q",
+   "marketCap": 61784.6845499999,
+   "liquidity": 18475.6032,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000058685081353712685,
+   "why": "Liquidity $18.5K is under the $20K floor. No order sent.",
+   "id": "1796338520065-HZaqG2-scanner: liquidity",
+   "pacific": "Dec 03, 14:55:20 PT"
+  },
+  {
+   "at": 1796338520065,
+   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+   "symbol": "Warren",
+   "name": "Warren",
+   "marketCap": 247328.47272,
+   "liquidity": 60067.334,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.01194791718034005,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1796338520065-F48FcV-risk: block",
+   "pacific": "Dec 03, 14:55:20 PT"
+  },
   {
    "at": 1796337807600,
    "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
@@ -3172,54 +3220,6 @@
    "why": "Cleared scanner, analyst (81), brain, and risk. Executor is waiting for a 15% dip off the deepest-pool high. The queue price is not a fill. No order sent. Ticket stays $10.",
    "id": "1796265618471-As3rxG-executor: dip wait",
    "pacific": "Dec 02, 18:40:18 PT"
-  },
-  {
-   "at": 1796265618471,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-   "symbol": "Warren",
-   "name": "Warren",
-   "marketCap": 557120.2161,
-   "liquidity": 90465.9713,
-   "rule": "executor: dip wait",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.026537792377803893,
-   "why": "Cleared scanner, analyst (73), brain, and risk. Executor is waiting for a 15% dip off the deepest-pool high. The queue price is not a fill. No order sent. Ticket stays $10.",
-   "id": "1796265618471-F48FcV-executor: dip wait",
-   "pacific": "Dec 02, 18:40:18 PT"
-  },
-  {
-   "at": 1796264940000,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-   "symbol": "Warren",
-   "name": "Warren",
-   "marketCap": 668085.48702,
-   "liquidity": 98776.0929,
-   "rule": "risk: stop -25%",
-   "side": "sell",
-   "paperSize": 7.19,
-   "paperPrice": 0.03067940531742526,
-   "why": "PAPER ONLY. Stop was crossed. The fill is the price just read, $0.0307, which is -25.9% from the entry. It is not filled at the -25% line. Pool 3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391. 1.5% was taken on the buy and 1.5% on this sell. After-cost PnL -$2.81. No order sent.",
-   "id": "1796264940000-F48FcV-risk: stop -25%",
-   "pacific": "Dec 02, 18:29:00 PT"
-  },
-  {
-   "at": 1796264897342,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 464696.317980197,
-   "liquidity": 80653.1305,
-   "rule": "executor: drop watch",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00047600802876386286,
-   "why": "Dropped off the watch. Score fell to 48. No order sent.",
-   "id": "1796264897342-B34nXK-executor: drop watch",
-   "pacific": "Dec 02, 18:28:17 PT"
   }
  ],
  "trades": [
@@ -4757,7 +4757,7 @@
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
   "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "scanner: liquidity",
   "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "scanner: liquidity",
-  "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "analyst: score",
+  "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": "risk:Cash is under the $10 ticket.",
   "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": "executor: dip wait",
   "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": "scanner: liquidity",
   "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": "risk:Cash is under the $10 ticket.",
@@ -4775,9 +4775,10 @@
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
-  "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "analyst: score",
+  "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "scanner: liquidity",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
-  "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "analyst: score"
+  "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "analyst: score",
+  "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-03",
@@ -4797,5 +4798,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796337807600
+ "lastScanAt": 1796338520065
 }
