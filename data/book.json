@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 570.3156323838574,
+   "lastPrice": 572.4366106461879,
    "score": 65,
    "queuedAt": 1796253982818,
-   "marketCap": 2303954.56418311,
-   "liquidity": 66594.7213,
+   "marketCap": 2312522.86789171,
+   "liquidity": 66067.8184,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1796311155873,
+   "mint": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+   "pool": "DTa2dU78o4giffvDbNBavcQcBto9a5roAwiY5d8USDuo",
+   "symbol": "S-CLAUDIA",
+   "name": "S-CLAUDIA",
+   "marketCap": 419176.010841214,
+   "liquidity": 51138.2871,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000444719523613525,
+   "why": "Score 53, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796311155873-BWabxs-analyst: score",
+   "pacific": "Dec 03, 07:19:15 PT"
+  },
   {
    "at": 1796310436520,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
@@ -3204,22 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1796222238720-3gZmTY-risk: block",
    "pacific": "Dec 02, 06:37:18 PT"
-  },
-  {
-   "at": 1796221518666,
-   "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
-   "pool": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
-   "symbol": "CatBoy",
-   "name": "CatBoy",
-   "marketCap": 2070384.37466103,
-   "liquidity": 107882.6821,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.002077445252685709,
-   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796221518666-7u5N2a-analyst: score",
-   "pacific": "Dec 02, 06:25:18 PT"
   }
  ],
  "trades": [
@@ -4772,7 +4772,7 @@
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": "scanner: liquidity",
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "risk:Cash is under the $10 ticket.",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "risk:Cash is under the $10 ticket.",
-  "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "risk:Cash is under the $10 ticket.",
+  "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "analyst: score",
@@ -4796,5 +4796,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796310436520
+ "lastScanAt": 1796311155873
 }
