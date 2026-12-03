@@ -7,8 +7,8 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 16:49:42 PT** |
-| Balance, by the desk's own count after costs | **$15.69** (started at $100.00) |
+| Last read of the market | **Dec 02, 17:03:38 PT** |
+| Balance, by the desk's own count after costs | **$14.41** (started at $100.00) |
 | Cash | $6.98 |
 | Open paper trades | 1 of 4 allowed |
 | Coins waiting for a dip | 5 |
@@ -22,7 +22,7 @@ If *Last read* is more than about an hour old, the desk has stalled.
 
 | Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
 |---|---|---|---|---|---|
-| Jellykit | Dec 02, 15:41:00 PT | $10.00 | $0.000579 | $0.000520 | $8.72 |
+| Jellykit | Dec 02, 15:41:00 PT | $10.00 | $0.000579 | $0.000444 | $7.43 |
 
 ### Last 10 rows of the ledger
 
