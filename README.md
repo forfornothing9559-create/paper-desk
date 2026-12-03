@@ -7,27 +7,26 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 02, 22:06:23 PT** |
-| Balance, by the desk's own count after costs | **$8.65** (started at $100.00) |
-| Cash | $1.36 |
-| Open paper trades | 1 of 4 allowed |
+| Last read of the market | **Dec 02, 22:19:19 PT** |
+| Balance, by the desk's own count after costs | **$8.28** (started at $100.00) |
+| Cash | $8.28 |
+| Open paper trades | 0 of 4 allowed |
 | Coins waiting for a dip | 4 |
-| Rows in the ledger | 107 (53 closed trades) |
+| Rows in the ledger | 108 (54 closed trades) |
 
-**Score:** 53 closed trades over 8 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
+**Score:** 54 closed trades over 8 days. Enough to score. See FROZEN.md for the rule; the balance above is not the score.
 
 If *Last read* is more than about an hour old, the desk has stalled.
 
 ### Open paper trades
 
-| Coin | Bought (Pacific) | Paid | In at | Last price | Worth now, after costs |
-|---|---|---|---|---|---|
-| Warren | Dec 02, 19:48:00 PT | $10.00 | $0.0271 | $0.0204 | $7.29 |
+None.
 
 ### Last 10 rows of the ledger
 
 | # | Time (Pacific) | Coin | What | Price | Cash | After-cost result |
 |---|---|---|---|---|---|---|
+| 108 | Dec 02, 22:07:00 PT | Warren | stop | $0.0193 | +$6.92 | -$3.08 |
 | 107 | Dec 02, 19:48:00 PT | Warren | dip buy | $0.0271 | -$10.00 |  |
 | 106 | Dec 02, 18:29:00 PT | Warren | stop | $0.0307 | +$7.19 | -$2.81 |
 | 105 | Dec 02, 17:10:00 PT | Warren | dip buy | $0.0414 | -$10.00 |  |
@@ -37,7 +36,6 @@ If *Last read* is more than about an hour old, the desk has stalled.
 | 101 | Nov 28, 15:40:00 PT | BITCOINU | stop | $0.000125 | +$5.03 | -$4.97 |
 | 100 | Nov 28, 15:38:00 PT | BITCOINU | dip buy | $0.000242 | -$10.00 |  |
 | 99 | Nov 28, 15:38:00 PT | STEADY | stop | $0.000163 | +$7.26 | -$2.74 |
-| 98 | Nov 28, 15:16:00 PT | STEADY | dip buy | $0.000218 | -$10.00 |  |
 
 <!-- END OF STATUS -->
 
