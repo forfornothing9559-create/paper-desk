@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 573.8634733461271,
-   "score": 65,
+   "lastPrice": 572.169054977791,
+   "score": 74,
    "queuedAt": 1796253982818,
-   "marketCap": 2338952.83831365,
-   "liquidity": 83367.4766,
+   "marketCap": 2331652.06833152,
+   "liquidity": 83298.0775,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1796329158400,
+   "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+   "pool": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+   "symbol": "PQC",
+   "name": "PQC",
+   "marketCap": 144089.239646845,
+   "liquidity": 30984.3021,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00014956717984443885,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1796329158400-kQ7vLo-risk: block",
+   "pacific": "Dec 03, 12:19:18 PT"
+  },
+  {
+   "at": 1796329158400,
+   "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+   "pool": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+   "symbol": "TERMINUS",
+   "name": "TERMINUS",
+   "marketCap": 92419.9188527279,
+   "liquidity": 24965.9967,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009242242727805826,
+   "why": "Score 62, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796329158400-6aPXEr-analyst: score",
+   "pacific": "Dec 03, 12:19:18 PT"
+  },
   {
    "at": 1796328435614,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
@@ -3188,38 +3220,6 @@
    "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796249656433-7u5N2a-analyst: score",
    "pacific": "Dec 02, 14:14:16 PT"
-  },
-  {
-   "at": 1796249656433,
-   "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
-   "pool": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
-   "symbol": "BUFFETT",
-   "name": "BUFFETT",
-   "marketCap": 39146.58636,
-   "liquidity": 19082.4848,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000039146586363239655,
-   "why": "Liquidity $19.1K is under the $20K floor. No order sent.",
-   "id": "1796249656433-GeGrjn-scanner: liquidity",
-   "pacific": "Dec 02, 14:14:16 PT"
-  },
-  {
-   "at": 1796248220541,
-   "mint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
-   "pool": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
-   "symbol": "BUFFETT",
-   "name": "BUFFETT",
-   "marketCap": 42683.61299,
-   "liquidity": 20322.3679,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00004268361299462101,
-   "why": "Score 59, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796248220541-GeGrjn-analyst: score",
-   "pacific": "Dec 02, 13:50:20 PT"
   }
  ],
  "trades": [
@@ -4766,12 +4766,12 @@
   "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump": "scanner: liquidity",
   "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump": "scanner: liquidity",
   "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump": "analyst: score",
-  "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": "risk:Cash is under the $10 ticket.",
+  "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": "analyst: score",
   "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6": "analyst: score",
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": "scanner: liquidity",
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": "scanner: liquidity",
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "risk:Cash is under the $10 ticket.",
-  "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "analyst: score",
+  "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "risk:Cash is under the $10 ticket.",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
@@ -4797,5 +4797,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796328435614
+ "lastScanAt": 1796329158400
 }
