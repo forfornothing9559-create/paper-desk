@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796389082258,
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+   "symbol": "Pois",
+   "name": "Pois",
+   "marketCap": 3068174.99683403,
+   "liquidity": 155969.8766,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0030823488822665774,
+   "why": "Cash is under the $10 ticket. Score was 96. No order sent.",
+   "id": "1796389082258-CM65K3-risk: block",
+   "pacific": "Dec 04, 04:58:02 PT"
+  },
+  {
+   "at": 1796389082258,
+   "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+   "pool": "HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN",
+   "symbol": "QEPE",
+   "name": "QEPE",
+   "marketCap": 1641214.69072756,
+   "liquidity": 94080.2469,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0016435212243873327,
+   "why": "Score 55, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796389082258-9D45aL-analyst: score",
+   "pacific": "Dec 04, 04:58:02 PT"
+  },
+  {
    "at": 1796388585543,
    "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
    "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
@@ -3170,38 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796331324968-HZaqG2-analyst: score",
    "pacific": "Dec 03, 12:55:24 PT"
-  },
-  {
-   "at": 1796330608339,
-   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-   "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
-   "symbol": "JIMMY",
-   "name": "JIMMY",
-   "marketCap": 134394.014750377,
-   "liquidity": 35998.9405,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014392409382734403,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796330608339-38M2z4-risk: block",
-   "pacific": "Dec 03, 12:43:28 PT"
-  },
-  {
-   "at": 1796330608339,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 500389.794290793,
-   "liquidity": 82409.1407,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005085367255200246,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1796330608339-B34nXK-risk: block",
-   "pacific": "Dec 03, 12:43:28 PT"
   }
  ],
  "trades": [
@@ -4734,7 +4734,7 @@
   "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": "scanner: liquidity",
   "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump": "scanner: liquidity",
   "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump": "scanner: liquidity",
-  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score",
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "risk:Cash is under the $10 ticket.",
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": "risk:Cash is under the $10 ticket.",
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
   "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "scanner: liquidity",
@@ -4762,7 +4762,7 @@
   "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "analyst: score",
   "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap",
   "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "risk:Cash is under the $10 ticket.",
-  "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "risk:Cash is under the $10 ticket.",
+  "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "risk:Cash is under the $10 ticket.",
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "risk:Cash is under the $10 ticket.",
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket."
@@ -4785,5 +4785,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796388585543
+ "lastScanAt": 1796389082258
 }
