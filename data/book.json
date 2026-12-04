@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 573.3309961207352,
+   "lastPrice": 572.6916041272896,
    "score": 65,
    "queuedAt": 1796253982818,
-   "marketCap": 2309438.9419533,
-   "liquidity": 82449.1323,
+   "marketCap": 2307165.60575235,
+   "liquidity": 82527.5131,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,22 @@
   }
  ],
  "log": [
+  {
+   "at": 1796350877289,
+   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "symbol": "JOB",
+   "name": "JOB",
+   "marketCap": 6646377.4396195,
+   "liquidity": 298066.0612,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0068578393655277636,
+   "why": "Cash is under the $10 ticket. Score was 87. No order sent.",
+   "id": "1796350877289-9Pq7aL-risk: block",
+   "pacific": "Dec 03, 18:21:17 PT"
+  },
   {
    "at": 1796350168025,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -3204,22 +3220,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796278759861-F48FcV-analyst: score",
    "pacific": "Dec 02, 22:19:19 PT"
-  },
-  {
-   "at": 1796278020000,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-   "symbol": "Warren",
-   "name": "Warren",
-   "marketCap": 426692.18256,
-   "liquidity": 80444.1313,
-   "rule": "risk: stop -25%",
-   "side": "sell",
-   "paperSize": 6.92,
-   "paperPrice": 0.019348858928013114,
-   "why": "PAPER ONLY. Stop was crossed. The fill is the price just read, $0.0193, which is -28.7% from the entry. It is not filled at the -25% line. Pool 3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391. 1.5% was taken on the buy and 1.5% on this sell. After-cost PnL -$3.08. No order sent.",
-   "id": "1796278020000-F48FcV-risk: stop -25%",
-   "pacific": "Dec 02, 22:07:00 PT"
   }
  ],
  "trades": [
@@ -4716,7 +4716,7 @@
   "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
-  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
+  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "risk:Cash is under the $10 ticket.",
   "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6": "scanner: liquidity",
   "4HdH4EKBKCVaPD9f4TxdGhcWyhm259qKa7JHSGhMpump": "scanner: liquidity",
   "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": "scanner: liquidity",
@@ -4799,5 +4799,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796350168025
+ "lastScanAt": 1796350877289
 }
