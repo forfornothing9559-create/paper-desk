@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796418373958,
+   "mint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+   "pool": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
+   "symbol": "NIO",
+   "name": "NIO",
+   "marketCap": 1325954.539,
+   "liquidity": 136158.4915,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0013300651488174602,
+   "why": "Score 65, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796418373958-7SL2Vn-analyst: score",
+   "pacific": "Dec 04, 13:06:13 PT"
+  },
+  {
    "at": 1796417878628,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
    "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796370315087-9ebU8N-risk: block",
    "pacific": "Dec 03, 23:45:15 PT"
-  },
-  {
-   "at": 1796370315087,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-   "symbol": "Warren",
-   "name": "Warren",
-   "marketCap": 349561.72776,
-   "liquidity": 72864.4791,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.016645796562476837,
-   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1796370315087-F48FcV-analyst: score",
-   "pacific": "Dec 03, 23:45:15 PT"
   }
  ],
  "trades": [
@@ -4767,7 +4767,7 @@
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "scanner: liquidity",
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket.",
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "risk:Cash is under the $10 ticket.",
-  "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket."
+  "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-04",
@@ -4787,5 +4787,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796417878628
+ "lastScanAt": 1796418373958
 }
