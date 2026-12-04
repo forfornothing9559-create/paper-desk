@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 578.071406625027,
+   "lastPrice": 577.7961516479351,
    "score": 65,
    "queuedAt": 1796253982818,
-   "marketCap": 2318342.14589837,
-   "liquidity": 71301.3832,
+   "marketCap": 2317931.30739136,
+   "liquidity": 73528.6231,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1796366719106,
+   "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+   "pool": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+   "symbol": "OPCAT",
+   "name": "OPCAT",
+   "marketCap": 94093.81118,
+   "liquidity": 27563.113,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009409381117603874,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1796366719106-9ebU8N-risk: block",
+   "pacific": "Dec 03, 22:45:19 PT"
+  },
+  {
+   "at": 1796366719106,
+   "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+   "pool": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+   "symbol": "PQC",
+   "name": "PQC",
+   "marketCap": 445952.148300204,
+   "liquidity": 79464.5227,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00046616750545080954,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796366719106-7K52aY-risk: block",
+   "pacific": "Dec 03, 22:45:19 PT"
+  },
   {
    "at": 1796366005205,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -3188,38 +3220,6 @@
    "why": "Score 68, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1796302515803-4CxjZy-analyst: score",
    "pacific": "Dec 03, 04:55:15 PT"
-  },
-  {
-   "at": 1796302515803,
-   "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
-   "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
-   "symbol": "q",
-   "name": "q",
-   "marketCap": 247901.6561,
-   "liquidity": 35123.4519,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00024496467451071553,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1796302515803-HZaqG2-risk: block",
-   "pacific": "Dec 03, 04:55:15 PT"
-  },
-  {
-   "at": 1796301795951,
-   "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
-   "pool": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
-   "symbol": "TERMINUS",
-   "name": "TERMINUS",
-   "marketCap": 162281.750408722,
-   "liquidity": 31799.9572,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00016228615503272473,
-   "why": "Score 52, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796301795951-6aPXEr-analyst: score",
-   "pacific": "Dec 03, 04:43:15 PT"
   }
  ],
  "trades": [
@@ -4770,7 +4770,7 @@
   "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6": "analyst: score",
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": "scanner: liquidity",
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": "scanner: liquidity",
-  "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "analyst: score",
+  "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "risk:Cash is under the $10 ticket.",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
@@ -4779,7 +4779,7 @@
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
   "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "analyst: score",
   "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap",
-  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "analyst: score",
+  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "risk:Cash is under the $10 ticket.",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "analyst: score"
  },
@@ -4801,5 +4801,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796366005205
+ "lastScanAt": 1796366719106
 }
