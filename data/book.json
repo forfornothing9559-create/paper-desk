@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796402992738,
+   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "symbol": "FIONA",
+   "name": "FIONA",
+   "marketCap": 718803.784471469,
+   "liquidity": 97724.1404,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0007076543715273751,
+   "why": "Score 68, need 70. Weakest layer: Flow (235 buys / 334 sells). No order sent.",
+   "id": "1796402992738-B34nXK-analyst: score",
+   "pacific": "Dec 04, 08:49:52 PT"
+  },
+  {
+   "at": 1796402992738,
+   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "symbol": "QI",
+   "name": "QI",
+   "marketCap": 1081357.08494838,
+   "liquidity": 117828.5165,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0011351465075837093,
+   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796402992738-8TiMkg-analyst: score",
+   "pacific": "Dec 04, 08:49:52 PT"
+  },
+  {
    "at": 1796402494099,
    "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
    "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
@@ -3170,38 +3202,6 @@
    "why": "Score 54, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796355913677-F48FcV-analyst: score",
    "pacific": "Dec 03, 19:45:13 PT"
-  },
-  {
-   "at": 1796355913677,
-   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-   "symbol": "Jellykit",
-   "name": "Jellykit",
-   "marketCap": 139208.008942265,
-   "liquidity": 33770.7811,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014321870013010146,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796355913677-As3rxG-analyst: score",
-   "pacific": "Dec 03, 19:45:13 PT"
-  },
-  {
-   "at": 1796355913677,
-   "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-   "pool": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
-   "symbol": "PQC",
-   "name": "PQC",
-   "marketCap": 435083.671900669,
-   "liquidity": 78842.3375,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004548063489666747,
-   "why": "Score 67, need 70. Weakest layer: Flow (160 buys / 210 sells). No order sent.",
-   "id": "1796355913677-7K52aY-analyst: score",
-   "pacific": "Dec 03, 19:45:13 PT"
   }
  ],
  "trades": [
@@ -4615,7 +4615,7 @@
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
-  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "risk:Cash is under the $10 ticket.",
+  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "analyst: score",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
@@ -4755,7 +4755,7 @@
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "analyst: score",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
-  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "analyst: score",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "scanner: liquidity",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
@@ -4785,5 +4785,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796402494099
+ "lastScanAt": 1796402992738
 }
