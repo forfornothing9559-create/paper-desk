@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796415898170,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 7759369.68975528,
+   "liquidity": 413985.5064,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008200457768308592,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1796415898170-2j5SaS-risk: block",
+   "pacific": "Dec 04, 12:24:58 PT"
+  },
+  {
    "at": 1796415404313,
    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796370315087-7K52aY-analyst: score",
    "pacific": "Dec 03, 23:45:15 PT"
-  },
-  {
-   "at": 1796369594286,
-   "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
-   "pool": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
-   "symbol": "Jordglob",
-   "name": "Jordglob",
-   "marketCap": 82896.4224699171,
-   "liquidity": 22312.4137,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008242020839084764,
-   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796369594286-AwkjRL-analyst: score",
-   "pacific": "Dec 03, 23:33:14 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -4787,5 +4787,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796415404313
+ "lastScanAt": 1796415898170
 }
