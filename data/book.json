@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 575.6115675119842,
+   "lastPrice": 577.2254982008471,
    "score": 66,
    "queuedAt": 1796253982818,
-   "marketCap": 2318624.88378313,
-   "liquidity": 68394.7634,
+   "marketCap": 2325125.9690064,
+   "liquidity": 70483.2783,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1796361672358,
+   "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+   "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+   "symbol": "q",
+   "name": "q",
+   "marketCap": 98031.9447199999,
+   "liquidity": 23418.7717,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009803194471754077,
+   "why": "Cash is under the $10 ticket. Score was 91. No order sent.",
+   "id": "1796361672358-HZaqG2-risk: block",
+   "pacific": "Dec 03, 21:21:12 PT"
+  },
+  {
+   "at": 1796361672358,
+   "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+   "pool": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+   "symbol": "PQC",
+   "name": "PQC",
+   "marketCap": 403559.654084164,
+   "liquidity": 74650.2136,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004218533266444294,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796361672358-7K52aY-risk: block",
+   "pacific": "Dec 03, 21:21:12 PT"
+  },
   {
    "at": 1796360954573,
    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1796293877854-As3rxG-risk: block",
    "pacific": "Dec 03, 02:31:17 PT"
-  },
-  {
-   "at": 1796293877854,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-   "symbol": "Warren",
-   "name": "Warren",
-   "marketCap": 315242.95131,
-   "liquidity": 66948.8899,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.01500895292308196,
-   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796293877854-F48FcV-analyst: score",
-   "pacific": "Dec 03, 02:31:17 PT"
-  },
-  {
-   "at": 1796293157472,
-   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-   "symbol": "Jellykit",
-   "name": "Jellykit",
-   "marketCap": 224624.369299922,
-   "liquidity": 40994.0472,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00023458511966692976,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796293157472-As3rxG-analyst: score",
-   "pacific": "Dec 03, 02:19:17 PT"
   }
  ],
  "trades": [
@@ -4770,12 +4770,12 @@
   "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6": "analyst: score",
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": "scanner: liquidity",
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": "scanner: liquidity",
-  "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "analyst: score",
+  "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "risk:Cash is under the $10 ticket.",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
   "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
-  "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "analyst: score",
+  "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "risk:Cash is under the $10 ticket.",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
   "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "risk:Cash is under the $10 ticket.",
   "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap",
@@ -4801,5 +4801,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796360954573
+ "lastScanAt": 1796361672358
 }
