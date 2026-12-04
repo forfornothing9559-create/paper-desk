@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796388585543,
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "symbol": "Jesus",
+   "name": "Jesus",
+   "marketCap": 417833.5692,
+   "liquidity": 48032.3957,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004066972589274893,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796388585543-4nudep-risk: block",
+   "pacific": "Dec 04, 04:49:45 PT"
+  },
+  {
    "at": 1796388089000,
    "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
    "pool": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
    "id": "1796330608339-B34nXK-risk: block",
    "pacific": "Dec 03, 12:43:28 PT"
-  },
-  {
-   "at": 1796330608339,
-   "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-   "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
-   "symbol": "Warren",
-   "name": "Warren",
-   "marketCap": 365258.29494,
-   "liquidity": 75812.3155,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.01739606172248622,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796330608339-F48FcV-risk: block",
-   "pacific": "Dec 03, 12:43:28 PT"
   }
  ],
  "trades": [
@@ -4765,7 +4765,7 @@
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "risk:Cash is under the $10 ticket.",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "risk:Cash is under the $10 ticket.",
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "risk:Cash is under the $10 ticket.",
-  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "analyst: score"
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-04",
@@ -4785,5 +4785,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796388089000
+ "lastScanAt": 1796388585543
 }
