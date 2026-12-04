@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 574.5912266443828,
+   "lastPrice": 572.745813411451,
    "score": 74,
    "queuedAt": 1796253982818,
-   "marketCap": 2314515.28610173,
-   "liquidity": 82149.5076,
+   "marketCap": 2307139.73503956,
+   "liquidity": 82241.0387,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1796348717642,
+   "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+   "pool": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+   "symbol": "TERMINUS",
+   "name": "TERMINUS",
+   "marketCap": 58276.5565492456,
+   "liquidity": 19065.3407,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00005827813827344791,
+   "why": "Liquidity $19.1K is under the $20K floor. No order sent.",
+   "id": "1796348717642-6aPXEr-scanner: liquidity",
+   "pacific": "Dec 03, 17:45:17 PT"
+  },
+  {
+   "at": 1796348717642,
+   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "symbol": "FIONA",
+   "name": "FIONA",
+   "marketCap": 490916.427576962,
+   "liquidity": 82556.7783,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004989110882695886,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1796348717642-B34nXK-risk: block",
+   "pacific": "Dec 03, 17:45:17 PT"
+  },
   {
    "at": 1796348000515,
    "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1796276424505-4CxjZy-risk: block",
    "pacific": "Dec 02, 21:40:24 PT"
-  },
-  {
-   "at": 1796275636566,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 3997654.90401992,
-   "liquidity": 261398.9512,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.004244813029417147,
-   "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796275636566-4CxjZy-analyst: score",
-   "pacific": "Dec 02, 21:27:16 PT"
-  },
-  {
-   "at": 1796274796802,
-   "mint": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
-   "pool": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
-   "symbol": "ishoespeed",
-   "name": "ishoespeed",
-   "marketCap": 106516.852221354,
-   "liquidity": 24129.327,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011310887193582691,
-   "why": "Cash is under the $10 ticket. Score was 91. No order sent.",
-   "id": "1796274796802-BvDo9v-risk: block",
-   "pacific": "Dec 02, 21:13:16 PT"
   }
  ],
  "trades": [
@@ -4633,7 +4633,7 @@
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
-  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
+  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "risk:Cash is under the $10 ticket.",
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "risk:Cash is under the $10 ticket.",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
@@ -4766,7 +4766,7 @@
   "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump": "scanner: liquidity",
   "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump": "scanner: liquidity",
   "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump": "analyst: score",
-  "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": "analyst: score",
+  "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": "scanner: liquidity",
   "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6": "analyst: score",
   "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": "scanner: liquidity",
   "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": "scanner: liquidity",
@@ -4799,5 +4799,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796348000515
+ "lastScanAt": 1796348717642
 }
