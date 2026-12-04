@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796394046603,
+   "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+   "pool": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+   "symbol": "OPCAT",
+   "name": "OPCAT",
+   "marketCap": 123678.3956,
+   "liquidity": 31690.6431,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001236783955750843,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1796394046603-9ebU8N-risk: block",
+   "pacific": "Dec 04, 06:20:46 PT"
+  },
+  {
+   "at": 1796394046603,
+   "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+   "pool": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+   "symbol": "Jordglob",
+   "name": "Jordglob",
+   "marketCap": 67007.912409933,
+   "liquidity": 19957.7634,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00006700791240854161,
+   "why": "Liquidity $20K is under the $20K floor. No order sent.",
+   "id": "1796394046603-AwkjRL-scanner: liquidity",
+   "pacific": "Dec 04, 06:20:46 PT"
+  },
+  {
    "at": 1796393552224,
    "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
    "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1796339235322-As3rxG-risk: block",
    "pacific": "Dec 03, 15:07:15 PT"
-  },
-  {
-   "at": 1796338520065,
-   "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
-   "pool": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
-   "symbol": "STRK",
-   "name": "STRK",
-   "marketCap": 283620616.814951,
-   "liquidity": 115961.1269,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.03584905009847851,
-   "why": "Market cap $283.6M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1796338520065-HsRpHQ-scanner: market cap",
-   "pacific": "Dec 03, 14:55:20 PT"
-  },
-  {
-   "at": 1796338520065,
-   "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
-   "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
-   "symbol": "q",
-   "name": "q",
-   "marketCap": 61784.6845499999,
-   "liquidity": 18475.6032,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000058685081353712685,
-   "why": "Liquidity $18.5K is under the $20K floor. No order sent.",
-   "id": "1796338520065-HZaqG2-scanner: liquidity",
-   "pacific": "Dec 03, 14:55:20 PT"
   }
  ],
  "trades": [
@@ -4761,9 +4761,9 @@
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
   "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "analyst: score",
   "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap",
-  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "analyst: score",
+  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "risk:Cash is under the $10 ticket.",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
-  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "risk:Cash is under the $10 ticket.",
+  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "analyst: score",
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket."
  },
@@ -4785,5 +4785,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796393552224
+ "lastScanAt": 1796394046603
 }
