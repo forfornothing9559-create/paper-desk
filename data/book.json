@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796417385082,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 8192420.68456829,
+   "liquidity": 427481.4194,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008658125921093893,
+   "why": "Market cap $8.2M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1796417385082-2j5SaS-scanner: market cap",
+   "pacific": "Dec 04, 12:49:45 PT"
+  },
+  {
+   "at": 1796417385082,
+   "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+   "pool": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+   "symbol": "OPCAT",
+   "name": "OPCAT",
+   "marketCap": 53422.44019,
+   "liquidity": 19898.5457,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00005376947809653824,
+   "why": "Liquidity $19.9K is under the $20K floor. No order sent.",
+   "id": "1796417385082-9ebU8N-scanner: liquidity",
+   "pacific": "Dec 04, 12:49:45 PT"
+  },
+  {
    "at": 1796415898170,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
    "id": "1796370315087-9D45aL-risk: block",
    "pacific": "Dec 03, 23:45:15 PT"
-  },
-  {
-   "at": 1796370315087,
-   "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
-   "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
-   "symbol": "q",
-   "name": "q",
-   "marketCap": 48410.34496,
-   "liquidity": 16285.4042,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00005045041599272333,
-   "why": "Liquidity $16.3K is under the $20K floor. No order sent.",
-   "id": "1796370315087-HZaqG2-scanner: liquidity",
-   "pacific": "Dec 03, 23:45:15 PT"
-  },
-  {
-   "at": 1796370315087,
-   "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-   "pool": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
-   "symbol": "PQC",
-   "name": "PQC",
-   "marketCap": 376489.397918369,
-   "liquidity": 73048.0034,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0003918068449250271,
-   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796370315087-7K52aY-analyst: score",
-   "pacific": "Dec 03, 23:45:15 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -4761,7 +4761,7 @@
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
   "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": "analyst: score",
   "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap",
-  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "analyst: score",
+  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "scanner: liquidity",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "scanner: liquidity",
@@ -4787,5 +4787,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796416890660
+ "lastScanAt": 1796417385082
 }
