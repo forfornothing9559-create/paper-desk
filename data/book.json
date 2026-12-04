@@ -8,11 +8,11 @@
    "name": "BRK.Bx",
    "firstPrice": 579.1917185577056,
    "highPrice": 583.2451174818071,
-   "lastPrice": 577.5143772009579,
+   "lastPrice": 578.0586438881305,
    "score": 56,
    "queuedAt": 1796253982818,
-   "marketCap": 2314565.02702793,
-   "liquidity": 71604.5835,
+   "marketCap": 2318290.96123415,
+   "liquidity": 72744.6135,
    "url": "https://dexscreener.com/solana/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "dex": "meteora",
    "pairCreatedAt": 1788722037000,
@@ -21,6 +21,38 @@
   }
  ],
  "log": [
+  {
+   "at": 1796368158344,
+   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+   "symbol": "SQI",
+   "name": "SQI",
+   "marketCap": 185582.466926677,
+   "liquidity": 30393.2154,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00019590030334269918,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1796368158344-9NrYqx-risk: block",
+   "pacific": "Dec 03, 23:09:18 PT"
+  },
+  {
+   "at": 1796368158344,
+   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "symbol": "QI",
+   "name": "QI",
+   "marketCap": 1647875.55786446,
+   "liquidity": 148034.9222,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0017157878791534457,
+   "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796368158344-8TiMkg-analyst: score",
+   "pacific": "Dec 03, 23:09:18 PT"
+  },
   {
    "at": 1796367438690,
    "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
@@ -3188,38 +3220,6 @@
    "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
    "id": "1796304672391-9Pq7aL-risk: block",
    "pacific": "Dec 03, 05:31:12 PT"
-  },
-  {
-   "at": 1796303957887,
-   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-   "symbol": "Jellykit",
-   "name": "Jellykit",
-   "marketCap": 150689.20763257,
-   "liquidity": 33594.6673,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00015467599775590587,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796303957887-As3rxG-risk: block",
-   "pacific": "Dec 03, 05:19:17 PT"
-  },
-  {
-   "at": 1796303236641,
-   "mint": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
-   "pool": "DTa2dU78o4giffvDbNBavcQcBto9a5roAwiY5d8USDuo",
-   "symbol": "S-CLAUDIA",
-   "name": "S-CLAUDIA",
-   "marketCap": 3072254.77421139,
-   "liquidity": 120656.375,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0030952183875461426,
-   "why": "Score 57, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
-   "id": "1796303236641-BWabxs-analyst: score",
-   "pacific": "Dec 03, 05:07:16 PT"
   }
  ],
  "trades": [
@@ -4773,7 +4773,7 @@
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "risk:Cash is under the $10 ticket.",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
-  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "analyst: score",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "analyst: score",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
@@ -4781,7 +4781,8 @@
   "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz": "scanner: market cap",
   "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "analyst: score",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
-  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "analyst: score"
+  "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "analyst: score",
+  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-03",
@@ -4801,5 +4802,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796367438690
+ "lastScanAt": 1796368158344
 }
