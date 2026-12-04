@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796427793444,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 8038578.73340422,
+   "liquidity": 409345.2565,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008495538692719925,
+   "why": "Market cap $8M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1796427793444-2j5SaS-scanner: market cap",
+   "pacific": "Dec 04, 15:43:13 PT"
+  },
+  {
    "at": 1796426299717,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796380393802-9NrYqx-risk: block",
    "pacific": "Dec 04, 02:33:13 PT"
-  },
-  {
-   "at": 1796380393802,
-   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-   "symbol": "Jellykit",
-   "name": "Jellykit",
-   "marketCap": 173285.033735261,
-   "liquidity": 37755.8864,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00018003268601666473,
-   "why": "Score 63, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1796380393802-As3rxG-analyst: score",
-   "pacific": "Dec 04, 02:33:13 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "risk:Cash is under the $10 ticket.",
@@ -4788,5 +4788,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796427289218
+ "lastScanAt": 1796427793444
 }
