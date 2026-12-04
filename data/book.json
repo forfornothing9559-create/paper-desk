@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796387594130,
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "symbol": "Jesus",
+   "name": "Jesus",
+   "marketCap": 487902.8216,
+   "liquidity": 52071.0822,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00048324464394320857,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796387594130-4nudep-analyst: score",
+   "pacific": "Dec 04, 04:33:14 PT"
+  },
+  {
+   "at": 1796387594130,
+   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+   "symbol": "SQI",
+   "name": "SQI",
+   "marketCap": 158320.283507503,
+   "liquidity": 28386.3791,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00016820540385942666,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796387594130-9NrYqx-risk: block",
+   "pacific": "Dec 04, 04:33:14 PT"
+  },
+  {
    "at": 1796386874886,
    "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "pool": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
@@ -3170,38 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1796329158400-6aPXEr-analyst: score",
    "pacific": "Dec 03, 12:19:18 PT"
-  },
-  {
-   "at": 1796328435614,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 479294.402349085,
-   "liquidity": 79912.2227,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004834098519426055,
-   "why": "Score 67, need 70. Weakest layer: Flow (127 buys / 182 sells). No order sent.",
-   "id": "1796328435614-B34nXK-analyst: score",
-   "pacific": "Dec 03, 12:07:15 PT"
-  },
-  {
-   "at": 1796328435614,
-   "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
-   "pool": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
-   "symbol": "TERMINUS",
-   "name": "TERMINUS",
-   "marketCap": 95273.3785651793,
-   "liquidity": 25104.428,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00009527596443602111,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1796328435614-6aPXEr-risk: block",
-   "pacific": "Dec 03, 12:07:15 PT"
   }
  ],
  "trades": [
@@ -4764,8 +4764,8 @@
   "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "risk:Cash is under the $10 ticket.",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "risk:Cash is under the $10 ticket.",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
-  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "analyst: score",
-  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket."
+  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "risk:Cash is under the $10 ticket.",
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-04",
@@ -4785,5 +4785,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796386874886
+ "lastScanAt": 1796387594130
 }
