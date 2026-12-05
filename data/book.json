@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796438686579,
+   "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+   "symbol": "Suzy",
+   "name": "Suzy",
+   "marketCap": 226363.783037758,
+   "liquidity": 32480.9045,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002281097800274976,
+   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
+   "id": "1796438686579-HLXa8T-risk: block",
+   "pacific": "Dec 04, 18:44:46 PT"
+  },
+  {
+   "at": 1796438686579,
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "symbol": "Jesus",
+   "name": "Jesus",
+   "marketCap": 527663.4934,
+   "liquidity": 54378.1944,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005222918136509471,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796438686579-4nudep-risk: block",
+   "pacific": "Dec 04, 18:44:46 PT"
+  },
+  {
    "at": 1796438191921,
    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -3170,38 +3202,6 @@
    "why": "Score 54, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796392562537-9D45aL-analyst: score",
    "pacific": "Dec 04, 05:56:02 PT"
-  },
-  {
-   "at": 1796392063452,
-   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-   "symbol": "Jellykit",
-   "name": "Jellykit",
-   "marketCap": 196345.124792848,
-   "liquidity": 40289.1153,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00020399073192509172,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796392063452-As3rxG-risk: block",
-   "pacific": "Dec 04, 05:47:43 PT"
-  },
-  {
-   "at": 1796392063452,
-   "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-   "pool": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
-   "symbol": "OPCAT",
-   "name": "OPCAT",
-   "marketCap": 144764.6638,
-   "liquidity": 34722.8053,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014476466377994252,
-   "why": "Score 52, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796392063452-9ebU8N-analyst: score",
-   "pacific": "Dec 04, 05:47:43 PT"
   }
  ],
  "trades": [
@@ -4765,10 +4765,10 @@
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "analyst: score",
-  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "analyst: score",
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket.",
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "risk:Cash is under the $10 ticket.",
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket.",
-  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "analyst: score"
+  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-04",
@@ -4788,5 +4788,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796438191921
+ "lastScanAt": 1796438686579
 }
