@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796463949002,
+   "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+   "pool": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+   "symbol": "P=NIS",
+   "name": "P=NIS",
+   "marketCap": 634717.442020086,
+   "liquidity": 61194.7185,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006131557468353461,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1796463949002-8qaUqp-risk: block",
+   "pacific": "Dec 05, 01:45:49 PT"
+  },
+  {
    "at": 1796462965047,
    "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
    "pool": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
    "id": "1796405458243-7K52aY-risk: block",
    "pacific": "Dec 04, 09:30:58 PT"
-  },
-  {
-   "at": 1796404966578,
-   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
-   "symbol": "Jellykit",
-   "name": "Jellykit",
-   "marketCap": 168693.450516393,
-   "liquidity": 36574.5136,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00017585525157354709,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796404966578-As3rxG-risk: block",
-   "pacific": "Dec 04, 09:22:46 PT"
   }
  ],
  "trades": [
@@ -4769,7 +4769,7 @@
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "risk:Cash is under the $10 ticket.",
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket.",
   "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "risk:Cash is under the $10 ticket.",
-  "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "analyst: score"
+  "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-05",
@@ -4789,5 +4789,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796463456849
+ "lastScanAt": 1796463949002
 }
