@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796512995238,
+   "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+   "pool": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+   "symbol": "Blep",
+   "name": "Blep",
+   "marketCap": 96612.24536,
+   "liquidity": 21237.7434,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009662572849063545,
+   "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
+   "id": "1796512995238-5xpFkG-risk: block",
+   "pacific": "Dec 05, 15:23:15 PT"
+  },
+  {
    "at": 1796512503018,
    "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
    "pool": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796452558629-HLXa8T-analyst: score",
    "pacific": "Dec 04, 22:35:58 PT"
-  },
-  {
-   "at": 1796452064514,
-   "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
-   "pool": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
-   "symbol": "QI",
-   "name": "QI",
-   "marketCap": 3493913.89448202,
-   "liquidity": 128089.5915,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.003517095402861173,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1796452064514-9xtn8m-risk: block",
-   "pacific": "Dec 04, 22:27:44 PT"
   }
  ],
  "trades": [
@@ -4776,7 +4776,7 @@
   "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "risk:Cash is under the $10 ticket.",
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": "scanner: market cap",
   "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "risk:Cash is under the $10 ticket.",
-  "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "scanner: liquidity"
+  "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-05",
@@ -4796,5 +4796,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796512503018
+ "lastScanAt": 1796512995238
 }
