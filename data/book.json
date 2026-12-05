@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796498634259,
+   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+   "symbol": "SQI",
+   "name": "SQI",
+   "marketCap": 156686.395167613,
+   "liquidity": 26526.8362,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00016378695520156706,
+   "why": "Score 53, need 70. Weakest layer: Flow (60 buys / 84 sells). No order sent.",
+   "id": "1796498634259-9NrYqx-analyst: score",
+   "pacific": "Dec 05, 11:23:54 PT"
+  },
+  {
+   "at": 1796498634259,
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+   "symbol": "Pois",
+   "name": "Pois",
+   "marketCap": 1913799.34199845,
+   "liquidity": 117258.7271,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.001935919846306663,
+   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796498634259-CM65K3-analyst: score",
+   "pacific": "Dec 05, 11:23:54 PT"
+  },
+  {
    "at": 1796497636362,
    "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
    "pool": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1796438686579-4nudep-risk: block",
    "pacific": "Dec 04, 18:44:46 PT"
-  },
-  {
-   "at": 1796438191921,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 2280346.05160233,
-   "liquidity": 177274.9625,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0024029593413956904,
-   "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796438191921-4CxjZy-analyst: score",
-   "pacific": "Dec 04, 18:36:31 PT"
-  },
-  {
-   "at": 1796438191921,
-   "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-   "pool": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
-   "symbol": "ACT",
-   "name": "ACT",
-   "marketCap": 7549744.19730617,
-   "liquidity": 956016.2442,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007961992333529365,
-   "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796438191921-GJAFwW-analyst: score",
-   "pacific": "Dec 04, 18:36:31 PT"
   }
  ],
  "trades": [
@@ -4734,7 +4734,7 @@
   "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": "scanner: liquidity",
   "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump": "scanner: liquidity",
   "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump": "scanner: liquidity",
-  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "risk:Cash is under the $10 ticket.",
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": "analyst: score",
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": "risk:Cash is under the $10 ticket.",
   "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": "scanner: market cap",
   "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump": "scanner: liquidity",
@@ -4764,7 +4764,7 @@
   "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "scanner: liquidity",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
-  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "risk:Cash is under the $10 ticket.",
+  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "analyst: score",
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket.",
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "risk:Cash is under the $10 ticket.",
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket.",
@@ -4793,5 +4793,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796498129668
+ "lastScanAt": 1796498634259
 }
