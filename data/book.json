@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796486743600,
+   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+   "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+   "symbol": "QAURA",
+   "name": "QAURA",
+   "marketCap": 1008601.28559698,
+   "liquidity": 67717.5824,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0010123928701946568,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796486743600-DCgFwo-risk: block",
+   "pacific": "Dec 05, 08:05:43 PT"
+  },
+  {
    "at": 1796486249559,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
    "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1796430770133-B34nXK-risk: block",
    "pacific": "Dec 04, 16:32:50 PT"
-  },
-  {
-   "at": 1796429775061,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 444944.074160286,
-   "liquidity": 72172.9381,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004547621526986806,
-   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796429775061-B34nXK-analyst: score",
-   "pacific": "Dec 04, 16:16:15 PT"
   }
  ],
  "trades": [
@@ -4771,7 +4771,8 @@
   "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "risk:Cash is under the $10 ticket.",
   "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "risk:Cash is under the $10 ticket.",
   "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": "risk:Cash is under the $10 ticket.",
-  "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": "scanner: market cap"
+  "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": "scanner: market cap",
+  "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-05",
@@ -4791,5 +4792,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796486249559
+ "lastScanAt": 1796486743600
 }
