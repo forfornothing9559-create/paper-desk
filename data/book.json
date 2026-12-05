@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796509042902,
+   "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+   "pool": "2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
+   "symbol": "QBTC",
+   "name": "QBTC",
+   "marketCap": 226583.384802636,
+   "liquidity": 31198.2407,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002206664317819972,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796509042902-HuY8cS-risk: block",
+   "pacific": "Dec 05, 14:17:22 PT"
+  },
+  {
+   "at": 1796509042902,
+   "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+   "pool": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+   "symbol": "FEPE",
+   "name": "FEPE",
+   "marketCap": 143730.948,
+   "liquidity": 23234.118,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00014498796038311192,
+   "why": "Cash is under the $10 ticket. Score was 91. No order sent.",
+   "id": "1796509042902-5pw5jA-risk: block",
+   "pacific": "Dec 05, 14:17:22 PT"
+  },
+  {
    "at": 1796508046861,
    "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
    "pool": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
@@ -3170,38 +3202,6 @@
    "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796449105203-CM65K3-analyst: score",
    "pacific": "Dec 04, 21:38:25 PT"
-  },
-  {
-   "at": 1796448610322,
-   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
-   "symbol": "SQI",
-   "name": "SQI",
-   "marketCap": 103052.759604361,
-   "liquidity": 21540.261,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011023503099595162,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1796448610322-9NrYqx-risk: block",
-   "pacific": "Dec 04, 21:30:10 PT"
-  },
-  {
-   "at": 1796448610322,
-   "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
-   "pool": "JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry",
-   "symbol": "BB84",
-   "name": "BB84",
-   "marketCap": 120861.054641951,
-   "liquidity": 30200.9105,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001421901281545718,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796448610322-BB843o-risk: block",
-   "pacific": "Dec 04, 21:30:10 PT"
   }
  ],
  "trades": [
@@ -4773,9 +4773,9 @@
   "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": "risk:Cash is under the $10 ticket.",
   "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": "scanner: market cap",
   "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": "risk:Cash is under the $10 ticket.",
-  "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "analyst: score",
+  "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "risk:Cash is under the $10 ticket.",
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": "scanner: market cap",
-  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "analyst: score"
+  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-05",
@@ -4795,5 +4795,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796508545264
+ "lastScanAt": 1796509042902
 }
