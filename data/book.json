@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796490200630,
+   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "symbol": "JOB",
+   "name": "JOB",
+   "marketCap": 3941942.97947437,
+   "liquidity": 209926.3969,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.004046747374967752,
+   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
+   "id": "1796490200630-9Pq7aL-risk: block",
+   "pacific": "Dec 05, 09:03:20 PT"
+  },
+  {
    "at": 1796489705804,
    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
    "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
    "id": "1796432747362-4CxjZy-risk: block",
    "pacific": "Dec 04, 17:05:47 PT"
-  },
-  {
-   "at": 1796432747362,
-   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
-   "symbol": "SQI",
-   "name": "SQI",
-   "marketCap": 119446.516120223,
-   "liquidity": 22755.9973,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012608738915404196,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1796432747362-9NrYqx-risk: block",
-   "pacific": "Dec 04, 17:05:47 PT"
   }
  ],
  "trades": [
@@ -4698,7 +4698,7 @@
   "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
-  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
+  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "risk:Cash is under the $10 ticket.",
   "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6": "scanner: liquidity",
   "4HdH4EKBKCVaPD9f4TxdGhcWyhm259qKa7JHSGhMpump": "scanner: liquidity",
   "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": "scanner: liquidity",
@@ -4792,5 +4792,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796489705804
+ "lastScanAt": 1796490200630
 }
