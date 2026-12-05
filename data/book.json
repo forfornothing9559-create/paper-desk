@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796507057596,
+   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "symbol": "FIONA",
+   "name": "FIONA",
+   "marketCap": 378579.485061226,
+   "liquidity": 66887.9226,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0003847453856737044,
+   "why": "Score 59, need 70. Weakest layer: Flow (79 buys / 108 sells). No order sent.",
+   "id": "1796507057596-B34nXK-analyst: score",
+   "pacific": "Dec 05, 13:44:17 PT"
+  },
+  {
+   "at": 1796507057596,
+   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "symbol": "mihao",
+   "name": "mihao",
+   "marketCap": 2501289.23190821,
+   "liquidity": 189102.9809,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0026587004454904474,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1796507057596-4CxjZy-risk: block",
+   "pacific": "Dec 05, 13:44:17 PT"
+  },
+  {
    "at": 1796506562368,
    "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
    "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
@@ -3170,38 +3202,6 @@
    "why": "Liquidity $19.4K is under the $20K floor. No order sent.",
    "id": "1796448112904-9NrYqx-scanner: liquidity",
    "pacific": "Dec 04, 21:21:52 PT"
-  },
-  {
-   "at": 1796447611883,
-   "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-   "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-   "symbol": "Suzy",
-   "name": "Suzy",
-   "marketCap": 334186.451402072,
-   "liquidity": 40429.5652,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0003446854596478635,
-   "why": "Score 61, need 70. Weakest layer: Flow (163 buys / 218 sells). No order sent.",
-   "id": "1796447611883-HLXa8T-analyst: score",
-   "pacific": "Dec 04, 21:13:31 PT"
-  },
-  {
-   "at": 1796447611883,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 2473642.48335656,
-   "liquidity": 188581.3178,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0026383720381658385,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1796447611883-4CxjZy-risk: block",
-   "pacific": "Dec 04, 21:13:31 PT"
   }
  ],
  "trades": [
@@ -4615,8 +4615,8 @@
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
-  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "risk:Cash is under the $10 ticket.",
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "analyst: score",
+  "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "risk:Cash is under the $10 ticket.",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": "scanner: market cap",
@@ -4795,5 +4795,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796506562368
+ "lastScanAt": 1796507057596
 }
