@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796462470654,
+   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "pool": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+   "symbol": "VINE",
+   "name": "VINE",
+   "marketCap": 7286862.85028073,
+   "liquidity": 1169639.5515,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007287195142874534,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796462470654-6AJcP7-risk: block",
+   "pacific": "Dec 05, 01:21:10 PT"
+  },
+  {
    "at": 1796461472213,
    "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
    "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1796404473458-9ebU8N-risk: block",
    "pacific": "Dec 04, 09:14:33 PT"
-  },
-  {
-   "at": 1796404473458,
-   "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
-   "pool": "HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN",
-   "symbol": "QEPE",
-   "name": "QEPE",
-   "marketCap": 937114.367523684,
-   "liquidity": 66166.2466,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0010080462099854672,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1796404473458-9D45aL-risk: block",
-   "pacific": "Dec 04, 09:14:33 PT"
   }
  ],
  "trades": [
@@ -4622,7 +4622,7 @@
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": "scanner: market cap",
   "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": "risk: trail 40%",
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": "scanner: market cap",
-  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": "analyst: score",
+  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": "risk:Cash is under the $10 ticket.",
   "4Ye6Y6Vaic8cyPdfW2f9PcLhXkysBtSmV84G8X7spump": "risk: stop -25%",
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": "analyst: score",
   "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": "scanner: market cap",
@@ -4789,5 +4789,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796461975370
+ "lastScanAt": 1796462470654
 }
