@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796484768544,
+   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+   "symbol": "SQI",
+   "name": "SQI",
+   "marketCap": 187497.919147408,
+   "liquidity": 29306.5924,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00019792224898419536,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796484768544-9NrYqx-risk: block",
+   "pacific": "Dec 05, 07:32:48 PT"
+  },
+  {
    "at": 1796483776999,
    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
    "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 83. No order sent.",
    "id": "1796428292262-HLXa8T-risk: block",
    "pacific": "Dec 04, 15:51:32 PT"
-  },
-  {
-   "at": 1796428292262,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 7935736.24272182,
-   "liquidity": 409857.3085,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.008386850031841114,
-   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
-   "id": "1796428292262-2j5SaS-risk: block",
-   "pacific": "Dec 04, 15:51:32 PT"
   }
  ],
  "trades": [
@@ -4764,7 +4764,7 @@
   "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "scanner: liquidity",
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
-  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "analyst: score",
+  "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "risk:Cash is under the $10 ticket.",
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket.",
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "analyst: score",
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket.",
@@ -4791,5 +4791,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796484272863
+ "lastScanAt": 1796484768544
 }
