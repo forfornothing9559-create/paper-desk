@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796523877942,
+   "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+   "pool": "2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
+   "symbol": "QBTC",
+   "name": "QBTC",
+   "marketCap": 93095.0433392939,
+   "liquidity": 20112.3837,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009100351596057411,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796523877942-HuY8cS-risk: block",
+   "pacific": "Dec 05, 18:24:37 PT"
+  },
+  {
+   "at": 1796523877942,
+   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "symbol": "QI",
+   "name": "QI",
+   "marketCap": 622907.850790152,
+   "liquidity": 86748.0705,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006538987378710508,
+   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796523877942-8TiMkg-analyst: score",
+   "pacific": "Dec 05, 18:24:37 PT"
+  },
+  {
    "at": 1796523384053,
    "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
    "pool": "2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
@@ -3170,38 +3202,6 @@
    "why": "Market cap $8.2M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
    "id": "1796467430158-2j5SaS-scanner: market cap",
    "pacific": "Dec 05, 02:43:50 PT"
-  },
-  {
-   "at": 1796467430158,
-   "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-   "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-   "symbol": "Suzy",
-   "name": "Suzy",
-   "marketCap": 264698.153247304,
-   "liquidity": 36063.1872,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0002667398321782632,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796467430158-HLXa8T-analyst: score",
-   "pacific": "Dec 05, 02:43:50 PT"
-  },
-  {
-   "at": 1796467430158,
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-   "symbol": "QI",
-   "name": "QI",
-   "marketCap": 611016.60368491,
-   "liquidity": 83902.9898,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0006414156201545891,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796467430158-8TiMkg-risk: block",
-   "pacific": "Dec 05, 02:43:50 PT"
   }
  ],
  "trades": [
@@ -4755,7 +4755,7 @@
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "analyst: score",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
-  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "analyst: score",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "scanner: liquidity",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
@@ -4775,7 +4775,7 @@
   "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": "risk:Cash is under the $10 ticket.",
   "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "risk:Cash is under the $10 ticket.",
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": "scanner: market cap",
-  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "analyst: score",
+  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "risk:Cash is under the $10 ticket.",
   "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4796,5 +4796,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796523384053
+ "lastScanAt": 1796523877942
 }
