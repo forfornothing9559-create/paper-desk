@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796534770481,
+   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "pool": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+   "symbol": "VINE",
+   "name": "VINE",
+   "marketCap": 7267388.42570416,
+   "liquidity": 1188666.4482,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007269544254726691,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796534770481-6AJcP7-risk: block",
+   "pacific": "Dec 05, 21:26:10 PT"
+  },
+  {
+   "at": 1796534770481,
+   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "symbol": "mihao",
+   "name": "mihao",
+   "marketCap": 2651792.04372266,
+   "liquidity": 199336.2914,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0028186747340469506,
+   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796534770481-4CxjZy-analyst: score",
+   "pacific": "Dec 05, 21:26:10 PT"
+  },
+  {
    "at": 1796533782169,
    "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
    "pool": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1796477811065-BJL6Ug-risk: block",
    "pacific": "Dec 05, 05:36:51 PT"
-  },
-  {
-   "at": 1796477811065,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 2251137.88226412,
-   "liquidity": 174842.2457,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0023928064641084413,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1796477811065-4CxjZy-risk: block",
-   "pacific": "Dec 05, 05:36:51 PT"
-  },
-  {
-   "at": 1796477811065,
-   "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "symbol": "FIONA",
-   "name": "FIONA",
-   "marketCap": 383604.934337321,
-   "liquidity": 65311.0484,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00038985254783417786,
-   "why": "Score 67, need 70. Weakest layer: Flow (61 buys / 107 sells). No order sent.",
-   "id": "1796477811065-B34nXK-analyst: score",
-   "pacific": "Dec 05, 05:36:51 PT"
   }
  ],
  "trades": [
@@ -4616,13 +4616,13 @@
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "risk:Cash is under the $10 ticket.",
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "analyst: score",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": "scanner: market cap",
   "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": "risk: trail 40%",
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": "scanner: market cap",
-  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": "analyst: score",
+  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": "risk:Cash is under the $10 ticket.",
   "4Ye6Y6Vaic8cyPdfW2f9PcLhXkysBtSmV84G8X7spump": "risk: stop -25%",
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": "analyst: score",
   "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": "scanner: market cap",
@@ -4796,5 +4796,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796534274210
+ "lastScanAt": 1796534770481
 }
