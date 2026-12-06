@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796553139427,
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "symbol": "Jesus",
+   "name": "Jesus",
+   "marketCap": 265233.9329,
+   "liquidity": 41048.631,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002652339329039866,
+   "why": "Score 65, need 70. Weakest layer: Flow (108 buys / 160 sells). No order sent.",
+   "id": "1796553139427-4nudep-analyst: score",
+   "pacific": "Dec 06, 02:32:19 PT"
+  },
+  {
+   "at": 1796553139427,
+   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+   "symbol": "JIMMY",
+   "name": "JIMMY",
+   "marketCap": 174615.871801463,
+   "liquidity": 39900.0491,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00018699835219341353,
+   "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796553139427-38M2z4-analyst: score",
+   "pacific": "Dec 06, 02:32:19 PT"
+  },
+  {
    "at": 1796552644321,
    "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
    "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
@@ -3170,38 +3202,6 @@
    "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796502598734-CM65K3-analyst: score",
    "pacific": "Dec 05, 12:29:58 PT"
-  },
-  {
-   "at": 1796501606610,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 3806075.60684662,
-   "liquidity": 207183.7768,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.003907267698202305,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1796501606610-9Pq7aL-risk: block",
-   "pacific": "Dec 05, 12:13:26 PT"
-  },
-  {
-   "at": 1796501110772,
-   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-   "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
-   "symbol": "Fartcoin",
-   "name": "Fartcoin",
-   "marketCap": 53085821.6168419,
-   "liquidity": 3369757.8989,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.05311567700081938,
-   "why": "Market cap $53.1M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1796501110772-9BB6NF-scanner: market cap",
-   "pacific": "Dec 05, 12:05:10 PT"
   }
  ],
  "trades": [
@@ -4654,7 +4654,7 @@
   "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump": "analyst: score",
   "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": "scanner: liquidity",
   "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": "risk:Night loss stop. No new tickets.",
-  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "risk:Cash is under the $10 ticket.",
+  "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "analyst: score",
   "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": "scanner: market cap",
   "HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump": "risk:Night loss stop. No new tickets.",
   "488SaFq6wHF2z2k6NLSD3PtoSkXDNZaPkJwxze11pump": "analyst: score",
@@ -4765,7 +4765,7 @@
   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": "analyst: score",
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": "scanner: liquidity",
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": "analyst: score",
-  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "risk:Cash is under the $10 ticket.",
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "analyst: score",
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "risk:Cash is under the $10 ticket.",
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket.",
   "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "analyst: score",
@@ -4799,5 +4799,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796552644321
+ "lastScanAt": 1796553139427
 }
