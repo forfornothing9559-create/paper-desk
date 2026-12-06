@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796523384053,
+   "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+   "pool": "2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
+   "symbol": "QBTC",
+   "name": "QBTC",
+   "marketCap": 91735.1447519302,
+   "liquidity": 20108.8882,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000919392283501474,
+   "why": "Score 61, need 70. Weakest layer: Flow (9614 buys / 1665 sells). No order sent.",
+   "id": "1796523384053-HuY8cS-analyst: score",
+   "pacific": "Dec 05, 18:16:24 PT"
+  },
+  {
    "at": 1796522888834,
    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
    "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1796467430158-8TiMkg-risk: block",
    "pacific": "Dec 05, 02:43:50 PT"
-  },
-  {
-   "at": 1796466937704,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 7975356.06420262,
-   "liquidity": 401688.2735,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00842212763518669,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1796466937704-2j5SaS-risk: block",
-   "pacific": "Dec 05, 02:35:37 PT"
   }
  ],
  "trades": [
@@ -4775,7 +4775,7 @@
   "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": "risk:Cash is under the $10 ticket.",
   "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "risk:Cash is under the $10 ticket.",
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": "scanner: market cap",
-  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "scanner: liquidity",
+  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "analyst: score",
   "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4796,5 +4796,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796522888834
+ "lastScanAt": 1796523384053
 }
