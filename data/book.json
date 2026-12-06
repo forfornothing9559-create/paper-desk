@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796554127744,
+   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+   "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
+   "symbol": "HKR",
+   "name": "HKR",
+   "marketCap": 149838.7073,
+   "liquidity": 24914.5883,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00015145824099241045,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1796554127744-5DLMQu-risk: block",
+   "pacific": "Dec 06, 02:48:47 PT"
+  },
+  {
+   "at": 1796554127744,
+   "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+   "pool": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+   "symbol": "MEMESTONK",
+   "name": "MEMESTONK",
+   "marketCap": 2672223.57805589,
+   "liquidity": 113638.6036,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0026832193957855546,
+   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796554127744-CqsfiK-analyst: score",
+   "pacific": "Dec 06, 02:48:47 PT"
+  },
+  {
    "at": 1796553632709,
    "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
    "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
@@ -3170,38 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796504077751-4nudep-analyst: score",
    "pacific": "Dec 05, 12:54:37 PT"
-  },
-  {
-   "at": 1796503585221,
-   "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-   "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
-   "symbol": "SQI",
-   "name": "SQI",
-   "marketCap": 158222.182815864,
-   "liquidity": 27234.7399,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001670188682630259,
-   "why": "Score 64, need 70. Weakest layer: Flow (47 buys / 65 sells). No order sent.",
-   "id": "1796503585221-9NrYqx-analyst: score",
-   "pacific": "Dec 05, 12:46:25 PT"
-  },
-  {
-   "at": 1796503585221,
-   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-   "symbol": "Pois",
-   "name": "Pois",
-   "marketCap": 1855207.67864564,
-   "liquidity": 115493.7658,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00185821866107461,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796503585221-CM65K3-risk: block",
-   "pacific": "Dec 05, 12:46:25 PT"
   }
  ],
  "trades": [
@@ -4778,8 +4778,8 @@
   "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "risk:Cash is under the $10 ticket.",
   "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "risk:Cash is under the $10 ticket.",
   "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": "scanner: liquidity",
-  "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": "risk:Cash is under the $10 ticket.",
-  "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "analyst: score"
+  "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": "analyst: score",
+  "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-06",
@@ -4799,5 +4799,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796553632709
+ "lastScanAt": 1796554127744
 }
