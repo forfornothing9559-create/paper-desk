@@ -4,6 +4,54 @@
  "watches": [],
  "log": [
   {
+   "at": 1796541222222,
+   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+   "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+   "symbol": "QAURA",
+   "name": "QAURA",
+   "marketCap": 211971.003002729,
+   "liquidity": 33179.6057,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00021313301798530563,
+   "why": "Score 62, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
+   "id": "1796541222222-DCgFwo-analyst: score",
+   "pacific": "Dec 05, 23:13:42 PT"
+  },
+  {
+   "at": 1796541222222,
+   "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+   "pool": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+   "symbol": "Blep",
+   "name": "Blep",
+   "marketCap": 186436.4342,
+   "liquidity": 31414.7654,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00018687060911349066,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796541222222-5xpFkG-analyst: score",
+   "pacific": "Dec 05, 23:13:42 PT"
+  },
+  {
+   "at": 1796541222222,
+   "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+   "pool": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+   "symbol": "FEPE",
+   "name": "FEPE",
+   "marketCap": 213444.8026,
+   "liquidity": 29757.4318,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00021344480264112232,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796541222222-5pw5jA-analyst: score",
+   "pacific": "Dec 05, 23:13:42 PT"
+  },
+  {
    "at": 1796540723484,
    "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
    "pool": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
@@ -3154,54 +3202,6 @@
    "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796487730336-HLXa8T-analyst: score",
    "pacific": "Dec 05, 08:22:10 PT"
-  },
-  {
-   "at": 1796487730336,
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-   "symbol": "QI",
-   "name": "QI",
-   "marketCap": 519794.527134484,
-   "liquidity": 75485.5962,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005444225644130579,
-   "why": "Score 67, need 70. Weakest layer: Flow (124 buys / 165 sells). No order sent.",
-   "id": "1796487730336-8TiMkg-analyst: score",
-   "pacific": "Dec 05, 08:22:10 PT"
-  },
-  {
-   "at": 1796487237238,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 3853361.50420305,
-   "liquidity": 204741.6379,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.003955810785058802,
-   "why": "Score 68, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1796487237238-9Pq7aL-analyst: score",
-   "pacific": "Dec 05, 08:13:57 PT"
-  },
-  {
-   "at": 1796486743600,
-   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
-   "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
-   "symbol": "QAURA",
-   "name": "QAURA",
-   "marketCap": 1008601.28559698,
-   "liquidity": 67717.5824,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0010123928701946568,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796486743600-DCgFwo-risk: block",
-   "pacific": "Dec 05, 08:05:43 PT"
   }
  ],
  "trades": [
@@ -4772,11 +4772,11 @@
   "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "risk:Cash is under the $10 ticket.",
   "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": "risk:Cash is under the $10 ticket.",
   "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": "scanner: market cap",
-  "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": "risk:Cash is under the $10 ticket.",
-  "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "risk:Cash is under the $10 ticket.",
+  "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": "analyst: score",
+  "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": "analyst: score",
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": "scanner: market cap",
   "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": "risk:Cash is under the $10 ticket.",
-  "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "risk:Cash is under the $10 ticket.",
+  "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "analyst: score",
   "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -4797,5 +4797,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796540723484
+ "lastScanAt": 1796541222222
 }
