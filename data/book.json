@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796597208978,
+   "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+   "pool": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+   "symbol": "TEST",
+   "name": "TEST",
+   "marketCap": 110372.585513309,
+   "liquidity": 23079.0271,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011343798402454162,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1796597208978-Wd77xH-risk: block",
+   "pacific": "Dec 06, 14:46:48 PT"
+  },
+  {
    "at": 1796596715225,
    "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
    "pool": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1796549168036-9Pq7aL-analyst: score",
    "pacific": "Dec 06, 01:26:08 PT"
-  },
-  {
-   "at": 1796549168036,
-   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
-   "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
-   "symbol": "QAURA",
-   "name": "QAURA",
-   "marketCap": 200516.014667856,
-   "liquidity": 32208.805,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00020449273027526728,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796549168036-DCgFwo-risk: block",
-   "pacific": "Dec 06, 01:26:08 PT"
   }
  ],
  "trades": [
@@ -4782,7 +4782,7 @@
   "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "analyst: score",
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": "scanner: liquidity",
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "risk:Cash is under the $10 ticket.",
-  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "analyst: score",
+  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "risk:Cash is under the $10 ticket.",
   "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "analyst: score",
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
@@ -4806,5 +4806,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796596715225
+ "lastScanAt": 1796597208978
 }
