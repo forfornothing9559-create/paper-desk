@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796553632709,
+   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+   "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
+   "symbol": "HKR",
+   "name": "HKR",
+   "marketCap": 148318.8879,
+   "liquidity": 25004.0612,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001483188878581393,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796553632709-5DLMQu-analyst: score",
+   "pacific": "Dec 06, 02:40:32 PT"
+  },
+  {
    "at": 1796553139427,
    "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
    "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
    "id": "1796503585221-CM65K3-risk: block",
    "pacific": "Dec 05, 12:46:25 PT"
-  },
-  {
-   "at": 1796502598734,
-   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-   "symbol": "Pois",
-   "name": "Pois",
-   "marketCap": 1790347.60285963,
-   "liquidity": 114179.3551,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0018098040273821594,
-   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796502598734-CM65K3-analyst: score",
-   "pacific": "Dec 05, 12:29:58 PT"
   }
  ],
  "trades": [
@@ -4779,7 +4779,7 @@
   "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": "risk:Cash is under the $10 ticket.",
   "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": "scanner: liquidity",
   "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": "risk:Cash is under the $10 ticket.",
-  "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "risk:Cash is under the $10 ticket."
+  "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-06",
@@ -4799,5 +4799,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796553139427
+ "lastScanAt": 1796553632709
 }
