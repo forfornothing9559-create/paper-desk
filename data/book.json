@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796667856628,
+   "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+   "pool": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+   "symbol": "Poppy",
+   "name": "Poppy",
+   "marketCap": 283204.077999717,
+   "liquidity": 38340.3092,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00027841504808186223,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796667856628-6SjiDj-risk: block",
+   "pacific": "Dec 07, 10:24:16 PT"
+  },
+  {
    "at": 1796667361993,
    "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
    "pool": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
    "id": "1796612597293-8TiMkg-risk: block",
    "pacific": "Dec 06, 19:03:17 PT"
-  },
-  {
-   "at": 1796612103889,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 2781013.20038528,
-   "liquidity": 208448.9858,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0029560287185016387,
-   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796612103889-4CxjZy-analyst: score",
-   "pacific": "Dec 06, 18:55:03 PT"
   }
  ],
  "trades": [
@@ -4795,7 +4795,7 @@
   "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": "scanner: liquidity",
   "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump": "scanner: liquidity",
   "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump": "analyst: score",
-  "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": "analyst: score"
+  "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-07",
@@ -4815,5 +4815,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796667361993
+ "lastScanAt": 1796667856628
 }
