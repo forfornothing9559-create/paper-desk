@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796661853327,
+   "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+   "pool": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
+   "symbol": "MINT",
+   "name": "MINT",
+   "marketCap": 97851.328417254,
+   "liquidity": 21130.8077,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001011554395914077,
+   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796661853327-DYHe8X-analyst: score",
+   "pacific": "Dec 07, 08:44:13 PT"
+  },
+  {
    "at": 1796661356768,
    "mint": "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
    "pool": "3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6",
@@ -3186,22 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Flow (85 buys / 134 sells). No order sent.",
    "id": "1796606635236-AUuCEH-analyst: score",
    "pacific": "Dec 06, 17:23:55 PT"
-  },
-  {
-   "at": 1796606635236,
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-   "symbol": "QI",
-   "name": "QI",
-   "marketCap": 958102.929786241,
-   "liquidity": 111024.3477,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001005770690575944,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796606635236-8TiMkg-risk: block",
-   "pacific": "Dec 06, 17:23:55 PT"
   }
  ],
  "trades": [
@@ -4792,7 +4792,7 @@
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "risk:Cash is under the $10 ticket.",
   "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "risk:Cash is under the $10 ticket.",
   "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": "risk:Cash is under the $10 ticket.",
-  "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": "scanner: liquidity",
+  "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": "analyst: score",
   "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump": "scanner: liquidity",
   "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump": "risk:Cash is under the $10 ticket."
  },
@@ -4814,5 +4814,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796661356768
+ "lastScanAt": 1796661853327
 }
