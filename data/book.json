@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796663340623,
+   "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+   "symbol": "AVA",
+   "name": "AVA",
+   "marketCap": 7700623.4962728,
+   "liquidity": 944172.6311,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00776388926198467,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1796663340623-DKu9ky-risk: block",
+   "pacific": "Dec 07, 09:09:00 PT"
+  },
+  {
    "at": 1796662845307,
    "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
    "pool": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1796609611424-4CxjZy-risk: block",
    "pacific": "Dec 06, 18:13:31 PT"
-  },
-  {
-   "at": 1796609611424,
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-   "symbol": "QI",
-   "name": "QI",
-   "marketCap": 936328.469815192,
-   "liquidity": 109957.6031,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0009917026195897854,
-   "why": "Score 58, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796609611424-8TiMkg-analyst: score",
-   "pacific": "Dec 06, 18:13:31 PT"
   }
  ],
  "trades": [
@@ -4787,7 +4787,7 @@
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
-  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "analyst: score",
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "risk:Cash is under the $10 ticket.",
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "scanner: liquidity",
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "risk:Cash is under the $10 ticket.",
   "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "analyst: score",
@@ -4814,5 +4814,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796662845307
+ "lastScanAt": 1796663340623
 }
