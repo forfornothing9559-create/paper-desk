@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796651368573,
+   "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+   "symbol": "AVA",
+   "name": "AVA",
+   "marketCap": 7230448.86530415,
+   "liquidity": 920582.6092,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007236311849678529,
+   "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796651368573-DKu9ky-analyst: score",
+   "pacific": "Dec 07, 05:49:28 PT"
+  },
+  {
    "at": 1796650869605,
    "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
    "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 86. No order sent.",
    "id": "1796598692572-8TiMkg-risk: block",
    "pacific": "Dec 06, 15:11:32 PT"
-  },
-  {
-   "at": 1796598197145,
-   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
-   "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
-   "symbol": "HKR",
-   "name": "HKR",
-   "marketCap": 82711.6157993463,
-   "liquidity": 21520.9964,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010572639114056503,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1796598197145-5DLMQu-risk: block",
-   "pacific": "Dec 06, 15:03:17 PT"
   }
  ],
  "trades": [
@@ -4787,7 +4787,7 @@
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
-  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "risk:Cash is under the $10 ticket.",
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "analyst: score",
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "risk:Cash is under the $10 ticket.",
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "risk:Cash is under the $10 ticket.",
   "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "risk:Cash is under the $10 ticket.",
@@ -4812,5 +4812,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796650869605
+ "lastScanAt": 1796651368573
 }
