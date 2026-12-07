@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796618544208,
+   "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+   "pool": "CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ",
+   "symbol": "QST",
+   "name": "QST",
+   "marketCap": 2357153.25420729,
+   "liquidity": 155936.6762,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0023557766594849107,
+   "why": "Score 65, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796618544208-AUuCEH-analyst: score",
+   "pacific": "Dec 06, 20:42:24 PT"
+  },
+  {
    "at": 1796618046653,
    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796565536930-5DLMQu-risk: block",
    "pacific": "Dec 06, 05:58:56 PT"
-  },
-  {
-   "at": 1796565536930,
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-   "symbol": "QI",
-   "name": "QI",
-   "marketCap": 801247.756190323,
-   "liquidity": 99843.5792,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008411114628369686,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796565536930-8TiMkg-risk: block",
-   "pacific": "Dec 06, 05:58:56 PT"
   }
  ],
  "trades": [
@@ -4783,7 +4783,7 @@
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": "scanner: liquidity",
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "risk:Cash is under the $10 ticket.",
   "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "scanner: liquidity",
-  "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "risk:Cash is under the $10 ticket.",
+  "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "analyst: score",
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
@@ -4808,5 +4808,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796618046653
+ "lastScanAt": 1796618544208
 }
