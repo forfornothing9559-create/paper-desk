@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796613092616,
+   "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+   "pool": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+   "symbol": "QBTC",
+   "name": "QBTC",
+   "marketCap": 157317.692633103,
+   "liquidity": 25636.7658,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00015945034896922236,
+   "why": "Score 62, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1796613092616-6XEE4Y-analyst: score",
+   "pacific": "Dec 06, 19:11:32 PT"
+  },
+  {
+   "at": 1796613092616,
+   "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+   "pool": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+   "symbol": "TEST",
+   "name": "TEST",
+   "marketCap": 77973.4508768811,
+   "liquidity": 19444.1382,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008013902212864309,
+   "why": "Liquidity $19.4K is under the $20K floor. No order sent.",
+   "id": "1796613092616-Wd77xH-scanner: liquidity",
+   "pacific": "Dec 06, 19:11:32 PT"
+  },
+  {
    "at": 1796612597293,
    "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
    "pool": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
@@ -3170,38 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1796561563823-4CxjZy-analyst: score",
    "pacific": "Dec 06, 04:52:43 PT"
-  },
-  {
-   "at": 1796561563823,
-   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
-   "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
-   "symbol": "QAURA",
-   "name": "QAURA",
-   "marketCap": 39888.3081966154,
-   "liquidity": 14154.9262,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000040104567873888166,
-   "why": "Liquidity $14.2K is under the $20K floor. No order sent.",
-   "id": "1796561563823-DCgFwo-scanner: liquidity",
-   "pacific": "Dec 06, 04:52:43 PT"
-  },
-  {
-   "at": 1796561057436,
-   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-   "symbol": "Pois",
-   "name": "Pois",
-   "marketCap": 1515759.55831614,
-   "liquidity": 112552.0932,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0015182205965543348,
-   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796561057436-CM65K3-analyst: score",
-   "pacific": "Dec 06, 04:44:17 PT"
   }
  ],
  "trades": [
@@ -4782,13 +4782,13 @@
   "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "scanner: liquidity",
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": "scanner: liquidity",
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "risk:Cash is under the $10 ticket.",
-  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "risk:Cash is under the $10 ticket.",
+  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "scanner: liquidity",
   "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "analyst: score",
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "scanner: liquidity",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "scanner: market cap",
-  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "risk:Cash is under the $10 ticket."
+  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-06",
@@ -4808,5 +4808,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796612597293
+ "lastScanAt": 1796613092616
 }
