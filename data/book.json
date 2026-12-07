@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796604149749,
+   "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+   "symbol": "AVA",
+   "name": "AVA",
+   "marketCap": 6663859.84990999,
+   "liquidity": 882532.2281,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.006666346739536481,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796604149749-DKu9ky-analyst: score",
+   "pacific": "Dec 06, 16:42:29 PT"
+  },
+  {
    "at": 1796603654454,
    "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
    "pool": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
@@ -3186,22 +3202,6 @@
    "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1796553139427-38M2z4-analyst: score",
    "pacific": "Dec 06, 02:32:19 PT"
-  },
-  {
-   "at": 1796552644321,
-   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
-   "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
-   "symbol": "HKR",
-   "name": "HKR",
-   "marketCap": 184786.9072,
-   "liquidity": 27962.033,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00018240982606436786,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1796552644321-5DLMQu-risk: block",
-   "pacific": "Dec 06, 02:24:04 PT"
   }
  ],
  "trades": [
@@ -4786,7 +4786,8 @@
   "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "risk:Cash is under the $10 ticket.",
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
-  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap"
+  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-06",
@@ -4806,5 +4807,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796603654454
+ "lastScanAt": 1796604149749
 }
