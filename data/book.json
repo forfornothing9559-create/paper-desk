@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796643895854,
+   "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+   "pool": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+   "symbol": "LAURA",
+   "name": "LAURA",
+   "marketCap": 4246121.56681259,
+   "liquidity": 145004.6291,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.004255098304315522,
+   "why": "Score 65, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796643895854-HaPNBJ-analyst: score",
+   "pacific": "Dec 07, 03:44:55 PT"
+  },
+  {
    "at": 1796643400338,
    "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
    "pool": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796590780676-Wd77xH-risk: block",
    "pacific": "Dec 06, 12:59:40 PT"
-  },
-  {
-   "at": 1796590283617,
-   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
-   "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
-   "symbol": "HKR",
-   "name": "HKR",
-   "marketCap": 114595.998126932,
-   "liquidity": 25935.0776,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014602154175870298,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1796590283617-5DLMQu-risk: block",
-   "pacific": "Dec 06, 12:51:23 PT"
   }
  ],
  "trades": [
@@ -4790,7 +4790,7 @@
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "analyst: score",
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "risk:Cash is under the $10 ticket.",
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "risk:Cash is under the $10 ticket.",
-  "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "risk:Cash is under the $10 ticket.",
+  "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "analyst: score",
   "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": "risk:Cash is under the $10 ticket.",
   "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": "analyst: score"
  },
@@ -4812,5 +4812,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796643400338
+ "lastScanAt": 1796643895854
 }
