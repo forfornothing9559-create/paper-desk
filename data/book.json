@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796623528018,
+   "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+   "pool": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+   "symbol": "QBTC",
+   "name": "QBTC",
+   "marketCap": 141345.604520298,
+   "liquidity": 24405.0059,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00014326173744901098,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796623528018-6XEE4Y-analyst: score",
+   "pacific": "Dec 06, 22:05:28 PT"
+  },
+  {
    "at": 1796622030576,
    "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
    "pool": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796571963251-4nudep-analyst: score",
    "pacific": "Dec 06, 07:46:03 PT"
-  },
-  {
-   "at": 1796571963251,
-   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
-   "pool": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
-   "symbol": "HKR",
-   "name": "HKR",
-   "marketCap": 67956.0409486558,
-   "liquidity": 19311.3695,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008686502970056772,
-   "why": "Liquidity $19.3K is under the $20K floor. No order sent.",
-   "id": "1796571963251-5DLMQu-scanner: liquidity",
-   "pacific": "Dec 06, 07:46:03 PT"
   }
  ],
  "trades": [
@@ -4788,7 +4788,7 @@
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "scanner: market cap",
-  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "risk:Cash is under the $10 ticket."
+  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-06",
@@ -4808,5 +4808,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796623029773
+ "lastScanAt": 1796623528018
 }
