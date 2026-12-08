@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796738791549,
+   "mint": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+   "pool": "2zxdJf35pxRRHWANdaV7qbi6xFpsw8cuN86oQzXFrKK8",
+   "symbol": "MIM",
+   "name": "MIM",
+   "marketCap": 192508.165853397,
+   "liquidity": 29979.1796,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001938764725333982,
+   "why": "Score 62, need 70. Weakest layer: Flow (8655 buys / 1048 sells). No order sent.",
+   "id": "1796738791549-6AJ1bD-analyst: score",
+   "pacific": "Dec 08, 06:06:31 PT"
+  },
+  {
    "at": 1796738288796,
    "mint": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
    "pool": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1796656862878-DKu9ky-risk: block",
    "pacific": "Dec 07, 07:21:02 PT"
-  },
-  {
-   "at": 1796656364426,
-   "mint": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump",
-   "pool": "GoqQzeAvbNJgNskyxZi15GfR26xGce6dCSjXZxKYqJsJ",
-   "symbol": "CALLOOOR",
-   "name": "CALLOOOR",
-   "marketCap": 35661.8040815607,
-   "liquidity": 19312.1451,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000036572008628250764,
-   "why": "Liquidity $19.3K is under the $20K floor. No order sent.",
-   "id": "1796656364426-A48KeW-scanner: liquidity",
-   "pacific": "Dec 07, 07:12:44 PT"
   }
  ],
  "trades": [
@@ -4801,7 +4801,7 @@
   "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": "risk:Cash is under the $10 ticket.",
   "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "analyst: score",
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": "risk:Cash is under the $10 ticket.",
-  "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": "risk:Cash is under the $10 ticket.",
+  "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": "analyst: score",
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4822,5 +4822,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796738288796
+ "lastScanAt": 1796738791549
 }
