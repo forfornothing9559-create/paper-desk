@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796756237457,
+   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+   "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+   "symbol": "Blip",
+   "name": "Blip",
+   "marketCap": 112891.385601653,
+   "liquidity": 31650.4155,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00012247498418601921,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796756237457-2V1VcR-risk: block",
+   "pacific": "Dec 08, 10:57:17 PT"
+  },
+  {
    "at": 1796755741110,
    "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
    "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $3.1K is under the $20K floor. No order sent.",
    "id": "1796699494769-HaPNBJ-scanner: liquidity",
    "pacific": "Dec 07, 19:11:34 PT"
-  },
-  {
-   "at": 1796698989224,
-   "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
-   "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
-   "symbol": "AVA",
-   "name": "AVA",
-   "marketCap": 8321587.47182979,
-   "liquidity": 976376.9884,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.008328335770333435,
-   "why": "Market cap $8.3M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1796698989224-DKu9ky-scanner: market cap",
-   "pacific": "Dec 07, 19:03:09 PT"
   }
  ],
  "trades": [
@@ -4781,7 +4781,7 @@
   "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": "analyst: score",
   "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "analyst: score",
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": "scanner: liquidity",
-  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "analyst: score",
+  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "risk:Cash is under the $10 ticket.",
   "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "scanner: liquidity",
   "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "analyst: score",
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
@@ -4823,5 +4823,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796755741110
+ "lastScanAt": 1796756237457
 }
