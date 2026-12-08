@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796765706234,
+   "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+   "symbol": "AVA",
+   "name": "AVA",
+   "marketCap": 8076162.88064985,
+   "liquidity": 967338.6672,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008082712155395166,
+   "why": "Market cap $8.1M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1796765706234-DKu9ky-scanner: market cap",
+   "pacific": "Dec 08, 13:35:06 PT"
+  },
+  {
+   "at": 1796765706234,
+   "mint": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
+   "pool": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+   "symbol": "SANTAHAT",
+   "name": "SANTAHAT",
+   "marketCap": 150390.96730144,
+   "liquidity": 30193.6852,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00015212375095325744,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796765706234-4it4au-risk: block",
+   "pacific": "Dec 08, 13:35:06 PT"
+  },
+  {
    "at": 1796765206528,
    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
    "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1796708434353-ngwxpG-risk: block",
    "pacific": "Dec 07, 21:40:34 PT"
-  },
-  {
-   "at": 1796708434353,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 3128673.98544183,
-   "liquidity": 219746.6598,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0033255694415150654,
-   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796708434353-4CxjZy-analyst: score",
-   "pacific": "Dec 07, 21:40:34 PT"
-  },
-  {
-   "at": 1796707939996,
-   "mint": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
-   "pool": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
-   "symbol": "Pistacio",
-   "name": "Pistacio",
-   "marketCap": 129801.553828356,
-   "liquidity": 41453.2314,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013305768432766006,
-   "why": "Score 55, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796707939996-FZqdw6-analyst: score",
-   "pacific": "Dec 07, 21:32:19 PT"
   }
  ],
  "trades": [
@@ -4787,7 +4787,7 @@
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
   "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": "analyst: score",
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
-  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "risk:Cash is under the $10 ticket.",
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "scanner: market cap",
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "scanner: liquidity",
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "risk:Cash is under the $10 ticket.",
   "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "scanner: liquidity",
@@ -4797,7 +4797,7 @@
   "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump": "analyst: score",
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": "risk:Cash is under the $10 ticket.",
   "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": "analyst: score",
-  "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": "analyst: score",
+  "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": "risk:Cash is under the $10 ticket.",
   "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": "risk:Cash is under the $10 ticket.",
   "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "analyst: score",
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": "risk:Cash is under the $10 ticket.",
@@ -4825,5 +4825,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796765206528
+ "lastScanAt": 1796765706234
 }
