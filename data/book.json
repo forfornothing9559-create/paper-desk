@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796723353977,
+   "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+   "pool": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+   "symbol": "BITCOINER",
+   "name": "BITCOINER",
+   "marketCap": 156082.816611482,
+   "liquidity": 37558.3682,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00015729663653747767,
+   "why": "Score 65, need 70. Weakest layer: Flow (72 buys / 104 sells). No order sent.",
+   "id": "1796723353977-CiYjMv-analyst: score",
+   "pacific": "Dec 08, 01:49:13 PT"
+  },
+  {
+   "at": 1796723353977,
+   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+   "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+   "symbol": "Blip",
+   "name": "Blip",
+   "marketCap": 231763.428048886,
+   "liquidity": 46609.5162,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00024489861541010906,
+   "why": "Score 66, need 70. Weakest layer: Flow (57 buys / 79 sells). No order sent.",
+   "id": "1796723353977-2V1VcR-analyst: score",
+   "pacific": "Dec 08, 01:49:13 PT"
+  },
+  {
    "at": 1796722858216,
    "mint": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
    "pool": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
@@ -3170,38 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1796644891474-AUuCEH-analyst: score",
    "pacific": "Dec 07, 04:01:31 PT"
-  },
-  {
-   "at": 1796644393370,
-   "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-   "pool": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
-   "symbol": "LAURA",
-   "name": "LAURA",
-   "marketCap": 4058272.46098848,
-   "liquidity": 142259.8336,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.004063364706329839,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1796644393370-HaPNBJ-risk: block",
-   "pacific": "Dec 07, 03:53:13 PT"
-  },
-  {
-   "at": 1796644393370,
-   "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
-   "pool": "CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ",
-   "symbol": "QST",
-   "name": "QST",
-   "marketCap": 2548537.38865213,
-   "liquidity": 162714.1703,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0025486521429618557,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1796644393370-AUuCEH-risk: block",
-   "pacific": "Dec 07, 03:53:13 PT"
   }
  ],
  "trades": [
@@ -4781,7 +4781,7 @@
   "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": "analyst: score",
   "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": "analyst: score",
   "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": "scanner: liquidity",
-  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "risk:Cash is under the $10 ticket.",
+  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": "analyst: score",
   "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": "scanner: liquidity",
   "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": "analyst: score",
   "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": "analyst: score",
@@ -4789,7 +4789,7 @@
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": "scanner: market cap",
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": "scanner: market cap",
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": "scanner: liquidity",
-  "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "risk:Cash is under the $10 ticket.",
+  "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": "analyst: score",
   "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": "scanner: liquidity",
   "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": "risk:Cash is under the $10 ticket.",
   "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": "scanner: liquidity",
@@ -4820,5 +4820,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796722858216
+ "lastScanAt": 1796723353977
 }
