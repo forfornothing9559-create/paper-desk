@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796757720140,
+   "mint": "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump",
+   "pool": "FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c",
+   "symbol": "PsyopAnime",
+   "name": "PsyopAnime",
+   "marketCap": 528661.82298777,
+   "liquidity": 120143.3815,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000528711394128327,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1796757720140-2nP9yK-risk: block",
+   "pacific": "Dec 08, 11:22:00 PT"
+  },
+  {
    "at": 1796757226693,
    "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "pool": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796700501669-4CxjZy-risk: block",
    "pacific": "Dec 07, 19:28:21 PT"
-  },
-  {
-   "at": 1796700501669,
-   "mint": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
-   "pool": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
-   "symbol": "SANTAHAT",
-   "name": "SANTAHAT",
-   "marketCap": 109586.343701989,
-   "liquidity": 24863.3617,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011059899849680531,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796700501669-4it4au-analyst: score",
-   "pacific": "Dec 07, 19:28:21 PT"
   }
  ],
  "trades": [
@@ -4799,7 +4799,7 @@
   "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": "analyst: score",
   "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": "risk:Cash is under the $10 ticket.",
   "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": "risk:Cash is under the $10 ticket.",
-  "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "analyst: score",
+  "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "risk:Cash is under the $10 ticket.",
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": "risk:Cash is under the $10 ticket.",
   "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": "analyst: score",
   "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": "analyst: score",
@@ -4823,5 +4823,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796757226693
+ "lastScanAt": 1796757720140
 }
