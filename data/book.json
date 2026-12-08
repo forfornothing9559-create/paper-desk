@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796737792554,
+   "mint": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
+   "pool": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
+   "symbol": "Pistacio",
+   "name": "Pistacio",
+   "marketCap": 127395.193524258,
+   "liquidity": 41006.947,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013061109432338302,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1796737792554-FZqdw6-risk: block",
+   "pacific": "Dec 08, 05:49:52 PT"
+  },
+  {
    "at": 1796736798243,
    "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "pool": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796655366734-6XEE4Y-analyst: score",
    "pacific": "Dec 07, 06:56:06 PT"
-  },
-  {
-   "at": 1796654375332,
-   "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
-   "pool": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
-   "symbol": "MINT",
-   "name": "MINT",
-   "marketCap": 122777.918989582,
-   "liquidity": 23286.7557,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001278570181456493,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796654375332-DYHe8X-analyst: score",
-   "pacific": "Dec 07, 06:39:35 PT"
   }
  ],
  "trades": [
@@ -4796,7 +4796,7 @@
   "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump": "scanner: liquidity",
   "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump": "analyst: score",
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": "risk:Cash is under the $10 ticket.",
-  "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": "analyst: score",
+  "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": "risk:Cash is under the $10 ticket.",
   "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": "risk:Cash is under the $10 ticket.",
   "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": "risk:Cash is under the $10 ticket.",
   "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "analyst: score",
@@ -4822,5 +4822,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796737297587
+ "lastScanAt": 1796737792554
 }
