@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796780184341,
+   "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+   "pool": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+   "symbol": "RUMORS",
+   "name": "RUMORS",
+   "marketCap": 201009.987582928,
+   "liquidity": 33492.6343,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00020406018960491117,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1796780184341-CV8u67-risk: block",
+   "pacific": "Dec 08, 17:36:24 PT"
+  },
+  {
    "at": 1796779193804,
    "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
    "pool": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
@@ -3186,22 +3202,6 @@
    "why": "Score 68, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1796722361407-9Pq7aL-analyst: score",
    "pacific": "Dec 08, 01:32:41 PT"
-  },
-  {
-   "at": 1796722361407,
-   "mint": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
-   "pool": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
-   "symbol": "Pistacio",
-   "name": "Pistacio",
-   "marketCap": 122145.611713439,
-   "liquidity": 40186.9995,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012535337398003894,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1796722361407-FZqdw6-risk: block",
-   "pacific": "Dec 08, 01:32:41 PT"
   }
  ],
  "trades": [
@@ -4806,7 +4806,7 @@
   "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": "analyst: score",
   "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": "scanner: market cap",
   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": "risk:Cash is under the $10 ticket.",
-  "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": "analyst: score"
+  "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-08",
@@ -4826,5 +4826,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796779689041
+ "lastScanAt": 1796780184341
 }
