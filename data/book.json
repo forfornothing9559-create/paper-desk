@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796816454039,
+   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "symbol": "QI",
+   "name": "QI",
+   "marketCap": 511314.074499602,
+   "liquidity": 81138.3011,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005367540535989193,
+   "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1796816454039-8TiMkg-analyst: score",
+   "pacific": "Dec 09, 03:40:54 PT"
+  },
+  {
+   "at": 1796816454039,
+   "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+   "pool": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+   "symbol": "LIANG",
+   "name": "LIANG",
+   "marketCap": 248043.971284539,
+   "liquidity": 39370.9522,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00026010622209982526,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796816454039-h649hR-risk: block",
+   "pacific": "Dec 09, 03:40:54 PT"
+  },
+  {
    "at": 1796815958471,
    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
    "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
@@ -3170,38 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1796759704044-DKu9ky-analyst: score",
    "pacific": "Dec 08, 11:55:04 PT"
-  },
-  {
-   "at": 1796759208831,
-   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-   "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
-   "symbol": "Blip",
-   "name": "Blip",
-   "marketCap": 106500.642232608,
-   "liquidity": 31774.2684,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011253853736067428,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796759208831-2V1VcR-risk: block",
-   "pacific": "Dec 08, 11:46:48 PT"
-  },
-  {
-   "at": 1796759208831,
-   "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-   "pool": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
-   "symbol": "LIANG",
-   "name": "LIANG",
-   "marketCap": 473345.879102975,
-   "liquidity": 53137.7171,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004933413187777697,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1796759208831-h649hR-risk: block",
-   "pacific": "Dec 08, 11:46:48 PT"
   }
  ],
  "trades": [
@@ -4755,7 +4755,7 @@
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "analyst: score",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
-  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "analyst: score",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "scanner: liquidity",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
@@ -4802,7 +4802,7 @@
   "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "analyst: score",
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": "risk:Cash is under the $10 ticket.",
   "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": "analyst: score",
-  "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": "analyst: score",
+  "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": "risk:Cash is under the $10 ticket.",
   "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": "analyst: score",
   "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": "scanner: market cap",
   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": "risk:Cash is under the $10 ticket.",
@@ -4831,5 +4831,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796815958471
+ "lastScanAt": 1796816454039
 }
