@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796778699536,
+   "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+   "pool": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+   "symbol": "SATINU",
+   "name": "SATINU",
+   "marketCap": 175274.71878832,
+   "liquidity": 30134.5416,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00017482497699197977,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1796778699536-wjtfbq-risk: block",
+   "pacific": "Dec 08, 17:11:39 PT"
+  },
+  {
+   "at": 1796778699536,
+   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "symbol": "QI",
+   "name": "QI",
+   "marketCap": 534100.254468071,
+   "liquidity": 81604.986,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005540136119863469,
+   "why": "Score 67, need 70. Weakest layer: Flow (83 buys / 102 sells). No order sent.",
+   "id": "1796778699536-8TiMkg-analyst: score",
+   "pacific": "Dec 08, 17:11:39 PT"
+  },
+  {
    "at": 1796778203297,
    "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
    "pool": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
@@ -3170,38 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796722361407-4it4au-analyst: score",
    "pacific": "Dec 08, 01:32:41 PT"
-  },
-  {
-   "at": 1796722361407,
-   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-   "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
-   "symbol": "Blip",
-   "name": "Blip",
-   "marketCap": 226065.582333515,
-   "liquidity": 45148.6657,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0002388778444253084,
-   "why": "Score 66, need 70. Weakest layer: Flow (75 buys / 98 sells). No order sent.",
-   "id": "1796722361407-2V1VcR-analyst: score",
-   "pacific": "Dec 08, 01:32:41 PT"
-  },
-  {
-   "at": 1796721373038,
-   "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-   "pool": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
-   "symbol": "ballhog",
-   "name": "ballhog",
-   "marketCap": 80054.3029708395,
-   "liquidity": 19574.7108,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008290822906063828,
-   "why": "Liquidity $19.6K is under the $20K floor. No order sent.",
-   "id": "1796721373038-3fWp9A-scanner: liquidity",
-   "pacific": "Dec 08, 01:16:13 PT"
   }
  ],
  "trades": [
@@ -4755,7 +4755,7 @@
   "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": "analyst: score",
   "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": "scanner: liquidity",
   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": "analyst: score",
-  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "risk:Cash is under the $10 ticket.",
+  "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": "analyst: score",
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "scanner: market cap",
   "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": "scanner: liquidity",
   "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj": "scanner: liquidity",
@@ -4798,7 +4798,7 @@
   "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": "risk:Cash is under the $10 ticket.",
   "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": "analyst: score",
   "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": "scanner: liquidity",
-  "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": "analyst: score",
+  "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": "risk:Cash is under the $10 ticket.",
   "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "analyst: score",
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": "risk:Cash is under the $10 ticket.",
   "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": "analyst: score",
@@ -4826,5 +4826,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796778203297
+ "lastScanAt": 1796778699536
 }
