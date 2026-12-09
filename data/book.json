@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796806023411,
+   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+   "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+   "symbol": "ETCHY",
+   "name": "ETCHY",
+   "marketCap": 2780508.29051162,
+   "liquidity": 174668.1504,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.003077630742003081,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1796806023411-GM8Eys-risk: block",
+   "pacific": "Dec 09, 00:47:03 PT"
+  },
+  {
+   "at": 1796806023411,
+   "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+   "pool": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+   "symbol": "RUMORS",
+   "name": "RUMORS",
+   "marketCap": 60140.0910882869,
+   "liquidity": 18868.1075,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000061174656055046,
+   "why": "Liquidity $18.9K is under the $20K floor. No order sent.",
+   "id": "1796806023411-CV8u67-scanner: liquidity",
+   "pacific": "Dec 09, 00:47:03 PT"
+  },
+  {
    "at": 1796805020518,
    "mint": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
    "pool": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
@@ -3170,38 +3202,6 @@
    "why": "Market cap $8M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
    "id": "1796749267105-DKu9ky-scanner: market cap",
    "pacific": "Dec 08, 09:01:07 PT"
-  },
-  {
-   "at": 1796749267105,
-   "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-   "pool": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
-   "symbol": "LIANG",
-   "name": "LIANG",
-   "marketCap": 547550.469518504,
-   "liquidity": 54168.3704,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005706804651453196,
-   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1796749267105-h649hR-analyst: score",
-   "pacific": "Dec 08, 09:01:07 PT"
-  },
-  {
-   "at": 1796749267105,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 2941034.75215103,
-   "liquidity": 212344.551,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0031261216979894717,
-   "why": "Cash is under the $10 ticket. Score was 88. No order sent.",
-   "id": "1796749267105-4CxjZy-risk: block",
-   "pacific": "Dec 08, 09:01:07 PT"
   }
  ],
  "trades": [
@@ -4806,8 +4806,8 @@
   "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": "analyst: score",
   "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": "scanner: market cap",
   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": "risk:Cash is under the $10 ticket.",
-  "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": "analyst: score",
-  "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": "analyst: score",
+  "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": "scanner: liquidity",
+  "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": "risk:Cash is under the $10 ticket.",
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": "risk:Cash is under the $10 ticket.",
   "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": "risk:Cash is under the $10 ticket.",
   "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": "analyst: score",
@@ -4831,5 +4831,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796805524254
+ "lastScanAt": 1796806023411
 }
