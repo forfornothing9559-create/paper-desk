@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796913037801,
+   "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+   "pool": "HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E",
+   "symbol": "HOLD",
+   "name": "HOLD",
+   "marketCap": 966866.534568703,
+   "liquidity": 200292.534,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0009695734191339483,
+   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
+   "id": "1796913037801-qrzxt6-risk: block",
+   "pacific": "Dec 10, 06:30:37 PT"
+  },
+  {
    "at": 1796912538359,
    "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
    "pool": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
@@ -3186,22 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1796845895482-NV2RYH-analyst: score",
    "pacific": "Dec 09, 11:51:35 PT"
-  },
-  {
-   "at": 1796845895482,
-   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-   "symbol": "LAURA",
-   "name": "LAURA",
-   "marketCap": 203052.659117639,
-   "liquidity": 42933.007,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0002200927990962192,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1796845895482-CEiGQG-risk: block",
-   "pacific": "Dec 09, 11:51:35 PT"
   }
  ],
  "trades": [
@@ -4826,7 +4826,7 @@
   "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": "analyst: score",
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "risk:Cash is under the $10 ticket.",
   "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": "risk:Cash is under the $10 ticket.",
-  "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": "analyst: score",
+  "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": "risk:Cash is under the $10 ticket.",
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4847,5 +4847,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796912538359
+ "lastScanAt": 1796913037801
 }
