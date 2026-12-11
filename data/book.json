@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797025428258,
+   "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+   "pool": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+   "symbol": "bob",
+   "name": "bob",
+   "marketCap": 75437.0982883483,
+   "liquidity": 20286.6706,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007516168888915966,
+   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797025428258-A3H3i6-analyst: score",
+   "pacific": "Dec 11, 13:43:48 PT"
+  },
+  {
    "at": 1797024935427,
    "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
    "pool": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796968808091-4r4ohW-risk: block",
    "pacific": "Dec 10, 22:00:08 PT"
-  },
-  {
-   "at": 1796968808091,
-   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-   "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-   "symbol": "ETCHY",
-   "name": "ETCHY",
-   "marketCap": 5196833.95821258,
-   "liquidity": 227414.061,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.005783854338817426,
-   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1796968808091-GM8Eys-analyst: score",
-   "pacific": "Dec 10, 22:00:08 PT"
   }
  ],
  "trades": [
@@ -4829,7 +4829,7 @@
   "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": "risk:Cash is under the $10 ticket.",
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": "scanner: liquidity",
   "D8rYGZiiBEtNuzGNRDTP2mToAvKPUZV7BFUhpDgxpump": "scanner: liquidity",
-  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": "risk:Cash is under the $10 ticket.",
+  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": "analyst: score",
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": "risk:Cash is under the $10 ticket.",
   "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": "scanner: liquidity",
   "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW": "analyst: score",
@@ -4857,5 +4857,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797024935427
+ "lastScanAt": 1797025428258
 }
