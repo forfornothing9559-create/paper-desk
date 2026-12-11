@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796998106473,
+   "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "symbol": "QEPE",
+   "name": "QEPE",
+   "marketCap": 214419.589262321,
+   "liquidity": 48647.5995,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00022101746284206866,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1796998106473-A5uLjx-risk: block",
+   "pacific": "Dec 11, 06:08:26 PT"
+  },
+  {
    "at": 1796997101630,
    "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
    "pool": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1796944989567-GM8Eys-risk: block",
    "pacific": "Dec 10, 15:23:09 PT"
-  },
-  {
-   "at": 1796944496058,
-   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
-   "pool": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
-   "symbol": "SHRINCS",
-   "name": "SHRINCS",
-   "marketCap": 47141.1977773246,
-   "liquidity": 20277.3564,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0000497045946894882,
-   "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
-   "id": "1796944496058-4r4ohW-risk: block",
-   "pacific": "Dec 10, 15:14:56 PT"
   }
  ],
  "trades": [
@@ -4824,7 +4824,7 @@
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": "risk:Cash is under the $10 ticket.",
   "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": "analyst: score",
   "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": "analyst: score",
-  "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "analyst: score",
+  "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "risk:Cash is under the $10 ticket.",
   "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": "risk:Cash is under the $10 ticket.",
   "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": "risk:Cash is under the $10 ticket.",
   "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": "scanner: liquidity",
@@ -4853,5 +4853,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796997606692
+ "lastScanAt": 1796998106473
 }
