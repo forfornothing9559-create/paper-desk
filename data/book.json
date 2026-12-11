@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1796976265266,
+   "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "pool": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+   "symbol": "BITPE",
+   "name": "BITPE",
+   "marketCap": 1403950.92480126,
+   "liquidity": 80478.5787,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0013952874074201654,
+   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796976265266-4y9vKs-analyst: score",
+   "pacific": "Dec 11, 00:04:25 PT"
+  },
+  {
    "at": 1796975768289,
    "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
    "pool": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1796923544817-6d9fD5-analyst: score",
    "pacific": "Dec 10, 09:25:44 PT"
-  },
-  {
-   "at": 1796923544817,
-   "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-   "pool": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
-   "symbol": "TripleT",
-   "name": "TripleT",
-   "marketCap": 2423223.89052265,
-   "liquidity": 282011.3273,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.002423551729183006,
-   "why": "Score 63, need 70. Weakest layer: Flow (67 buys / 87 sells). No order sent.",
-   "id": "1796923544817-J8PSdN-analyst: score",
-   "pacific": "Dec 10, 09:25:44 PT"
   }
  ],
  "trades": [
@@ -4831,10 +4831,10 @@
   "D8rYGZiiBEtNuzGNRDTP2mToAvKPUZV7BFUhpDgxpump": "scanner: liquidity",
   "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": "risk:Cash is under the $10 ticket.",
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": "risk:Cash is under the $10 ticket.",
-  "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": "risk:Cash is under the $10 ticket."
+  "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": "analyst: score"
  },
  "tradesTonight": 0,
- "nightKey": "2026-12-10",
+ "nightKey": "2026-12-11",
  "nightStartEquity": 8.27754109019023,
  "paused": false,
  "settings": {
@@ -4851,5 +4851,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796975768289
+ "lastScanAt": 1796976265266
 }
