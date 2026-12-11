@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797006037246,
+   "mint": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+   "pool": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+   "symbol": "パンチ",
+   "name": "パンチ",
+   "marketCap": 130070.572546278,
+   "liquidity": 26475.9167,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013505367820475678,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797006037246-7gMi7y-analyst: score",
+   "pacific": "Dec 11, 08:20:37 PT"
+  },
+  {
    "at": 1797005542796,
    "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
    "pool": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Flow (52 buys / 68 sells). No order sent.",
    "id": "1796952419704-J8PSdN-analyst: score",
    "pacific": "Dec 10, 17:26:59 PT"
-  },
-  {
-   "at": 1796952419704,
-   "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
-   "pool": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
-   "symbol": "bob",
-   "name": "bob",
-   "marketCap": 131800.939554824,
-   "liquidity": 26349.3221,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013237196080363205,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1796952419704-A3H3i6-risk: block",
-   "pacific": "Dec 10, 17:26:59 PT"
   }
  ],
  "trades": [
@@ -4834,7 +4834,7 @@
   "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": "risk:Cash is under the $10 ticket.",
   "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW": "analyst: score",
   "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": "risk:Cash is under the $10 ticket.",
-  "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": "risk:Cash is under the $10 ticket."
+  "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-11",
@@ -4854,5 +4854,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797005542796
+ "lastScanAt": 1797006037246
 }
