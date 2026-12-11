@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797019969572,
+   "mint": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+   "pool": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+   "symbol": "パンチ",
+   "name": "パンチ",
+   "marketCap": 77509.6167240738,
+   "liquidity": 20668.3825,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007675017899808341,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1797019969572-7gMi7y-risk: block",
+   "pacific": "Dec 11, 12:12:49 PT"
+  },
+  {
    "at": 1797018975069,
    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
    "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Flow (87 buys / 119 sells). No order sent.",
    "id": "1796963834056-GM8Eys-analyst: score",
    "pacific": "Dec 10, 20:37:14 PT"
-  },
-  {
-   "at": 1796963834056,
-   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
-   "pool": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
-   "symbol": "SHRINCS",
-   "name": "SHRINCS",
-   "marketCap": 74480.4870055328,
-   "liquidity": 25237.1309,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007709912346027912,
-   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
-   "id": "1796963834056-4r4ohW-risk: block",
-   "pacific": "Dec 10, 20:37:14 PT"
   }
  ],
  "trades": [
@@ -4834,7 +4834,7 @@
   "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump": "scanner: liquidity",
   "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW": "analyst: score",
   "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": "risk:Cash is under the $10 ticket.",
-  "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": "scanner: liquidity",
+  "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": "risk:Cash is under the $10 ticket.",
   "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": "scanner: liquidity",
   "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump": "scanner: liquidity",
   "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": "scanner: market cap"
@@ -4857,5 +4857,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797019471263
+ "lastScanAt": 1797019969572
 }
