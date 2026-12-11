@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1796970803189,
+   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+   "pool": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
+   "symbol": "SHRINCS",
+   "name": "SHRINCS",
+   "marketCap": 48328.4183361294,
+   "liquidity": 19970.2436,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000050197859661650073,
+   "why": "Liquidity $20K is under the $20K floor. No order sent.",
+   "id": "1796970803189-4r4ohW-scanner: liquidity",
+   "pacific": "Dec 10, 22:33:23 PT"
+  },
+  {
+   "at": 1796970803189,
+   "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+   "pool": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+   "symbol": "bob",
+   "name": "bob",
+   "marketCap": 146779.606822522,
+   "liquidity": 27738.5211,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00014749657789609805,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1796970803189-A3H3i6-analyst: score",
+   "pacific": "Dec 10, 22:33:23 PT"
+  },
+  {
    "at": 1796970309948,
    "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
    "pool": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
@@ -3170,38 +3202,6 @@
    "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1796917049454-6d9fD5-analyst: score",
    "pacific": "Dec 10, 07:37:29 PT"
-  },
-  {
-   "at": 1796917049454,
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "symbol": "Punch",
-   "name": "Punch",
-   "marketCap": 536674.096652309,
-   "liquidity": 149304.8531,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005394149577153033,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1796917049454-NV2RYH-risk: block",
-   "pacific": "Dec 10, 07:37:29 PT"
-  },
-  {
-   "at": 1796916550791,
-   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
-   "pool": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
-   "symbol": "SHRINCS",
-   "name": "SHRINCS",
-   "marketCap": 182926.264621761,
-   "liquidity": 40295.2979,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001893577127422099,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1796916550791-4r4ohW-risk: block",
-   "pacific": "Dec 10, 07:29:10 PT"
   }
  ],
  "trades": [
@@ -4827,9 +4827,9 @@
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": "risk:Cash is under the $10 ticket.",
   "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": "risk:Cash is under the $10 ticket.",
   "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": "risk:Cash is under the $10 ticket.",
-  "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": "risk:Cash is under the $10 ticket.",
+  "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": "scanner: liquidity",
   "D8rYGZiiBEtNuzGNRDTP2mToAvKPUZV7BFUhpDgxpump": "scanner: liquidity",
-  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": "risk:Cash is under the $10 ticket.",
+  "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": "analyst: score",
   "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4850,5 +4850,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1796970309948
+ "lastScanAt": 1796970803189
 }
