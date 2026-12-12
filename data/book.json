@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797096436771,
+   "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+   "pool": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+   "symbol": "TripleT",
+   "name": "TripleT",
+   "marketCap": 2014422.10536296,
+   "liquidity": 251825.5091,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.002014695519813415,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1797096436771-J8PSdN-risk: block",
+   "pacific": "Dec 12, 09:27:16 PT"
+  },
+  {
    "at": 1797095944205,
    "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
    "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
@@ -3186,22 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797046326540-8Jx8AA-analyst: score",
    "pacific": "Dec 11, 19:32:06 PT"
-  },
-  {
-   "at": 1797045831315,
-   "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-   "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
-   "symbol": "PENGUIN",
-   "name": "PENGUIN",
-   "marketCap": 581295.362574584,
-   "liquidity": 130652.4924,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005813625598131479,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1797045831315-8Jx8AA-risk: block",
-   "pacific": "Dec 11, 19:23:51 PT"
   }
  ],
  "trades": [
@@ -4819,7 +4819,7 @@
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "analyst: score",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
-  "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": "analyst: score",
+  "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": "risk:Cash is under the $10 ticket.",
   "9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat": "scanner: liquidity",
   "F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": "risk:Cash is under the $10 ticket.",
   "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": "analyst: score",
@@ -4868,5 +4868,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797095944205
+ "lastScanAt": 1797096436771
 }
