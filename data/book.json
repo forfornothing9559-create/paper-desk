@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797099405833,
+   "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+   "symbol": "Suzy",
+   "name": "Suzy",
+   "marketCap": 90272.4786678513,
+   "liquidity": 22250.0525,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009108467451881557,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1797099405833-HLXa8T-risk: block",
+   "pacific": "Dec 12, 10:16:45 PT"
+  },
+  {
    "at": 1797098912563,
    "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
    "pool": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
@@ -3186,22 +3202,6 @@
    "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797051767009-4CxjZy-analyst: score",
    "pacific": "Dec 11, 21:02:47 PT"
-  },
-  {
-   "at": 1797051767009,
-   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-   "symbol": "TWO",
-   "name": "TWO",
-   "marketCap": 1334005.27384041,
-   "liquidity": 98293.4088,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0013864570399154934,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1797051767009-7jHGjf-risk: block",
-   "pacific": "Dec 11, 21:02:47 PT"
   }
  ],
  "trades": [
@@ -4768,7 +4768,7 @@
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": "analyst: score",
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": "risk:Cash is under the $10 ticket.",
   "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": "risk:Cash is under the $10 ticket.",
-  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "analyst: score",
+  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": "risk:Cash is under the $10 ticket.",
   "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "risk:Cash is under the $10 ticket.",
   "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": "risk:Cash is under the $10 ticket.",
   "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": "scanner: market cap",
@@ -4870,5 +4870,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797098912563
+ "lastScanAt": 1797099405833
 }
