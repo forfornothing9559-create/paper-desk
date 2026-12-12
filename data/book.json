@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797064692633,
+   "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+   "symbol": "BEAT",
+   "name": "BEAT",
+   "marketCap": 693155.008802142,
+   "liquidity": 69173.085,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0007177026583643868,
+   "why": "Cash is under the $10 ticket. Score was 85. No order sent.",
+   "id": "1797064692633-3yEaii-risk: block",
+   "pacific": "Dec 12, 00:38:12 PT"
+  },
+  {
    "at": 1797064193330,
    "mint": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
    "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
@@ -3186,22 +3202,6 @@
    "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797008016014-A3H3i6-analyst: score",
    "pacific": "Dec 11, 08:53:36 PT"
-  },
-  {
-   "at": 1797007522081,
-   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-   "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-   "symbol": "ETCHY",
-   "name": "ETCHY",
-   "marketCap": 4819756.59613811,
-   "liquidity": 198068.8228,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.005493439652995488,
-   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
-   "id": "1797007522081-GM8Eys-risk: block",
-   "pacific": "Dec 11, 08:45:22 PT"
   }
  ],
  "trades": [
@@ -4841,7 +4841,7 @@
   "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": "risk:Cash is under the $10 ticket.",
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": "analyst: score",
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": "risk:Cash is under the $10 ticket.",
-  "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "analyst: score"
+  "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-12",
@@ -4861,5 +4861,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797064193330
+ "lastScanAt": 1797064692633
 }
