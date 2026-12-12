@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797074123637,
+   "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+   "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+   "symbol": "CALYPSO",
+   "name": "CALYPSO",
+   "marketCap": 1444275.36104538,
+   "liquidity": 124578.5055,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.001445842681441579,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1797074123637-HSvdX4-risk: block",
+   "pacific": "Dec 12, 03:15:23 PT"
+  },
+  {
    "at": 1797073631854,
    "mint": "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump",
    "pool": "5PGhKctym6odbHGo2tKMST2AjmJsb2uZBQrKkn4ZuFT5",
@@ -3186,22 +3202,6 @@
    "why": "Score 50, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797018468751-4y9vKs-analyst: score",
    "pacific": "Dec 11, 11:47:48 PT"
-  },
-  {
-   "at": 1797017949084,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 2704452.90763986,
-   "liquidity": 199278.0933,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0028804401508041215,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1797017949084-4CxjZy-risk: block",
-   "pacific": "Dec 11, 11:39:09 PT"
   }
  ],
  "trades": [
@@ -4838,7 +4838,7 @@
   "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": "analyst: score",
   "24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump": "scanner: liquidity",
   "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": "analyst: score",
-  "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": "analyst: score",
+  "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump": "risk:Cash is under the $10 ticket.",
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": "analyst: score",
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": "risk:Cash is under the $10 ticket.",
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "risk:Cash is under the $10 ticket.",
@@ -4864,5 +4864,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797073631854
+ "lastScanAt": 1797074123637
 }
