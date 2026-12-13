@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797172875861,
+   "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+   "pool": "A98T6KbEJwYEdeQu9D5xr8nXraRRhR8PrivxSZiTssFm",
+   "symbol": "BRUME",
+   "name": "BRUME",
+   "marketCap": 100287.070606331,
+   "liquidity": 21441.3457,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009928405386806849,
+   "why": "Score 60, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
+   "id": "1797172875861-6rSz9p-analyst: score",
+   "pacific": "Dec 13, 06:41:15 PT"
+  },
+  {
+   "at": 1797172875861,
+   "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+   "pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+   "symbol": "CONCENTRIC",
+   "name": "CONCENTRIC",
+   "marketCap": 130183.818260727,
+   "liquidity": 27116.8045,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013375642261893096,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797172875861-AejoXu-analyst: score",
+   "pacific": "Dec 13, 06:41:15 PT"
+  },
+  {
    "at": 1797171889429,
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
@@ -3170,38 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797139195761-AUNQGC-analyst: score",
    "pacific": "Dec 12, 21:19:55 PT"
-  },
-  {
-   "at": 1797139195761,
-   "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
-   "pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
-   "symbol": "CONCENTRIC",
-   "name": "CONCENTRIC",
-   "marketCap": 128819.0997,
-   "liquidity": 25839.1895,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012671555459256874,
-   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797139195761-AejoXu-analyst: score",
-   "pacific": "Dec 12, 21:19:55 PT"
-  },
-  {
-   "at": 1797138703116,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 1886535.93930679,
-   "liquidity": 160554.4016,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001952213355846778,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1797138703116-9Pq7aL-risk: block",
-   "pacific": "Dec 12, 21:11:43 PT"
   }
  ],
  "trades": [
@@ -4853,12 +4853,12 @@
   "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": "risk:Cash is under the $10 ticket.",
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": "risk:Cash is under the $10 ticket.",
   "4sWNB8zGWHkh6UnmwiEtzNxL4XrN7uK9tosbESbJFfVs": "analyst: score",
-  "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": "risk:Cash is under the $10 ticket.",
+  "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": "analyst: score",
   "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump": "analyst: score",
   "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs": "scanner: liquidity",
   "5sz5gGAPU32zttVUzwcJ98XXWjByGSZeqGHFAchzpump": "scanner: liquidity",
   "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump": "scanner: liquidity",
-  "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": "risk:Cash is under the $10 ticket.",
+  "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": "analyst: score",
   "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk": "scanner: liquidity",
   "AEtWwKRUfvgyMVDWLvNYgeTiVAC1YfRujmyssrG6pump": "scanner: liquidity"
  },
@@ -4880,5 +4880,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797172383221
+ "lastScanAt": 1797172875861
 }
