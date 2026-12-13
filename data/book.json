@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797166930938,
+   "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+   "pool": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+   "symbol": "FAUCAT",
+   "name": "FAUCAT",
+   "marketCap": 69884.7862215418,
+   "liquidity": 20883.6819,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007533300269578162,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1797166930938-AUNQGC-risk: block",
+   "pacific": "Dec 13, 05:02:10 PT"
+  },
+  {
    "at": 1797166438493,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
    "id": "1797134216975-AUNQGC-risk: block",
    "pacific": "Dec 12, 19:56:56 PT"
-  },
-  {
-   "at": 1797134216975,
-   "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
-   "pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
-   "symbol": "CONCENTRIC",
-   "name": "CONCENTRIC",
-   "marketCap": 122560.0797,
-   "liquidity": 24562.756,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012025982207288707,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797134216975-AejoXu-analyst: score",
-   "pacific": "Dec 12, 19:56:56 PT"
   }
  ],
  "trades": [
@@ -4850,7 +4850,7 @@
   "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV": "scanner: market cap",
   "52DmDqSRnvB359sQWmiHL7dmszjB6ikBMNjAL8ypump": "risk:Cash is under the $10 ticket.",
   "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": "analyst: score",
-  "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": "scanner: liquidity",
+  "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": "risk:Cash is under the $10 ticket.",
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": "risk:Cash is under the $10 ticket.",
   "4sWNB8zGWHkh6UnmwiEtzNxL4XrN7uK9tosbESbJFfVs": "analyst: score",
   "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": "analyst: score",
@@ -4877,5 +4877,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797166438493
+ "lastScanAt": 1797166930938
 }
