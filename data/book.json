@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797200594639,
+   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+   "symbol": "LAURA",
+   "name": "LAURA",
+   "marketCap": 739537.884977705,
+   "liquidity": 86839.8867,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0008016029013390442,
+   "why": "Score 68, need 70. Weakest layer: Flow (33 buys / 60 sells). No order sent.",
+   "id": "1797200594639-CEiGQG-analyst: score",
+   "pacific": "Dec 13, 14:23:14 PT"
+  },
+  {
+   "at": 1797200594639,
+   "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+   "pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+   "symbol": "CONCENTRIC",
+   "name": "CONCENTRIC",
+   "marketCap": 62830.9861553351,
+   "liquidity": 19080.7107,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00006613690898700914,
+   "why": "Liquidity $19.1K is under the $20K floor. No order sent.",
+   "id": "1797200594639-AejoXu-scanner: liquidity",
+   "pacific": "Dec 13, 14:23:14 PT"
+  },
+  {
    "at": 1797200093528,
    "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
    "pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1797160498010-Hmonn6-risk: block",
    "pacific": "Dec 13, 03:14:58 PT"
-  },
-  {
-   "at": 1797160498010,
-   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-   "symbol": "LAURA",
-   "name": "LAURA",
-   "marketCap": 809712.701213824,
-   "liquidity": 89816.69,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008776670405419831,
-   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1797160498010-CEiGQG-analyst: score",
-   "pacific": "Dec 13, 03:14:58 PT"
-  },
-  {
-   "at": 1797160498010,
-   "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-   "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
-   "symbol": "CALYPSO",
-   "name": "CALYPSO",
-   "marketCap": 1246532.7609372,
-   "liquidity": 118056.1749,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001267824681089159,
-   "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797160498010-HSvdX4-analyst: score",
-   "pacific": "Dec 13, 03:14:58 PT"
   }
  ],
  "trades": [
@@ -4811,7 +4811,7 @@
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": "analyst: score",
   "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": "risk:Cash is under the $10 ticket.",
   "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": "risk:Cash is under the $10 ticket.",
-  "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": "risk:Cash is under the $10 ticket.",
+  "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": "analyst: score",
   "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": "analyst: score",
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
@@ -4853,7 +4853,7 @@
   "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": "scanner: liquidity",
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": "risk:Cash is under the $10 ticket.",
   "4sWNB8zGWHkh6UnmwiEtzNxL4XrN7uK9tosbESbJFfVs": "analyst: score",
-  "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": "analyst: score",
+  "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": "scanner: liquidity",
   "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump": "analyst: score",
   "8V62jmYaDWiw9qqRqTaq3eKRnnd1ZC7hXRngv5N91MKs": "scanner: liquidity",
   "5sz5gGAPU32zttVUzwcJ98XXWjByGSZeqGHFAchzpump": "scanner: liquidity",
@@ -4883,5 +4883,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797200093528
+ "lastScanAt": 1797200594639
 }
