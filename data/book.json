@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797235836579,
+   "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+   "pool": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
+   "symbol": "BROK",
+   "name": "BROK",
+   "marketCap": 1146808.43753005,
+   "liquidity": 108790.1529,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0011767886777264676,
+   "why": "Cash is under the $10 ticket. Score was 84. No order sent.",
+   "id": "1797235836579-2eqFvL-risk: block",
+   "pacific": "Dec 14, 00:10:36 PT"
+  },
+  {
    "at": 1797235331800,
    "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
    "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $18.7K is under the $20K floor. No order sent.",
    "id": "1797184759148-AejoXu-scanner: liquidity",
    "pacific": "Dec 13, 09:59:19 PT"
-  },
-  {
-   "at": 1797184267046,
-   "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
-   "pool": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
-   "symbol": "FAUCAT",
-   "name": "FAUCAT",
-   "marketCap": 66163.9345874478,
-   "liquidity": 20611.8099,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007096758607039632,
-   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
-   "id": "1797184267046-AUNQGC-risk: block",
-   "pacific": "Dec 13, 09:51:07 PT"
   }
  ],
  "trades": [
@@ -4864,7 +4864,7 @@
   "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": "risk:Cash is under the $10 ticket.",
   "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": "risk:Cash is under the $10 ticket.",
   "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": "analyst: score",
-  "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "analyst: score",
+  "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "risk:Cash is under the $10 ticket.",
   "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH": "risk:Cash is under the $10 ticket.",
   "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": "risk:Cash is under the $10 ticket."
  },
@@ -4886,5 +4886,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797235331800
+ "lastScanAt": 1797235836579
 }
