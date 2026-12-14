@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797265612060,
+   "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+   "pool": "HGRvEZF83Hm2x5HoVx9ec2cBiAjTmWFHK6VCUPLH4yDY",
+   "symbol": "Rizzmas",
+   "name": "Rizzmas",
+   "marketCap": 551131.488352108,
+   "liquidity": 185358.533,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000011097074603188311,
+   "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797265612060-85cQsF-analyst: score",
+   "pacific": "Dec 14, 08:26:52 PT"
+  },
+  {
    "at": 1797265116078,
    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
    "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
@@ -3186,22 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797220943503-5yRkPB-analyst: score",
    "pacific": "Dec 13, 20:02:23 PT"
-  },
-  {
-   "at": 1797220943503,
-   "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-   "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
-   "symbol": "CALYPSO",
-   "name": "CALYPSO",
-   "marketCap": 724042.216092043,
-   "liquidity": 91642.3964,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007364095195854476,
-   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797220943503-HSvdX4-analyst: score",
-   "pacific": "Dec 13, 20:02:23 PT"
   }
  ],
  "trades": [
@@ -4687,7 +4687,7 @@
   "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": "analyst: score",
   "G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump": "risk:Cash is under the $10 ticket.",
   "DG2EJSEtPBge5F7zBCTZG78p27LTCiq8tUkJ39qupump": "scanner: liquidity",
-  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": "risk:Cash is under the $10 ticket.",
+  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": "analyst: score",
   "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump": "scanner: liquidity",
   "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump": "scanner: liquidity",
   "6is11V1KgpybgPdMkYGBacbiT62kqunsvnLDNzDfpump": "scanner: liquidity",
@@ -4889,5 +4889,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797265116078
+ "lastScanAt": 1797265612060
 }
