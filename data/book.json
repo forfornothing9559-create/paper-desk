@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797221929825,
+   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "symbol": "mihao",
+   "name": "mihao",
+   "marketCap": 2842086.49566216,
+   "liquidity": 208875.7943,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0030209640969638824,
+   "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797221929825-4CxjZy-analyst: score",
+   "pacific": "Dec 13, 20:18:49 PT"
+  },
+  {
+   "at": 1797221929825,
+   "mint": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+   "pool": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
+   "symbol": "snowball",
+   "name": "snowball",
+   "marketCap": 409764.178630997,
+   "liquidity": 104825.2362,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00043063172556204974,
+   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797221929825-Gbu7JA-analyst: score",
+   "pacific": "Dec 13, 20:18:49 PT"
+  },
+  {
    "at": 1797221435939,
    "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
    "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 91. No order sent.",
    "id": "1797175837225-6rSz9p-risk: block",
    "pacific": "Dec 13, 07:30:37 PT"
-  },
-  {
-   "at": 1797175837225,
-   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-   "symbol": "LAURA",
-   "name": "LAURA",
-   "marketCap": 738746.558613186,
-   "liquidity": 85204.9646,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008007451464614731,
-   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797175837225-CEiGQG-analyst: score",
-   "pacific": "Dec 13, 07:30:37 PT"
-  },
-  {
-   "at": 1797175837225,
-   "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
-   "pool": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
-   "symbol": "FAUCAT",
-   "name": "FAUCAT",
-   "marketCap": 62772.5011106697,
-   "liquidity": 19923.2874,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007174978606466976,
-   "why": "Liquidity $19.9K is under the $20K floor. No order sent.",
-   "id": "1797175837225-AUNQGC-scanner: liquidity",
-   "pacific": "Dec 13, 07:30:37 PT"
   }
  ],
  "trades": [
@@ -4616,7 +4616,7 @@
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "risk:Cash is under the $10 ticket.",
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "analyst: score",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "scanner: market cap",
   "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": "scanner: market cap",
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": "scanner: market cap",
@@ -4863,7 +4863,7 @@
   "AEtWwKRUfvgyMVDWLvNYgeTiVAC1YfRujmyssrG6pump": "scanner: liquidity",
   "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": "risk:Cash is under the $10 ticket.",
   "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": "analyst: score",
-  "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": "risk:Cash is under the $10 ticket.",
+  "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": "analyst: score",
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4884,5 +4884,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797221435939
+ "lastScanAt": 1797221929825
 }
