@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797224905861,
+   "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+   "pool": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
+   "symbol": "ORDILINK",
+   "name": "ORDILINK",
+   "marketCap": 233354.456175754,
+   "liquidity": 46320.6024,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002372082424566997,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1797224905861-5yRkPB-risk: block",
+   "pacific": "Dec 13, 21:08:25 PT"
+  },
+  {
    "at": 1797224407015,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1797177822315-AejoXu-risk: block",
    "pacific": "Dec 13, 08:03:42 PT"
-  },
-  {
-   "at": 1797177328839,
-   "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
-   "pool": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
-   "symbol": "ADAM",
-   "name": "ADAM",
-   "marketCap": 143661.479033803,
-   "liquidity": 36601.9651,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014663734874489283,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1797177328839-97FCbG-risk: block",
-   "pacific": "Dec 13, 07:55:28 PT"
   }
  ],
  "trades": [
@@ -4862,7 +4862,7 @@
   "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk": "scanner: liquidity",
   "AEtWwKRUfvgyMVDWLvNYgeTiVAC1YfRujmyssrG6pump": "scanner: liquidity",
   "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": "analyst: score",
-  "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": "analyst: score",
+  "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": "risk:Cash is under the $10 ticket.",
   "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": "analyst: score",
   "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "risk:Cash is under the $10 ticket."
  },
@@ -4884,5 +4884,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797224407015
+ "lastScanAt": 1797224905861
 }
