@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797282997874,
+   "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+   "pool": "HGRvEZF83Hm2x5HoVx9ec2cBiAjTmWFHK6VCUPLH4yDY",
+   "symbol": "Rizzmas",
+   "name": "Rizzmas",
+   "marketCap": 513369.536047278,
+   "liquidity": 176862.265,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000010289593904000296,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1797282997874-85cQsF-risk: block",
+   "pacific": "Dec 14, 13:16:37 PT"
+  },
+  {
    "at": 1797282498144,
    "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
    "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
    "id": "1797248250912-Gbu7JA-risk: block",
    "pacific": "Dec 14, 03:37:30 PT"
-  },
-  {
-   "at": 1797247755569,
-   "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-   "pool": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
-   "symbol": "ORDILINK",
-   "name": "ORDILINK",
-   "marketCap": 278118.115705511,
-   "liquidity": 52868.3189,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00029588300939825175,
-   "why": "Score 64, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797247755569-5yRkPB-analyst: score",
-   "pacific": "Dec 14, 03:29:15 PT"
   }
  ],
  "trades": [
@@ -4687,7 +4687,7 @@
   "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": "analyst: score",
   "G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump": "risk:Cash is under the $10 ticket.",
   "DG2EJSEtPBge5F7zBCTZG78p27LTCiq8tUkJ39qupump": "scanner: liquidity",
-  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": "analyst: score",
+  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": "risk:Cash is under the $10 ticket.",
   "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump": "scanner: liquidity",
   "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump": "scanner: liquidity",
   "6is11V1KgpybgPdMkYGBacbiT62kqunsvnLDNzDfpump": "scanner: liquidity",
@@ -4892,5 +4892,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797282498144
+ "lastScanAt": 1797282997874
 }
