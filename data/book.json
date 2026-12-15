@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797321321029,
+   "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+   "pool": "7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf",
+   "symbol": "Vibed",
+   "name": "Vibed",
+   "marketCap": 239788.840566998,
+   "liquidity": 44959.4634,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002557344502076376,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797321321029-3maK8a-analyst: score",
+   "pacific": "Dec 14, 23:55:21 PT"
+  },
+  {
    "at": 1797320826581,
    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
    "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
    "id": "1797285475566-BTMoS9-risk: block",
    "pacific": "Dec 14, 13:57:55 PT"
-  },
-  {
-   "at": 1797285475566,
-   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-   "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-   "symbol": "ETCHY",
-   "name": "ETCHY",
-   "marketCap": 5749093.27254867,
-   "liquidity": 265835.5735,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.006573271925470038,
-   "why": "Score 67, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797285475566-GM8Eys-analyst: score",
-   "pacific": "Dec 14, 13:57:55 PT"
   }
  ],
  "trades": [
@@ -4873,7 +4873,7 @@
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": "analyst: score",
   "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH": "risk:Cash is under the $10 ticket.",
   "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump": "scanner: liquidity",
-  "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": "risk:Cash is under the $10 ticket.",
+  "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": "analyst: score",
   "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": "risk:Cash is under the $10 ticket.",
   "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": "risk:Cash is under the $10 ticket."
  },
@@ -4895,5 +4895,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797320826581
+ "lastScanAt": 1797321321029
 }
