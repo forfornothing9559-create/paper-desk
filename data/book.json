@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797376482979,
+   "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+   "pool": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
+   "symbol": "LAST",
+   "name": "LAST",
+   "marketCap": 437481.240276031,
+   "liquidity": 44762.1954,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00044151001636770796,
+   "why": "Score 62, need 70. Weakest layer: Flow (301 buys / 422 sells). No order sent.",
+   "id": "1797376482979-5o84Ya-analyst: score",
+   "pacific": "Dec 15, 15:14:42 PT"
+  },
+  {
    "at": 1797375989384,
    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797338221929-NV2RYH-analyst: score",
    "pacific": "Dec 15, 04:37:01 PT"
-  },
-  {
-   "at": 1797337726838,
-   "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
-   "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
-   "symbol": "FLOAT",
-   "name": "FLOAT",
-   "marketCap": 1097925.73401021,
-   "liquidity": 186388.0792,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0013700351007817613,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1797337726838-Bv1a7c-risk: block",
-   "pacific": "Dec 15, 04:28:46 PT"
   }
  ],
  "trades": [
@@ -4882,7 +4882,7 @@
   "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": "risk:Cash is under the $10 ticket.",
   "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump": "scanner: liquidity",
   "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": "risk:Cash is under the $10 ticket.",
-  "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": "risk:Cash is under the $10 ticket.",
+  "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": "analyst: score",
   "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump": "scanner: liquidity",
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": "risk:Cash is under the $10 ticket.",
   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": "analyst: score"
@@ -4905,5 +4905,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797375989384
+ "lastScanAt": 1797376482979
 }
