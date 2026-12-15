@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797366063093,
+   "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+   "pool": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
+   "symbol": "Pikku",
+   "name": "Pikku",
+   "marketCap": 536330.639083341,
+   "liquidity": 56538.5056,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005453368049953612,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1797366063093-7nNyXs-risk: block",
+   "pacific": "Dec 15, 12:21:03 PT"
+  },
+  {
    "at": 1797365569668,
    "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
    "pool": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
@@ -3186,22 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Flow (38 buys / 66 sells). No order sent.",
    "id": "1797331737597-GM8Eys-analyst: score",
    "pacific": "Dec 15, 02:48:57 PT"
-  },
-  {
-   "at": 1797331737597,
-   "mint": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
-   "pool": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
-   "symbol": "ORDYNALS",
-   "name": "ORDYNALS",
-   "marketCap": 117277.735187368,
-   "liquidity": 22030.9029,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011727780018468973,
-   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797331737597-BTMoS9-analyst: score",
-   "pacific": "Dec 15, 02:48:57 PT"
   }
  ],
  "trades": [
@@ -4877,7 +4877,7 @@
   "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": "risk:Cash is under the $10 ticket.",
   "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": "risk:Cash is under the $10 ticket.",
   "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": "analyst: score",
-  "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": "analyst: score",
+  "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": "risk:Cash is under the $10 ticket.",
   "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp": "scanner: market cap",
   "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": "risk:Cash is under the $10 ticket.",
   "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump": "scanner: liquidity",
@@ -4903,5 +4903,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797365569668
+ "lastScanAt": 1797366063093
 }
