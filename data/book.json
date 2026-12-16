@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797416768295,
+   "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+   "pool": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
+   "symbol": "Achi",
+   "name": "Achi",
+   "marketCap": 516111.740705226,
+   "liquidity": 52984.9902,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005281235944737271,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797416768295-7vyEg5-analyst: score",
+   "pacific": "Dec 16, 02:26:08 PT"
+  },
+  {
    "at": 1797415770228,
    "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
    "pool": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 86. No order sent.",
    "id": "1797373008839-2s9ycN-risk: block",
    "pacific": "Dec 15, 14:16:48 PT"
-  },
-  {
-   "at": 1797372504645,
-   "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
-   "pool": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
-   "symbol": "Pikku",
-   "name": "Pikku",
-   "marketCap": 496495.340408309,
-   "liquidity": 54468.9142,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005099076538816553,
-   "why": "Score 64, need 70. Weakest layer: Flow (161 buys / 234 sells). No order sent.",
-   "id": "1797372504645-7nNyXs-analyst: score",
-   "pacific": "Dec 15, 14:08:24 PT"
   }
  ],
  "trades": [
@@ -4891,7 +4891,7 @@
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "analyst: score",
-  "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "risk:Cash is under the $10 ticket."
+  "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-16",
@@ -4911,5 +4911,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797416268835
+ "lastScanAt": 1797416768295
 }
