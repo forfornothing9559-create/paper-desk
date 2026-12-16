@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797424217175,
+   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "symbol": "Punch",
+   "name": "Punch",
+   "marketCap": 1166891.01939695,
+   "liquidity": 237177.4879,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0011672847196398644,
+   "why": "Score 63, need 70. Weakest layer: Flow (52 buys / 91 sells). No order sent.",
+   "id": "1797424217175-NV2RYH-analyst: score",
+   "pacific": "Dec 16, 04:30:17 PT"
+  },
+  {
    "at": 1797423721830,
    "mint": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
    "pool": "6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ",
@@ -3186,22 +3202,6 @@
    "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797382436205-BviYtf-analyst: score",
    "pacific": "Dec 15, 16:53:56 PT"
-  },
-  {
-   "at": 1797382436205,
-   "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
-   "pool": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
-   "symbol": "Pikku",
-   "name": "Pikku",
-   "marketCap": 450254.389668068,
-   "liquidity": 52446.5791,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004605236013915442,
-   "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1797382436205-7nNyXs-analyst: score",
-   "pacific": "Dec 15, 16:53:56 PT"
   }
  ],
  "trades": [
@@ -4815,7 +4815,7 @@
   "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": "analyst: score",
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
-  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "risk:Cash is under the $10 ticket.",
+  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "analyst: score",
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "risk:Cash is under the $10 ticket.",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
@@ -4912,5 +4912,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797423721830
+ "lastScanAt": 1797424217175
 }
