@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797428195892,
+   "mint": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
+   "pool": "6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ",
+   "symbol": "RUNE",
+   "name": "RUNE",
+   "marketCap": 84585.4453038552,
+   "liquidity": 25195.0006,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008842808250488782,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1797428195892-BviYtf-risk: block",
+   "pacific": "Dec 16, 05:36:35 PT"
+  },
+  {
    "at": 1797427697027,
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1797386406420-2eqFvL-risk: block",
    "pacific": "Dec 15, 18:00:06 PT"
-  },
-  {
-   "at": 1797385904138,
-   "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-   "pool": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
-   "symbol": "BROK",
-   "name": "BROK",
-   "marketCap": 2135475.95437772,
-   "liquidity": 152100.6641,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0021965534538746067,
-   "why": "Score 61, need 70. Weakest layer: Flow (52 buys / 65 sells). No order sent.",
-   "id": "1797385904138-2eqFvL-analyst: score",
-   "pacific": "Dec 15, 17:51:44 PT"
   }
  ],
  "trades": [
@@ -4884,7 +4884,7 @@
   "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": "risk:Cash is under the $10 ticket.",
   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": "analyst: score",
   "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump": "scanner: liquidity",
-  "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": "analyst: score",
+  "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": "risk:Cash is under the $10 ticket.",
   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": "risk:Cash is under the $10 ticket.",
   "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump": "scanner: liquidity",
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "scanner: market cap",
@@ -4913,5 +4913,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797427697027
+ "lastScanAt": 1797428195892
 }
