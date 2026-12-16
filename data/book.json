@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797413782911,
+   "mint": "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7",
+   "pool": "GiNYgHNpx3YdfeDsv64dTtQuBf2mjxYgRm8EiZRPXdaE",
+   "symbol": "ULTIMA",
+   "name": "ULTIMA",
+   "marketCap": 221135.920403538,
+   "liquidity": 29694.0708,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00022113664609278195,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797413782911-F4gebe-analyst: score",
+   "pacific": "Dec 16, 01:36:22 PT"
+  },
+  {
    "at": 1797413284301,
    "mint": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
    "pool": "6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ",
@@ -3186,22 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797371017116-7nNyXs-analyst: score",
    "pacific": "Dec 15, 13:43:37 PT"
-  },
-  {
-   "at": 1797371017116,
-   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-   "pool": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
-   "symbol": "SKYNET",
-   "name": "SKYNET",
-   "marketCap": 1230985.93894312,
-   "liquidity": 111896.9867,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0012312045556731712,
-   "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
-   "id": "1797371017116-2s9ycN-risk: block",
-   "pacific": "Dec 15, 13:43:37 PT"
   }
  ],
  "trades": [
@@ -4890,7 +4890,7 @@
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "scanner: market cap",
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "analyst: score",
-  "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
+  "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "analyst: score",
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "analyst: score"
  },
  "tradesTonight": 0,
@@ -4911,5 +4911,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797413284301
+ "lastScanAt": 1797413782911
 }
