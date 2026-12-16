@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797401299603,
+   "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+   "pool": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
+   "symbol": "Pikku",
+   "name": "Pikku",
+   "marketCap": 414492.795339284,
+   "liquidity": 50616.9997,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00042553505370270526,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1797401299603-7nNyXs-risk: block",
+   "pacific": "Dec 15, 22:08:19 PT"
+  },
+  {
    "at": 1797400796367,
    "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
    "pool": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1797357596486-NV2RYH-analyst: score",
    "pacific": "Dec 15, 09:59:56 PT"
-  },
-  {
-   "at": 1797357596486,
-   "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
-   "pool": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
-   "symbol": "BROK",
-   "name": "BROK",
-   "marketCap": 2179349.12050655,
-   "liquidity": 154929.2057,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0022416814521708226,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1797357596486-2eqFvL-risk: block",
-   "pacific": "Dec 15, 09:59:56 PT"
   }
  ],
  "trades": [
@@ -4877,7 +4877,7 @@
   "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": "risk:Cash is under the $10 ticket.",
   "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": "risk:Cash is under the $10 ticket.",
   "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": "analyst: score",
-  "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": "analyst: score",
+  "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump": "risk:Cash is under the $10 ticket.",
   "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp": "scanner: market cap",
   "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": "analyst: score",
   "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump": "scanner: liquidity",
@@ -4909,5 +4909,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797400796367
+ "lastScanAt": 1797401299603
 }
