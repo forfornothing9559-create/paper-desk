@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797458168292,
+   "mint": "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8",
+   "pool": "2KB3i5uLKhUcjUwq3poxHpuGGqBWYwtTk5eG9E5WnLG6",
+   "symbol": "TETSUO",
+   "name": "TETSUO",
+   "marketCap": 227548.075968696,
+   "liquidity": 121656.2279,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00022754846938176037,
+   "why": "Score 61, need 70. Weakest layer: Flow (37 buys / 46 sells). No order sent.",
+   "id": "1797458168292-8i51XN-analyst: score",
+   "pacific": "Dec 16, 13:56:08 PT"
+  },
+  {
+   "at": 1797458168292,
+   "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+   "pool": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
+   "symbol": "BROK",
+   "name": "BROK",
+   "marketCap": 294938.052905005,
+   "liquidity": 59266.2699,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00030329432464442735,
+   "why": "Score 64, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1797458168292-2eqFvL-analyst: score",
+   "pacific": "Dec 16, 13:56:08 PT"
+  },
+  {
    "at": 1797457601620,
    "mint": "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8",
    "pool": "2KB3i5uLKhUcjUwq3poxHpuGGqBWYwtTk5eG9E5WnLG6",
@@ -3170,38 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797411784563-5o84Ya-analyst: score",
    "pacific": "Dec 16, 01:03:04 PT"
-  },
-  {
-   "at": 1797411282112,
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "symbol": "Punch",
-   "name": "Punch",
-   "marketCap": 1295746.46550131,
-   "liquidity": 251628.4817,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001296183641358736,
-   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
-   "id": "1797411282112-NV2RYH-risk: block",
-   "pacific": "Dec 16, 00:54:42 PT"
-  },
-  {
-   "at": 1797411282112,
-   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-   "symbol": "DMR",
-   "name": "DMR",
-   "marketCap": 1044628.19767592,
-   "liquidity": 78677.8143,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0010728503171658057,
-   "why": "Cash is under the $10 ticket. Score was 83. No order sent.",
-   "id": "1797411282112-63hc4n-risk: block",
-   "pacific": "Dec 16, 00:54:42 PT"
   }
  ],
  "trades": [
@@ -4864,7 +4864,7 @@
   "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": "analyst: score",
   "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": "analyst: score",
   "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": "analyst: score",
-  "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "risk:Cash is under the $10 ticket.",
+  "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": "analyst: score",
   "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH": "risk:Cash is under the $10 ticket.",
   "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": "analyst: score",
   "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": "risk:Cash is under the $10 ticket.",
@@ -4897,7 +4897,7 @@
   "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": "risk:Cash is under the $10 ticket.",
   "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": "risk:Cash is under the $10 ticket.",
   "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": "scanner: liquidity",
-  "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": "risk:Cash is under the $10 ticket."
+  "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-16",
@@ -4917,5 +4917,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797457601620
+ "lastScanAt": 1797458168292
 }
