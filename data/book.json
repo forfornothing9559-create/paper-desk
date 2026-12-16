@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797450634594,
+   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+   "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
+   "symbol": "NOVA",
+   "name": "NOVA",
+   "marketCap": 247622.075910919,
+   "liquidity": 37446.8786,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002618707598475284,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1797450634594-AnAL9Q-risk: block",
+   "pacific": "Dec 16, 11:50:34 PT"
+  },
+  {
+   "at": 1797450634594,
+   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+   "pool": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
+   "symbol": "BROK",
+   "name": "BROK",
+   "marketCap": 694728.999563409,
+   "liquidity": 114824.9903,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0007241013304756004,
+   "why": "Score 66, need 70. Weakest layer: Flow (434 buys / 1304 sells). No order sent.",
+   "id": "1797450634594-AhEQuw-analyst: score",
+   "pacific": "Dec 16, 11:50:34 PT"
+  },
+  {
    "at": 1797450131645,
    "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
    "pool": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
@@ -3170,38 +3202,6 @@
    "why": "Score 68, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1797406797795-9Pq7aL-analyst: score",
    "pacific": "Dec 15, 23:39:57 PT"
-  },
-  {
-   "at": 1797406797795,
-   "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
-   "pool": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
-   "symbol": "Pikku",
-   "name": "Pikku",
-   "marketCap": 468387.103754627,
-   "liquidity": 53513.7873,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004788975407888812,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1797406797795-7nNyXs-risk: block",
-   "pacific": "Dec 15, 23:39:57 PT"
-  },
-  {
-   "at": 1797406797795,
-   "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
-   "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
-   "symbol": "NOVA",
-   "name": "NOVA",
-   "marketCap": 404808.915813826,
-   "liquidity": 48165.3233,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00042810219013119077,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1797406797795-AnAL9Q-risk: block",
-   "pacific": "Dec 15, 23:39:57 PT"
   }
  ],
  "trades": [
@@ -4881,7 +4881,7 @@
   "CatEvkKVmK2fsiVJZ3EzEBuCW8bmNoHKxsXvbBggdebp": "scanner: market cap",
   "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": "scanner: liquidity",
   "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump": "scanner: liquidity",
-  "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": "analyst: score",
+  "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": "risk:Cash is under the $10 ticket.",
   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": "scanner: liquidity",
   "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump": "scanner: liquidity",
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": "analyst: score",
@@ -4894,7 +4894,7 @@
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "risk:Cash is under the $10 ticket.",
   "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump": "scanner: market cap",
   "FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump": "scanner: liquidity",
-  "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": "risk:Cash is under the $10 ticket."
+  "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-16",
@@ -4914,5 +4914,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797450131645
+ "lastScanAt": 1797450634594
 }
