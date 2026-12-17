@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797540071967,
+   "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+   "pool": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
+   "symbol": "Achi",
+   "name": "Achi",
+   "marketCap": 117172.182893151,
+   "liquidity": 27306.1648,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001217638023404514,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1797540071967-7vyEg5-risk: block",
+   "pacific": "Dec 17, 12:41:11 PT"
+  },
+  {
    "at": 1797539576207,
    "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
    "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1797501011935-2s9ycN-risk: block",
    "pacific": "Dec 17, 01:50:11 PT"
-  },
-  {
-   "at": 1797501011935,
-   "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
-   "pool": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq",
-   "symbol": "Matrioshka",
-   "name": "Matrioshka",
-   "marketCap": 265951.508500475,
-   "liquidity": 37226.4487,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00027318020158408887,
-   "why": "Score 61, need 70. Weakest layer: Flow (157 buys / 205 sells). No order sent.",
-   "id": "1797501011935-9HPjA1-analyst: score",
-   "pacific": "Dec 17, 01:50:11 PT"
   }
  ],
  "trades": [
@@ -4891,7 +4891,7 @@
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
-  "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "analyst: score",
+  "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "risk:Cash is under the $10 ticket.",
   "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump": "scanner: market cap",
   "FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump": "scanner: liquidity",
   "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": "analyst: score",
@@ -4923,5 +4923,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797539576207
+ "lastScanAt": 1797540071967
 }
