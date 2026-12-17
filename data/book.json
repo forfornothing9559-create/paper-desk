@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797506460861,
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "symbol": "TWO",
+   "name": "TWO",
+   "marketCap": 2450073.47107698,
+   "liquidity": 148065.5967,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0025550028523660005,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1797506460861-7jHGjf-risk: block",
+   "pacific": "Dec 17, 03:21:00 PT"
+  },
+  {
    "at": 1797505967890,
    "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
    "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
@@ -3186,22 +3202,6 @@
    "why": "Score 60, need 70. Weakest layer: Flow (231 buys / 317 sells). No order sent.",
    "id": "1797469163317-9HPjA1-analyst: score",
    "pacific": "Dec 16, 16:59:23 PT"
-  },
-  {
-   "at": 1797469163317,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 2542035.88433066,
-   "liquidity": 189877.5238,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0026099656493343594,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1797469163317-9Pq7aL-risk: block",
-   "pacific": "Dec 16, 16:59:23 PT"
   }
  ],
  "trades": [
@@ -4816,7 +4816,7 @@
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "analyst: score",
-  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "analyst: score",
+  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "risk:Cash is under the $10 ticket.",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": "analyst: score",
@@ -4919,5 +4919,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797505967890
+ "lastScanAt": 1797506460861
 }
