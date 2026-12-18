@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797604106050,
+   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "symbol": "Punch",
+   "name": "Punch",
+   "marketCap": 944933.333796545,
+   "liquidity": 217063.8006,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000953566682781956,
+   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797604106050-NV2RYH-analyst: score",
+   "pacific": "Dec 18, 06:28:26 PT"
+  },
+  {
    "at": 1797603607958,
    "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
    "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
@@ -3186,22 +3202,6 @@
    "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797551137667-CEiGQG-analyst: score",
    "pacific": "Dec 17, 15:45:37 PT"
-  },
-  {
-   "at": 1797551137667,
-   "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
-   "pool": "8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u",
-   "symbol": "Blanda",
-   "name": "Blanda",
-   "marketCap": 108685.727518081,
-   "liquidity": 20360.401,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010874592721537984,
-   "why": "Score 59, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797551137667-7TQR99-analyst: score",
-   "pacific": "Dec 17, 15:45:37 PT"
   }
  ],
  "trades": [
@@ -4815,7 +4815,7 @@
   "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": "analyst: score",
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
-  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "risk:Cash is under the $10 ticket.",
+  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "analyst: score",
   "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "risk:Cash is under the $10 ticket.",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
@@ -4933,5 +4933,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797603607958
+ "lastScanAt": 1797604106050
 }
