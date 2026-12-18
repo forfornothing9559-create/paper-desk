@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797577587457,
+   "mint": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
+   "pool": "9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv",
+   "symbol": "katakana",
+   "name": "katakana",
+   "marketCap": 33952.2184824229,
+   "liquidity": 12261.4338,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000035463799831993906,
+   "why": "Liquidity $12.3K is under the $20K floor. No order sent.",
+   "id": "1797577587457-AtVSWH-scanner: liquidity",
+   "pacific": "Dec 17, 23:06:27 PT"
+  },
+  {
    "at": 1797576579018,
    "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
    "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1797531507462-2eqFvL-risk: block",
    "pacific": "Dec 17, 10:18:27 PT"
-  },
-  {
-   "at": 1797531507462,
-   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-   "symbol": "NOAH",
-   "name": "NOAH",
-   "marketCap": 2195315.67557509,
-   "liquidity": 153520.7655,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.002195321537988203,
-   "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797531507462-5ncjxr-analyst: score",
-   "pacific": "Dec 17, 10:18:27 PT"
   }
  ],
  "trades": [
@@ -4908,7 +4908,8 @@
   "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "analyst: score",
   "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket.",
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": "scanner: liquidity",
-  "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score"
+  "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score",
+  "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": "scanner: liquidity"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-17",
@@ -4928,5 +4929,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797577093832
+ "lastScanAt": 1797577587457
 }
