@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797621725846,
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "symbol": "TWO",
+   "name": "TWO",
+   "marketCap": 2293381.61963899,
+   "liquidity": 145942.5008,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.002402402529445265,
+   "why": "Score 68, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797621725846-7jHGjf-analyst: score",
+   "pacific": "Dec 18, 11:22:05 PT"
+  },
+  {
    "at": 1797621228801,
    "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
    "pool": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 88. No order sent.",
    "id": "1797563631231-5yC9BM-risk: block",
    "pacific": "Dec 17, 19:13:51 PT"
-  },
-  {
-   "at": 1797563123705,
-   "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
-   "symbol": "SAKURA",
-   "name": "SAKURA",
-   "marketCap": 420483.250385709,
-   "liquidity": 64346.2923,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004690172957026578,
-   "why": "Cash is under the $10 ticket. Score was 85. No order sent.",
-   "id": "1797563123705-EWiVNx-risk: block",
-   "pacific": "Dec 17, 19:05:23 PT"
   }
  ],
  "trades": [
@@ -4816,7 +4816,7 @@
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "risk:Cash is under the $10 ticket.",
-  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "risk:Cash is under the $10 ticket.",
+  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "analyst: score",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": "analyst: score",
@@ -4934,5 +4934,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797621228801
+ "lastScanAt": 1797621725846
 }
