@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797563631231,
+   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "symbol": "AgenC",
+   "name": "AgenC",
+   "marketCap": 2910978.74263585,
+   "liquidity": 211286.5023,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.002929818429949348,
+   "why": "Cash is under the $10 ticket. Score was 88. No order sent.",
+   "id": "1797563631231-5yC9BM-risk: block",
+   "pacific": "Dec 17, 19:13:51 PT"
+  },
+  {
    "at": 1797563123705,
    "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
    "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797524044343-2qEHjD-analyst: score",
    "pacific": "Dec 17, 08:14:04 PT"
-  },
-  {
-   "at": 1797524044343,
-   "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-   "pool": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
-   "symbol": "Achi",
-   "name": "Achi",
-   "marketCap": 163007.584229581,
-   "liquidity": 32148.6856,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00016939535284244767,
-   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
-   "id": "1797524044343-7vyEg5-risk: block",
-   "pacific": "Dec 17, 08:14:04 PT"
   }
  ],
  "trades": [
@@ -4842,7 +4842,7 @@
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": "analyst: score",
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": "risk:Cash is under the $10 ticket.",
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "analyst: score",
-  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "analyst: score",
+  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "risk:Cash is under the $10 ticket.",
   "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump": "analyst: score",
   "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump": "analyst: score",
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": "scanner: liquidity",
@@ -4926,5 +4926,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797563123705
+ "lastScanAt": 1797563631231
 }
