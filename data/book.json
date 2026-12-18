@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797625795793,
+   "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
+   "pool": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
+   "symbol": "CatFi",
+   "name": "CatFi",
+   "marketCap": 131913.080807606,
+   "liquidity": 32344.0806,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013207546476497255,
+   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797625795793-5AKD6A-analyst: score",
+   "pacific": "Dec 18, 12:29:55 PT"
+  },
+  {
    "at": 1797625294623,
    "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
    "pool": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1797567632587-63hc4n-risk: block",
    "pacific": "Dec 17, 20:20:32 PT"
-  },
-  {
-   "at": 1797567632587,
-   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-   "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
-   "symbol": "SKYNET",
-   "name": "SKYNET",
-   "marketCap": 2059210.36869518,
-   "liquidity": 116969.2523,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0020669235266238405,
-   "why": "Score 49, need 70. Weakest layer: Flow (22 buys / 46 sells). No order sent.",
-   "id": "1797567632587-2s9ycN-analyst: score",
-   "pacific": "Dec 17, 20:20:32 PT"
   }
  ],
  "trades": [
@@ -4914,7 +4914,7 @@
   "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump": "scanner: liquidity",
   "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": "scanner: liquidity",
   "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": "analyst: score",
-  "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": "risk:Cash is under the $10 ticket."
+  "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-18",
@@ -4934,5 +4934,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797625294623
+ "lastScanAt": 1797625795793
 }
