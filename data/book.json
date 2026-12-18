@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797584104547,
+   "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
+   "pool": "FnQZftTbLr7YUCyfozG1jatS39MVn6eELXFD47ByRfQg",
+   "symbol": "DOOM",
+   "name": "DOOM",
+   "marketCap": 102483.860653951,
+   "liquidity": 24240.3699,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010257281277298988,
+   "why": "Score 54, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797584104547-5Kjxg6-analyst: score",
+   "pacific": "Dec 18, 00:55:04 PT"
+  },
+  {
    "at": 1797583108664,
    "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
    "pool": "FnQZftTbLr7YUCyfozG1jatS39MVn6eELXFD47ByRfQg",
@@ -3186,22 +3202,6 @@
    "why": "Score 55, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797534532152-AhEQuw-analyst: score",
    "pacific": "Dec 17, 11:08:52 PT"
-  },
-  {
-   "at": 1797534532152,
-   "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-   "pool": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
-   "symbol": "PINO",
-   "name": "PINO",
-   "marketCap": 3836112.02275435,
-   "liquidity": 160613.5482,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.004166096945974704,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1797534532152-6d9fD5-risk: block",
-   "pacific": "Dec 17, 11:08:52 PT"
   }
  ],
  "trades": [
@@ -4905,7 +4905,7 @@
   "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": "scanner: liquidity",
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "analyst: score",
   "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": "scanner: liquidity",
-  "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "risk:Cash is under the $10 ticket.",
+  "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "analyst: score",
   "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket.",
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": "scanner: liquidity",
   "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score",
@@ -4930,5 +4930,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797583606528
+ "lastScanAt": 1797584104547
 }
