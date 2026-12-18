@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797573589543,
+   "mint": "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw",
+   "pool": "AZaaQaRhp1ys9VaJBRZYbmPz3JSBSp7m8cSSrLBn4BP9",
+   "symbol": "EPIK",
+   "name": "EPIK",
+   "marketCap": 1594699.91369978,
+   "liquidity": 239986.3843,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0018834927182326427,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1797573589543-3BgwJ8-risk: block",
+   "pacific": "Dec 17, 21:59:49 PT"
+  },
+  {
    "at": 1797573092535,
    "mint": "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw",
    "pool": "AZaaQaRhp1ys9VaJBRZYbmPz3JSBSp7m8cSSrLBn4BP9",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1797529515700-7jHGjf-risk: block",
    "pacific": "Dec 17, 09:45:15 PT"
-  },
-  {
-   "at": 1797529515700,
-   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-   "symbol": "NOAH",
-   "name": "NOAH",
-   "marketCap": 2149128.8209136,
-   "liquidity": 150516.6027,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.002149134559734836,
-   "why": "Cash is under the $10 ticket. Score was 87. No order sent.",
-   "id": "1797529515700-5ncjxr-risk: block",
-   "pacific": "Dec 17, 09:45:15 PT"
   }
  ],
  "trades": [
@@ -4908,7 +4908,7 @@
   "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "analyst: score",
   "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket.",
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": "scanner: liquidity",
-  "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score"
+  "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-17",
@@ -4928,5 +4928,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797573092535
+ "lastScanAt": 1797573589543
 }
