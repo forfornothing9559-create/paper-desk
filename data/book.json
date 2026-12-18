@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797563123705,
+   "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+   "symbol": "SAKURA",
+   "name": "SAKURA",
+   "marketCap": 420483.250385709,
+   "liquidity": 64346.2923,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004690172957026578,
+   "why": "Cash is under the $10 ticket. Score was 85. No order sent.",
+   "id": "1797563123705-EWiVNx-risk: block",
+   "pacific": "Dec 17, 19:05:23 PT"
+  },
+  {
+   "at": 1797563123705,
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "symbol": "TWO",
+   "name": "TWO",
+   "marketCap": 1874329.81411366,
+   "liquidity": 130202.8776,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00194938703756251,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1797563123705-7jHGjf-risk: block",
+   "pacific": "Dec 17, 19:05:23 PT"
+  },
+  {
    "at": 1797562623371,
    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
    "id": "1797524044343-7vyEg5-risk: block",
    "pacific": "Dec 17, 08:14:04 PT"
-  },
-  {
-   "at": 1797523544068,
-   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-   "symbol": "DMR",
-   "name": "DMR",
-   "marketCap": 311754.803296266,
-   "liquidity": 46461.4139,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0003237786632787937,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1797523544068-63hc4n-risk: block",
-   "pacific": "Dec 17, 08:05:44 PT"
-  },
-  {
-   "at": 1797523044941,
-   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
-   "symbol": "DMR",
-   "name": "DMR",
-   "marketCap": 303267.69830653,
-   "liquidity": 45397.3635,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00030878789220018226,
-   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797523044941-63hc4n-analyst: score",
-   "pacific": "Dec 17, 07:57:24 PT"
   }
  ],
  "trades": [
@@ -4816,7 +4816,7 @@
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "analyst: score",
-  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "analyst: score",
+  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "risk:Cash is under the $10 ticket.",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": "analyst: score",
@@ -4905,7 +4905,8 @@
   "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": "scanner: liquidity",
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "analyst: score",
   "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": "scanner: liquidity",
-  "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "risk:Cash is under the $10 ticket."
+  "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "risk:Cash is under the $10 ticket.",
+  "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-17",
@@ -4925,5 +4926,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797562623371
+ "lastScanAt": 1797563123705
 }
