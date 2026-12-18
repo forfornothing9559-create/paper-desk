@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797609638480,
+   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "symbol": "AgenC",
+   "name": "AgenC",
+   "marketCap": 2974167.13234326,
+   "liquidity": 215916.3642,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0029791366721605775,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1797609638480-5yC9BM-risk: block",
+   "pacific": "Dec 18, 08:00:38 PT"
+  },
+  {
    "at": 1797609138095,
    "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
    "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
    "id": "1797555645086-5yC9BM-risk: block",
    "pacific": "Dec 17, 17:00:45 PT"
-  },
-  {
-   "at": 1797555142392,
-   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
-   "pool": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
-   "symbol": "BROK",
-   "name": "BROK",
-   "marketCap": 564019.270650546,
-   "liquidity": 86131.9134,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005884514920985551,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1797555142392-AhEQuw-risk: block",
-   "pacific": "Dec 17, 16:52:22 PT"
   }
  ],
  "trades": [
@@ -4842,7 +4842,7 @@
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": "analyst: score",
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": "risk:Cash is under the $10 ticket.",
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "analyst: score",
-  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "analyst: score",
+  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "risk:Cash is under the $10 ticket.",
   "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump": "analyst: score",
   "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump": "analyst: score",
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": "scanner: liquidity",
@@ -4934,5 +4934,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797609138095
+ "lastScanAt": 1797609638480
 }
