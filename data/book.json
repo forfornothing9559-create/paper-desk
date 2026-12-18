@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797599583568,
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
+   "symbol": "SKYNET",
+   "name": "SKYNET",
+   "marketCap": 2322996.86114676,
+   "liquidity": 106519.9724,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0023319229307417386,
+   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797599583568-2s9ycN-analyst: score",
+   "pacific": "Dec 18, 05:13:03 PT"
+  },
+  {
    "at": 1797599085466,
    "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
    "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $19.4K is under the $20K floor. No order sent.",
    "id": "1797548100140-7TQR99-scanner: liquidity",
    "pacific": "Dec 17, 14:55:00 PT"
-  },
-  {
-   "at": 1797548100140,
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "symbol": "Punch",
-   "name": "Punch",
-   "marketCap": 836902.628949989,
-   "liquidity": 205818.3947,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008371867589180961,
-   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1797548100140-NV2RYH-analyst: score",
-   "pacific": "Dec 17, 14:55:00 PT"
   }
  ],
  "trades": [
@@ -4870,7 +4870,7 @@
   "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": "risk:Cash is under the $10 ticket.",
   "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU": "analyst: score",
   "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": "analyst: score",
-  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": "risk:Cash is under the $10 ticket.",
+  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": "analyst: score",
   "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH": "risk:Cash is under the $10 ticket.",
   "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump": "scanner: liquidity",
   "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": "analyst: score",
@@ -4931,5 +4931,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797599085466
+ "lastScanAt": 1797599583568
 }
