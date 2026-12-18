@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797583108664,
+   "mint": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
+   "pool": "FnQZftTbLr7YUCyfozG1jatS39MVn6eELXFD47ByRfQg",
+   "symbol": "DOOM",
+   "name": "DOOM",
+   "marketCap": 100201.757433925,
+   "liquidity": 24146.7453,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010028872881255191,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1797583108664-5Kjxg6-risk: block",
+   "pacific": "Dec 18, 00:38:28 PT"
+  },
+  {
+   "at": 1797583108664,
+   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "symbol": "AgenC",
+   "name": "AgenC",
+   "marketCap": 2976287.57205814,
+   "liquidity": 214028.6386,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.002979016773310727,
+   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797583108664-5yC9BM-analyst: score",
+   "pacific": "Dec 18, 00:38:28 PT"
+  },
+  {
    "at": 1797582612193,
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
    "id": "1797534532152-6d9fD5-risk: block",
    "pacific": "Dec 17, 11:08:52 PT"
-  },
-  {
-   "at": 1797534532152,
-   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
-   "symbol": "AgenC",
-   "name": "AgenC",
-   "marketCap": 2840019.49284492,
-   "liquidity": 213070.6245,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0028421131260945856,
-   "why": "Score 59, need 70. Weakest layer: Flow (1268 buys / 311 sells). No order sent.",
-   "id": "1797534532152-5yC9BM-analyst: score",
-   "pacific": "Dec 17, 11:08:52 PT"
-  },
-  {
-   "at": 1797534036188,
-   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
-   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-   "symbol": "NOAH",
-   "name": "NOAH",
-   "marketCap": 1974255.98089833,
-   "liquidity": 148551.5423,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0019742612529318852,
-   "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797534036188-5ncjxr-analyst: score",
-   "pacific": "Dec 17, 11:00:36 PT"
   }
  ],
  "trades": [
@@ -4842,7 +4842,7 @@
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": "analyst: score",
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": "risk:Cash is under the $10 ticket.",
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "analyst: score",
-  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "risk:Cash is under the $10 ticket.",
+  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "analyst: score",
   "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump": "analyst: score",
   "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump": "analyst: score",
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": "scanner: liquidity",
@@ -4905,7 +4905,7 @@
   "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": "scanner: liquidity",
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "analyst: score",
   "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": "scanner: liquidity",
-  "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "analyst: score",
+  "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "risk:Cash is under the $10 ticket.",
   "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket.",
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": "scanner: liquidity",
   "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score",
@@ -4930,5 +4930,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797582612193
+ "lastScanAt": 1797583108664
 }
