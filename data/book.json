@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797603107903,
+   "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+   "pool": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
+   "symbol": "pixel",
+   "name": "pixel",
+   "marketCap": 305650.754880167,
+   "liquidity": 37052.0115,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00032295987090308326,
+   "why": "Cash is under the $10 ticket. Score was 83. No order sent.",
+   "id": "1797603107903-7yV9Jz-risk: block",
+   "pacific": "Dec 18, 06:11:47 PT"
+  },
+  {
+   "at": 1797603107903,
+   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
+   "symbol": "NOAH",
+   "name": "NOAH",
+   "marketCap": 488725.423802065,
+   "liquidity": 152311.0518,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00234799306854832,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1797603107903-5ncjxr-risk: block",
+   "pacific": "Dec 18, 06:11:47 PT"
+  },
+  {
    "at": 1797602602333,
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
    "id": "1797550643177-CEiGQG-risk: block",
    "pacific": "Dec 17, 15:37:23 PT"
-  },
-  {
-   "at": 1797550643177,
-   "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
-   "pool": "8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u",
-   "symbol": "Blanda",
-   "name": "Blanda",
-   "marketCap": 100391.757645541,
-   "liquidity": 19748.2261,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010065103578890897,
-   "why": "Liquidity $19.7K is under the $20K floor. No order sent.",
-   "id": "1797550643177-7TQR99-scanner: liquidity",
-   "pacific": "Dec 17, 15:37:23 PT"
-  },
-  {
-   "at": 1797550643177,
-   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
-   "pool": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
-   "symbol": "BROK",
-   "name": "BROK",
-   "marketCap": 563373.60606271,
-   "liquidity": 87362.6264,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005807354874834915,
-   "why": "Score 66, need 70. Weakest layer: Flow (275 buys / 666 sells). No order sent.",
-   "id": "1797550643177-AhEQuw-analyst: score",
-   "pacific": "Dec 17, 15:37:23 PT"
   }
  ],
  "trades": [
@@ -4898,7 +4898,7 @@
   "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": "analyst: score",
   "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": "scanner: liquidity",
   "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": "analyst: score",
-  "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": "analyst: score",
+  "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": "risk:Cash is under the $10 ticket.",
   "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump": "scanner: liquidity",
   "HjMDUdqxUZV25HTKNRQJGwBCyDZwUPnWt35fvpFmpump": "scanner: liquidity",
   "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": "scanner: liquidity",
@@ -4912,7 +4912,8 @@
   "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": "scanner: liquidity",
   "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump": "scanner: liquidity",
   "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump": "scanner: liquidity",
-  "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": "scanner: liquidity"
+  "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": "scanner: liquidity",
+  "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-18",
@@ -4932,5 +4933,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797602602333
+ "lastScanAt": 1797603107903
 }
