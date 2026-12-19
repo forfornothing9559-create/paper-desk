@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797667713991,
+   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
+   "symbol": "NOAH",
+   "name": "NOAH",
+   "marketCap": 243335.359001028,
+   "liquidity": 137732.8925,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0012166767954470113,
+   "why": "Score 61, need 70. Weakest layer: Flow (74 buys / 91 sells). No order sent.",
+   "id": "1797667713991-5ncjxr-analyst: score",
+   "pacific": "Dec 19, 00:08:33 PT"
+  },
+  {
+   "at": 1797667713991,
+   "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
+   "pool": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
+   "symbol": "CatFi",
+   "name": "CatFi",
+   "marketCap": 78472.9937056288,
+   "liquidity": 26241.8595,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000785695933626752,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1797667713991-5AKD6A-risk: block",
+   "pacific": "Dec 19, 00:08:33 PT"
+  },
+  {
    "at": 1797667206489,
    "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
    "pool": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
@@ -3170,38 +3202,6 @@
    "why": "Market cap $458.9M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
    "id": "1797631388089-aT4HuP-scanner: market cap",
    "pacific": "Dec 18, 14:03:08 PT"
-  },
-  {
-   "at": 1797631388089,
-   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-   "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
-   "symbol": "SKYNET",
-   "name": "SKYNET",
-   "marketCap": 1794395.63896988,
-   "liquidity": 120459.23,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0018012905691234937,
-   "why": "Score 69, need 70. Weakest layer: Flow (69 buys / 16 sells). No order sent.",
-   "id": "1797631388089-2s9ycN-analyst: score",
-   "pacific": "Dec 18, 14:03:08 PT"
-  },
-  {
-   "at": 1797631388089,
-   "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-   "pool": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
-   "symbol": "Achi",
-   "name": "Achi",
-   "marketCap": 129883.106558285,
-   "liquidity": 29419.2698,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013497537357815305,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1797631388089-7vyEg5-risk: block",
-   "pacific": "Dec 18, 14:03:08 PT"
   }
  ],
  "trades": [
@@ -4898,7 +4898,7 @@
   "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": "analyst: score",
   "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": "scanner: liquidity",
   "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": "analyst: score",
-  "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": "risk:Cash is under the $10 ticket.",
+  "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": "analyst: score",
   "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump": "scanner: liquidity",
   "HjMDUdqxUZV25HTKNRQJGwBCyDZwUPnWt35fvpFmpump": "scanner: liquidity",
   "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": "scanner: liquidity",
@@ -4914,7 +4914,7 @@
   "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump": "scanner: liquidity",
   "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": "scanner: liquidity",
   "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": "risk:Cash is under the $10 ticket.",
-  "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": "analyst: score",
+  "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": "risk:Cash is under the $10 ticket.",
   "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": "analyst: score",
   "aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump": "scanner: market cap",
   "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": "scanner: liquidity",
@@ -4939,5 +4939,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797667206489
+ "lastScanAt": 1797667713991
 }
