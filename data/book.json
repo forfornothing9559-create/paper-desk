@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797696379075,
+   "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+   "pool": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
+   "symbol": "pixel",
+   "name": "pixel",
+   "marketCap": 190441.886744867,
+   "liquidity": 31478.9137,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00019964112156314927,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1797696379075-7yV9Jz-risk: block",
+   "pacific": "Dec 19, 08:06:19 PT"
+  },
+  {
    "at": 1797695881679,
    "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
    "pool": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1797656592753-6d9fD5-risk: block",
    "pacific": "Dec 18, 21:03:12 PT"
-  },
-  {
-   "at": 1797656592753,
-   "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
-   "pool": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
-   "symbol": "CatFi",
-   "name": "CatFi",
-   "marketCap": 101616.114041706,
-   "liquidity": 29461.5025,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010174120272806382,
-   "why": "Score 64, need 70. Weakest layer: Flow (72 buys / 139 sells). No order sent.",
-   "id": "1797656592753-5AKD6A-analyst: score",
-   "pacific": "Dec 18, 21:03:12 PT"
   }
  ],
  "trades": [
@@ -4913,7 +4913,7 @@
   "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump": "scanner: liquidity",
   "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump": "scanner: liquidity",
   "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": "scanner: liquidity",
-  "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": "analyst: score",
+  "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": "risk:Cash is under the $10 ticket.",
   "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": "risk:Cash is under the $10 ticket.",
   "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": "risk:Cash is under the $10 ticket.",
   "aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump": "scanner: market cap",
@@ -4942,5 +4942,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797695881679
+ "lastScanAt": 1797696379075
 }
