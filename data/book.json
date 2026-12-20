@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797802610958,
+   "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+   "pool": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
+   "symbol": "KIN3TIQ",
+   "name": "KIN3TIQ",
+   "marketCap": 103573.932691227,
+   "liquidity": 21311.1027,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010686042749801688,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1797802610958-9r9r5K-risk: block",
+   "pacific": "Dec 20, 13:36:50 PT"
+  },
+  {
    "at": 1797802091422,
    "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
    "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797744266316-NV2RYH-analyst: score",
    "pacific": "Dec 19, 21:24:26 PT"
-  },
-  {
-   "at": 1797744266316,
-   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-   "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-   "symbol": "Pnut",
-   "name": "Pnut",
-   "marketCap": 5492715.03388284,
-   "liquidity": 856501.5809,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0054936068056887,
-   "why": "Score 54, need 70. Weakest layer: Flow (40 buys / 54 sells). No order sent.",
-   "id": "1797744266316-2qEHjD-analyst: score",
-   "pacific": "Dec 19, 21:24:26 PT"
   }
  ],
  "trades": [
@@ -4936,7 +4936,7 @@
   "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": "scanner: liquidity",
   "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": "scanner: liquidity",
   "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": "analyst: score",
-  "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "analyst: score"
+  "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-20",
@@ -4956,5 +4956,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797802091422
+ "lastScanAt": 1797802610958
 }
