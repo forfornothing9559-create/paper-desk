@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797796085671,
+   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+   "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+   "symbol": "Pnut",
+   "name": "Pnut",
+   "marketCap": 7896646.62153363,
+   "liquidity": 1042645.4293,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007878300600161568,
+   "why": "Score 54, need 70. Weakest layer: Flow (316 buys / 69 sells). No order sent.",
+   "id": "1797796085671-2qEHjD-analyst: score",
+   "pacific": "Dec 20, 11:48:05 PT"
+  },
+  {
    "at": 1797795585140,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $19.7K is under the $20K floor. No order sent.",
    "id": "1797738751756-EKfyQF-scanner: liquidity",
    "pacific": "Dec 19, 19:52:31 PT"
-  },
-  {
-   "at": 1797738253883,
-   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
-   "pool": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
-   "symbol": "LAMPORT",
-   "name": "LAMPORT",
-   "marketCap": 337097.713962406,
-   "liquidity": 46099.4574,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0003333998369250771,
-   "why": "Score 62, need 70. Weakest layer: Flow (184 buys / 229 sells). No order sent.",
-   "id": "1797738253883-D4CzGs-analyst: score",
-   "pacific": "Dec 19, 19:44:13 PT"
   }
  ],
  "trades": [
@@ -4887,7 +4887,7 @@
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": "analyst: score",
   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": "analyst: score",
   "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump": "scanner: liquidity",
-  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "scanner: market cap",
+  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "analyst: score",
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
@@ -4955,5 +4955,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797795585140
+ "lastScanAt": 1797796085671
 }
