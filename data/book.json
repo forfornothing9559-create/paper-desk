@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797793579969,
+   "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+   "pool": "EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp",
+   "symbol": "e",
+   "name": "e",
+   "marketCap": 193014.888633416,
+   "liquidity": 34581.3291,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00020327723303884367,
+   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797793579969-C4KLpy-analyst: score",
+   "pacific": "Dec 20, 11:06:19 PT"
+  },
+  {
    "at": 1797792569669,
    "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
    "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $19.7K is under the $20K floor. No order sent.",
    "id": "1797736746166-EKfyQF-scanner: liquidity",
    "pacific": "Dec 19, 19:19:06 PT"
-  },
-  {
-   "at": 1797736746166,
-   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-   "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-   "symbol": "Pnut",
-   "name": "Pnut",
-   "marketCap": 5554151.881277,
-   "liquidity": 862184.3347,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0055550536282818,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1797736746166-2qEHjD-risk: block",
-   "pacific": "Dec 19, 19:19:06 PT"
   }
  ],
  "trades": [
@@ -4934,7 +4934,8 @@
   "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": "scanner: liquidity",
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": "risk:Cash is under the $10 ticket.",
   "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": "scanner: liquidity",
-  "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": "scanner: liquidity"
+  "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": "scanner: liquidity",
+  "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-20",
@@ -4954,5 +4955,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797793068812
+ "lastScanAt": 1797793579969
 }
