@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797866854105,
+   "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
+   "symbol": "FROGBOY",
+   "name": "FROGBOY",
+   "marketCap": 136050.6399,
+   "liquidity": 26850.7244,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013605063987047735,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1797866854105-6mfa9H-risk: block",
+   "pacific": "Dec 21, 07:27:34 PT"
+  },
+  {
    "at": 1797866352166,
    "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
    "pool": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
@@ -3186,22 +3202,6 @@
    "why": "Score 53, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797810808419-AGaMrs-analyst: score",
    "pacific": "Dec 20, 15:53:28 PT"
-  },
-  {
-   "at": 1797810808419,
-   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-   "symbol": "LAURA",
-   "name": "LAURA",
-   "marketCap": 1287047.1751611,
-   "liquidity": 119610.9502,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0013996181887311358,
-   "why": "Score 61, need 70. Weakest layer: Flow (46 buys / 69 sells). No order sent.",
-   "id": "1797810808419-CEiGQG-analyst: score",
-   "pacific": "Dec 20, 15:53:28 PT"
   }
  ],
  "trades": [
@@ -4938,7 +4938,7 @@
   "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": "analyst: score",
   "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "scanner: liquidity",
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": "scanner: liquidity",
-  "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": "analyst: score",
+  "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": "risk:Cash is under the $10 ticket.",
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "risk:Cash is under the $10 ticket.",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
@@ -4963,5 +4963,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797866352166
+ "lastScanAt": 1797866854105
 }
