@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797876958705,
+   "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+   "symbol": "SAKURA",
+   "name": "SAKURA",
+   "marketCap": 369078.00284421,
+   "liquidity": 65588.9359,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004101814160616456,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1797876958705-EWiVNx-risk: block",
+   "pacific": "Dec 21, 10:15:58 PT"
+  },
+  {
    "at": 1797876454901,
    "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
    "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1797820647459-6mfa9H-risk: block",
    "pacific": "Dec 20, 18:37:27 PT"
-  },
-  {
-   "at": 1797820647459,
-   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-   "symbol": "RATTLE",
-   "name": "RATTLE",
-   "marketCap": 96019.3754915875,
-   "liquidity": 22479.7588,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00009995990287566008,
-   "why": "Score 61, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1797820647459-AGaMrs-analyst: score",
-   "pacific": "Dec 20, 18:37:27 PT"
   }
  ],
  "trades": [
@@ -4906,7 +4906,7 @@
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "analyst: score",
   "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": "scanner: liquidity",
   "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "analyst: score",
-  "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "analyst: score",
+  "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket.",
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": "scanner: liquidity",
   "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score",
   "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": "scanner: liquidity",
@@ -4964,5 +4964,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797876454901
+ "lastScanAt": 1797876958705
 }
