@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797843684319,
+   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+   "symbol": "RATTLE",
+   "name": "RATTLE",
+   "marketCap": 105436.670414525,
+   "liquidity": 23543.3106,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010976377530744791,
+   "why": "Score 62, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1797843684319-AGaMrs-analyst: score",
+   "pacific": "Dec 21, 01:01:24 PT"
+  },
+  {
+   "at": 1797843684319,
+   "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+   "symbol": "SAKURA",
+   "name": "SAKURA",
+   "marketCap": 416290.168142744,
+   "liquidity": 69132.9415,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0004626514932503298,
+   "why": "Score 59, need 70. Weakest layer: Flow (76 buys / 114 sells). No order sent.",
+   "id": "1797843684319-EWiVNx-analyst: score",
+   "pacific": "Dec 21, 01:01:24 PT"
+  },
+  {
    "at": 1797843179127,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3170,38 +3202,6 @@
    "why": "Liquidity $19.9K is under the $20K floor. No order sent.",
    "id": "1797786527202-AGaMrs-scanner: liquidity",
    "pacific": "Dec 20, 09:08:47 PT"
-  },
-  {
-   "at": 1797786527202,
-   "mint": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
-   "pool": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
-   "symbol": "OSTR",
-   "name": "OSTR",
-   "marketCap": 139660.403123322,
-   "liquidity": 26112.4312,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013626869996487566,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797786527202-5kgQQT-analyst: score",
-   "pacific": "Dec 20, 09:08:47 PT"
-  },
-  {
-   "at": 1797786026632,
-   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-   "symbol": "RATTLE",
-   "name": "RATTLE",
-   "marketCap": 82433.6169799693,
-   "liquidity": 20599.2035,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008581622682468134,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1797786026632-AGaMrs-risk: block",
-   "pacific": "Dec 20, 09:00:26 PT"
   }
  ],
  "trades": [
@@ -4906,7 +4906,7 @@
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": "analyst: score",
   "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": "scanner: liquidity",
   "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": "analyst: score",
-  "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "risk:Cash is under the $10 ticket.",
+  "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": "analyst: score",
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": "scanner: liquidity",
   "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": "analyst: score",
   "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": "scanner: liquidity",
@@ -4922,7 +4922,7 @@
   "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": "risk:Cash is under the $10 ticket.",
   "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": "analyst: score",
   "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": "scanner: liquidity",
-  "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": "risk:Cash is under the $10 ticket.",
+  "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": "analyst: score",
   "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": "risk:Cash is under the $10 ticket.",
   "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": "scanner: liquidity",
   "2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3": "scanner: liquidity",
@@ -4960,5 +4960,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797843179127
+ "lastScanAt": 1797843684319
 }
