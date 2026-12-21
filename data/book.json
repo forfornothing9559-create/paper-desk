@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797821162821,
+   "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
+   "symbol": "FROGBOY",
+   "name": "FROGBOY",
+   "marketCap": 118990.8826,
+   "liquidity": 24116.3159,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011899088262131762,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797821162821-6mfa9H-analyst: score",
+   "pacific": "Dec 20, 18:46:02 PT"
+  },
+  {
    "at": 1797820647459,
    "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
    "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1797763818374-FeMbDo-risk: block",
    "pacific": "Dec 20, 02:50:18 PT"
-  },
-  {
-   "at": 1797763315957,
-   "mint": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
-   "pool": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
-   "symbol": "OSTR",
-   "name": "OSTR",
-   "marketCap": 191178.658959387,
-   "liquidity": 30511.6924,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00019197753057615026,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1797763315957-5kgQQT-risk: block",
-   "pacific": "Dec 20, 02:41:55 PT"
   }
  ],
  "trades": [
@@ -4938,7 +4938,7 @@
   "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": "analyst: score",
   "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "risk:Cash is under the $10 ticket.",
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": "analyst: score",
-  "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": "risk:Cash is under the $10 ticket."
+  "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-20",
@@ -4958,5 +4958,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797820647459
+ "lastScanAt": 1797821162821
 }
