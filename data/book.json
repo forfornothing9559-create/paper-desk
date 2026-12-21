@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797814322498,
+   "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+   "pool": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
+   "symbol": "KIN3TIQ",
+   "name": "KIN3TIQ",
+   "marketCap": 100094.67965532,
+   "liquidity": 20328.5488,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010739807761012918,
+   "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
+   "id": "1797814322498-9r9r5K-risk: block",
+   "pacific": "Dec 20, 16:52:02 PT"
+  },
+  {
    "at": 1797813823009,
    "mint": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
    "pool": "CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH",
@@ -3186,22 +3202,6 @@
    "why": "Score 67, need 70. Weakest layer: Flow (100 buys / 146 sells). No order sent.",
    "id": "1797756282225-EWiVNx-analyst: score",
    "pacific": "Dec 20, 00:44:42 PT"
-  },
-  {
-   "at": 1797756282225,
-   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-   "symbol": "TWO",
-   "name": "TWO",
-   "marketCap": 1624848.44160701,
-   "liquidity": 125557.7745,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0016821638374544823,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1797756282225-7jHGjf-risk: block",
-   "pacific": "Dec 20, 00:44:42 PT"
   }
  ],
  "trades": [
@@ -4936,7 +4936,7 @@
   "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": "scanner: liquidity",
   "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": "scanner: liquidity",
   "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": "analyst: score",
-  "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "scanner: liquidity",
+  "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "risk:Cash is under the $10 ticket.",
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": "analyst: score"
  },
  "tradesTonight": 0,
@@ -4957,5 +4957,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797813823009
+ "lastScanAt": 1797814322498
 }
