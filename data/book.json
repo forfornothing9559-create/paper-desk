@@ -4,6 +4,54 @@
  "watches": [],
  "log": [
   {
+   "at": 1797836691919,
+   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+   "symbol": "RATTLE",
+   "name": "RATTLE",
+   "marketCap": 116698.13648519,
+   "liquidity": 24664.9264,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00012304854384466538,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1797836691919-AGaMrs-risk: block",
+   "pacific": "Dec 20, 23:04:51 PT"
+  },
+  {
+   "at": 1797836691919,
+   "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+   "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+   "symbol": "Cheese",
+   "name": "Cheese",
+   "marketCap": 668850.2354,
+   "liquidity": 56417.5441,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006702676233995108,
+   "why": "Cash is under the $10 ticket. Score was 93. No order sent.",
+   "id": "1797836691919-5kMez1-risk: block",
+   "pacific": "Dec 20, 23:04:51 PT"
+  },
+  {
+   "at": 1797836691919,
+   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+   "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+   "symbol": "Pnut",
+   "name": "Pnut",
+   "marketCap": 7088080.56262468,
+   "liquidity": 976496.8653,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007089231350836049,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1797836691919-2qEHjD-risk: block",
+   "pacific": "Dec 20, 23:04:51 PT"
+  },
+  {
    "at": 1797836192943,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3154,54 +3202,6 @@
    "why": "Score 52, need 70. Weakest layer: Flow (499 buys / 129 sells). No order sent.",
    "id": "1797780533162-5yC9BM-analyst: score",
    "pacific": "Dec 20, 07:28:53 PT"
-  },
-  {
-   "at": 1797780018394,
-   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
-   "pool": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
-   "symbol": "LAMPORT",
-   "name": "LAMPORT",
-   "marketCap": 834420.765480852,
-   "liquidity": 70490.8213,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008106383354149268,
-   "why": "Cash is under the $10 ticket. Score was 94. No order sent.",
-   "id": "1797780018394-D4CzGs-risk: block",
-   "pacific": "Dec 20, 07:20:18 PT"
-  },
-  {
-   "at": 1797779520016,
-   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-   "symbol": "RATTLE",
-   "name": "RATTLE",
-   "marketCap": 106844.505626507,
-   "liquidity": 23759.8,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000113474386255891,
-   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797779520016-AGaMrs-analyst: score",
-   "pacific": "Dec 20, 07:12:00 PT"
-  },
-  {
-   "at": 1797779520016,
-   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-   "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-   "symbol": "Pnut",
-   "name": "Pnut",
-   "marketCap": 7647425.96486078,
-   "liquidity": 1018855.8785,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007648667566289884,
-   "why": "Score 65, need 70. Weakest layer: Flow (141 buys / 335 sells). No order sent.",
-   "id": "1797779520016-2qEHjD-analyst: score",
-   "pacific": "Dec 20, 07:12:00 PT"
   }
  ],
  "trades": [
@@ -4887,7 +4887,7 @@
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": "analyst: score",
   "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": "analyst: score",
   "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump": "scanner: liquidity",
-  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "analyst: score",
+  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "risk:Cash is under the $10 ticket.",
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
@@ -4922,7 +4922,7 @@
   "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": "risk:Cash is under the $10 ticket.",
   "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": "analyst: score",
   "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": "scanner: liquidity",
-  "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": "analyst: score",
+  "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": "risk:Cash is under the $10 ticket.",
   "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": "risk:Cash is under the $10 ticket.",
   "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": "scanner: liquidity",
   "2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3": "scanner: liquidity",
@@ -4939,7 +4939,8 @@
   "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": "scanner: liquidity",
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": "scanner: liquidity",
   "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": "risk:Cash is under the $10 ticket.",
-  "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score"
+  "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
+  "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-20",
@@ -4959,5 +4960,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797836192943
+ "lastScanAt": 1797836691919
 }
