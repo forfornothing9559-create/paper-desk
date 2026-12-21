@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797861324662,
+   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+   "pool": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
+   "symbol": "MIRIN",
+   "name": "MIRIN",
+   "marketCap": 92809.0543,
+   "liquidity": 20381.1183,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000885657398191465,
+   "why": "Score 60, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
+   "id": "1797861324662-cZ7ARP-analyst: score",
+   "pacific": "Dec 21, 05:55:24 PT"
+  },
+  {
+   "at": 1797861324662,
+   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+   "symbol": "INSTAR",
+   "name": "INSTAR",
+   "marketCap": 343722.658044432,
+   "liquidity": 45974.0495,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000352776367654649,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797861324662-9pxxZh-analyst: score",
+   "pacific": "Dec 21, 05:55:24 PT"
+  },
+  {
    "at": 1797860826233,
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
@@ -3170,38 +3202,6 @@
    "why": "Market cap $8.6M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
    "id": "1797805456675-2qEHjD-scanner: market cap",
    "pacific": "Dec 20, 14:24:16 PT"
-  },
-  {
-   "at": 1797803111466,
-   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-   "symbol": "RATTLE",
-   "name": "RATTLE",
-   "marketCap": 98554.5180405998,
-   "liquidity": 22564.9026,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010273464518372971,
-   "why": "Score 41, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797803111466-AGaMrs-analyst: score",
-   "pacific": "Dec 20, 13:45:11 PT"
-  },
-  {
-   "at": 1797803111466,
-   "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
-   "pool": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
-   "symbol": "KIN3TIQ",
-   "name": "KIN3TIQ",
-   "marketCap": 137050.452410331,
-   "liquidity": 23812.9894,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00014128912621590224,
-   "why": "Score 69, need 70. Weakest layer: Momentum (already extended). No order sent.",
-   "id": "1797803111466-9r9r5K-analyst: score",
-   "pacific": "Dec 20, 13:45:11 PT"
   }
  ],
  "trades": [
@@ -4927,7 +4927,7 @@
   "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": "scanner: liquidity",
   "2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3": "scanner: liquidity",
   "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": "risk:Cash is under the $10 ticket.",
-  "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "risk:Cash is under the $10 ticket.",
+  "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "analyst: score",
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": "scanner: market cap",
   "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": "scanner: liquidity",
   "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": "risk:Cash is under the $10 ticket.",
@@ -4943,7 +4943,7 @@
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "risk:Cash is under the $10 ticket.",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
   "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
-  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity"
+  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-21",
@@ -4963,5 +4963,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797860826233
+ "lastScanAt": 1797861324662
 }
