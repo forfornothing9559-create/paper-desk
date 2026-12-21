@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797867355761,
+   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+   "pool": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
+   "symbol": "MIRIN",
+   "name": "MIRIN",
+   "marketCap": 112964.9549,
+   "liquidity": 22248.6651,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011296495486842829,
+   "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
+   "id": "1797867355761-cZ7ARP-risk: block",
+   "pacific": "Dec 21, 07:35:55 PT"
+  },
+  {
    "at": 1797866854105,
    "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
    "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
@@ -3186,22 +3202,6 @@
    "why": "Score 67, need 70. Weakest layer: Flow (175 buys / 255 sells). No order sent.",
    "id": "1797811306653-D4CzGs-analyst: score",
    "pacific": "Dec 20, 16:01:46 PT"
-  },
-  {
-   "at": 1797810808419,
-   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-   "symbol": "RATTLE",
-   "name": "RATTLE",
-   "marketCap": 96579.7571714181,
-   "liquidity": 22422.4209,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010403108714325131,
-   "why": "Score 53, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1797810808419-AGaMrs-analyst: score",
-   "pacific": "Dec 20, 15:53:28 PT"
   }
  ],
  "trades": [
@@ -4943,7 +4943,7 @@
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "risk:Cash is under the $10 ticket.",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
   "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
-  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity"
+  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-21",
@@ -4963,5 +4963,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797866854105
+ "lastScanAt": 1797867355761
 }
