@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797851259796,
+   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+   "pool": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
+   "symbol": "MIRIN",
+   "name": "MIRIN",
+   "marketCap": 170079.9897,
+   "liquidity": 26602.4831,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001691629406417104,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797851259796-cZ7ARP-analyst: score",
+   "pacific": "Dec 21, 03:07:39 PT"
+  },
+  {
    "at": 1797850744961,
    "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
    "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797796604216-D4CzGs-analyst: score",
    "pacific": "Dec 20, 11:56:44 PT"
-  },
-  {
-   "at": 1797796085671,
-   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-   "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-   "symbol": "Pnut",
-   "name": "Pnut",
-   "marketCap": 7896646.62153363,
-   "liquidity": 1042645.4293,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007878300600161568,
-   "why": "Score 54, need 70. Weakest layer: Flow (316 buys / 69 sells). No order sent.",
-   "id": "1797796085671-2qEHjD-analyst: score",
-   "pacific": "Dec 20, 11:48:05 PT"
   }
  ],
  "trades": [
@@ -4942,7 +4942,8 @@
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "risk:Cash is under the $10 ticket.",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "risk:Cash is under the $10 ticket.",
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket."
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
+  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-21",
@@ -4962,5 +4963,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797850744961
+ "lastScanAt": 1797851259796
 }
