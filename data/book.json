@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797815838549,
+   "mint": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
+   "pool": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
+   "symbol": "PEPEMAS",
+   "name": "PEPEMAS",
+   "marketCap": 494192.787987785,
+   "liquidity": 47812.1271,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005146930144117835,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797815838549-BWJoHn-analyst: score",
+   "pacific": "Dec 20, 17:17:18 PT"
+  },
+  {
    "at": 1797815340120,
    "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
    "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1797762308137-FeMbDo-risk: block",
    "pacific": "Dec 20, 02:25:08 PT"
-  },
-  {
-   "at": 1797761315445,
-   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
-   "pool": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
-   "symbol": "WAVE",
-   "name": "WAVE",
-   "marketCap": 1510450.67092797,
-   "liquidity": 139051.334,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0015237369665977742,
-   "why": "Score 56, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797761315445-5V9ATs-analyst: score",
-   "pacific": "Dec 20, 02:08:35 PT"
   }
  ],
  "trades": [
@@ -4929,7 +4929,7 @@
   "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": "analyst: score",
   "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "risk:Cash is under the $10 ticket.",
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": "scanner: market cap",
-  "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": "risk:Cash is under the $10 ticket.",
+  "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": "analyst: score",
   "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": "risk:Cash is under the $10 ticket.",
   "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": "scanner: liquidity",
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": "risk:Cash is under the $10 ticket.",
@@ -4957,5 +4957,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797815340120
+ "lastScanAt": 1797815838549
 }
