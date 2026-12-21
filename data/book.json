@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797870895368,
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "symbol": "SOLC",
+   "name": "SOLC",
+   "marketCap": 653894.411164077,
+   "liquidity": 59035.7638,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006821266541114631,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797870895368-9Dhqtq-analyst: score",
+   "pacific": "Dec 21, 08:34:55 PT"
+  },
+  {
    "at": 1797869883500,
    "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
    "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Flow (35 buys / 87 sells). No order sent.",
    "id": "1797813324168-FeMbDo-analyst: score",
    "pacific": "Dec 20, 16:35:24 PT"
-  },
-  {
-   "at": 1797813324168,
-   "mint": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
-   "pool": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
-   "symbol": "PEPEMAS",
-   "name": "PEPEMAS",
-   "marketCap": 564234.13618435,
-   "liquidity": 51632.4216,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000587079837988272,
-   "why": "Score 66, need 70. Weakest layer: Flow (255 buys / 414 sells). No order sent.",
-   "id": "1797813324168-BWJoHn-analyst: score",
-   "pacific": "Dec 20, 16:35:24 PT"
   }
  ],
  "trades": [
@@ -4942,7 +4942,7 @@
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "risk:Cash is under the $10 ticket.",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "analyst: score",
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4963,5 +4963,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797870393442
+ "lastScanAt": 1797870895368
 }
