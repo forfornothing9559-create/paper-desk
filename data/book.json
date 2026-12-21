@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797893498808,
+   "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
+   "pool": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
+   "symbol": "ZOL",
+   "name": "ZOL",
+   "marketCap": 109685.716141971,
+   "liquidity": 25880.0011,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011458587305133034,
+   "why": "Score 50, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797893498808-UQLWvk-analyst: score",
+   "pacific": "Dec 21, 14:51:38 PT"
+  },
+  {
+   "at": 1797893498808,
+   "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+   "pool": "DckxsvzbRf9a1AEWBQ2yBUT24mivSpKeqxSeZPJJRaHw",
+   "symbol": "MISANTHROPIC",
+   "name": "MISANTHROPIC",
+   "marketCap": 156228.279871111,
+   "liquidity": 59143.6636,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001645512766682943,
+   "why": "Score 61, need 70. Weakest layer: Turnover (turnover looks washed). No order sent.",
+   "id": "1797893498808-BRCgfo-analyst: score",
+   "pacific": "Dec 21, 14:51:38 PT"
+  },
+  {
    "at": 1797892998377,
    "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
    "pool": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1797837687014-9pxxZh-risk: block",
    "pacific": "Dec 20, 23:21:27 PT"
-  },
-  {
-   "at": 1797837190495,
-   "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-   "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-   "symbol": "RATTLE",
-   "name": "RATTLE",
-   "marketCap": 112854.332577709,
-   "liquidity": 24401.3766,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011755636604072128,
-   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797837190495-AGaMrs-analyst: score",
-   "pacific": "Dec 20, 23:13:10 PT"
-  },
-  {
-   "at": 1797837190495,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 1329347.89873836,
-   "liquidity": 150660.4201,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001350248374600361,
-   "why": "Score 67, need 70. Weakest layer: Flow (480 buys / 587 sells). No order sent.",
-   "id": "1797837190495-9Pq7aL-analyst: score",
-   "pacific": "Dec 20, 23:13:10 PT"
   }
  ],
  "trades": [
@@ -4650,7 +4650,7 @@
   "FuKY3dk7QmpbDdQRjzbjB3G6PiCuqKNvN4dAWDpwpump": "drop:score",
   "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump": "drop:rug",
   "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump": "scanner: market cap",
-  "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": "risk:Cash is under the $10 ticket.",
+  "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": "analyst: score",
   "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump": "analyst: score",
   "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": "scanner: liquidity",
   "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": "risk:Night loss stop. No new tickets.",
@@ -4946,7 +4946,7 @@
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
   "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "risk:Cash is under the $10 ticket.",
-  "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": "risk:Cash is under the $10 ticket.",
+  "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": "analyst: score",
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4967,5 +4967,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797892998377
+ "lastScanAt": 1797893498808
 }
