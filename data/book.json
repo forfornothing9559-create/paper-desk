@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797884974101,
+   "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+   "pool": "DckxsvzbRf9a1AEWBQ2yBUT24mivSpKeqxSeZPJJRaHw",
+   "symbol": "MISANTHROPIC",
+   "name": "MISANTHROPIC",
+   "marketCap": 116911.253924633,
+   "liquidity": 31130.2602,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011663494710300484,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797884974101-BRCgfo-analyst: score",
+   "pacific": "Dec 21, 12:29:34 PT"
+  },
+  {
    "at": 1797884474533,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3186,22 +3202,6 @@
    "why": "Score 58, need 70. Weakest layer: Flow (24 buys / 42 sells). No order sent.",
    "id": "1797825179162-Gydpvg-analyst: score",
    "pacific": "Dec 20, 19:52:59 PT"
-  },
-  {
-   "at": 1797825179162,
-   "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-   "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
-   "symbol": "FROGBOY",
-   "name": "FROGBOY",
-   "marketCap": 106203.4742,
-   "liquidity": 23135.9093,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001062034742318637,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797825179162-6mfa9H-analyst: score",
-   "pacific": "Dec 20, 19:52:59 PT"
   }
  ],
  "trades": [
@@ -4946,7 +4946,7 @@
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
   "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "analyst: score",
-  "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": "risk:Cash is under the $10 ticket.",
+  "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": "analyst: score",
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4967,5 +4967,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797884474533
+ "lastScanAt": 1797884974101
 }
