@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797967584353,
+   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+   "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
+   "symbol": "BANTHROPIC",
+   "name": "BANTHROPIC",
+   "marketCap": 855728.346871695,
+   "liquidity": 65776.8016,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0008603883079279383,
+   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797967584353-A18Vnt-analyst: score",
+   "pacific": "Dec 22, 11:26:24 PT"
+  },
+  {
    "at": 1797966563567,
    "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
    "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
@@ -3186,22 +3202,6 @@
    "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1797908646053-CEiGQG-analyst: score",
    "pacific": "Dec 21, 19:04:06 PT"
-  },
-  {
-   "at": 1797908646053,
-   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
-   "symbol": "INSTAR",
-   "name": "INSTAR",
-   "marketCap": 232620.396722087,
-   "liquidity": 38415.2336,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00023869759957932305,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797908646053-9pxxZh-analyst: score",
-   "pacific": "Dec 21, 19:04:06 PT"
   }
  ],
  "trades": [
@@ -4950,7 +4950,7 @@
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": "analyst: score",
   "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": "analyst: score",
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": "scanner: market cap",
-  "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": "risk:Cash is under the $10 ticket.",
+  "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": "analyst: score",
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": "risk:Cash is under the $10 ticket.",
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": "risk:Cash is under the $10 ticket.",
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
@@ -4979,5 +4979,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797967062255
+ "lastScanAt": 1797967584353
 }
