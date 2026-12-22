@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797971588883,
+   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+   "symbol": "LAURA",
+   "name": "LAURA",
+   "marketCap": 613229.294297623,
+   "liquidity": 82870.5522,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006668659105887924,
+   "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797971588883-CEiGQG-analyst: score",
+   "pacific": "Dec 22, 12:33:08 PT"
+  },
+  {
+   "at": 1797971588883,
+   "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
+   "pool": "3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju",
+   "symbol": "KESTREL",
+   "name": "KESTREL",
+   "marketCap": 111992.362178536,
+   "liquidity": 21092.6737,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011503801229640572,
+   "why": "Score 41, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1797971588883-G64dLM-analyst: score",
+   "pacific": "Dec 22, 12:33:08 PT"
+  },
+  {
    "at": 1797971088085,
    "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
    "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
@@ -3170,38 +3202,6 @@
    "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797913624870-jnBQ9i-analyst: score",
    "pacific": "Dec 21, 20:27:04 PT"
-  },
-  {
-   "at": 1797913129091,
-   "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
-   "pool": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
-   "symbol": "ZOL",
-   "name": "ZOL",
-   "marketCap": 75746.4202186568,
-   "liquidity": 21328.95,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0000823779811780923,
-   "why": "Score 59, need 70. Weakest layer: Momentum (already extended). No order sent.",
-   "id": "1797913129091-UQLWvk-analyst: score",
-   "pacific": "Dec 21, 20:18:49 PT"
-  },
-  {
-   "at": 1797912634030,
-   "mint": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
-   "pool": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
-   "symbol": "Rings",
-   "name": "Rings",
-   "marketCap": 4088136.11655883,
-   "liquidity": 206835.1386,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.004291751797871675,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1797912634030-65iH8k-risk: block",
-   "pacific": "Dec 21, 20:10:34 PT"
   }
  ],
  "trades": [
@@ -4811,7 +4811,7 @@
   "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": "analyst: score",
   "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": "risk:Cash is under the $10 ticket.",
   "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": "risk:Cash is under the $10 ticket.",
-  "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": "risk:Cash is under the $10 ticket.",
+  "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": "analyst: score",
   "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": "analyst: score",
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
@@ -4959,7 +4959,7 @@
   "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "analyst: score",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
-  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "risk:Cash is under the $10 ticket.",
+  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "analyst: score",
   "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -4980,5 +4980,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797971088085
+ "lastScanAt": 1797971588883
 }
