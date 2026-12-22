@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797909648531,
+   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "symbol": "CLANKER",
+   "name": "CLANKER",
+   "marketCap": 981625.455756459,
+   "liquidity": 67253.0994,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000986377802605383,
+   "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1797909648531-jnBQ9i-analyst: score",
+   "pacific": "Dec 21, 19:20:48 PT"
+  },
+  {
+   "at": 1797909648531,
+   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+   "symbol": "INSTAR",
+   "name": "INSTAR",
+   "marketCap": 229295.588287735,
+   "liquidity": 38622.8147,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00023750091063541235,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1797909648531-9pxxZh-risk: block",
+   "pacific": "Dec 21, 19:20:48 PT"
+  },
+  {
    "at": 1797909149688,
    "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
    "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1797861823139-9pxxZh-risk: block",
    "pacific": "Dec 21, 06:03:43 PT"
-  },
-  {
-   "at": 1797861324662,
-   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
-   "pool": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
-   "symbol": "MIRIN",
-   "name": "MIRIN",
-   "marketCap": 92809.0543,
-   "liquidity": 20381.1183,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0000885657398191465,
-   "why": "Score 60, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
-   "id": "1797861324662-cZ7ARP-analyst: score",
-   "pacific": "Dec 21, 05:55:24 PT"
-  },
-  {
-   "at": 1797861324662,
-   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
-   "symbol": "INSTAR",
-   "name": "INSTAR",
-   "marketCap": 343722.658044432,
-   "liquidity": 45974.0495,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000352776367654649,
-   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797861324662-9pxxZh-analyst: score",
-   "pacific": "Dec 21, 05:55:24 PT"
   }
  ],
  "trades": [
@@ -4889,7 +4889,7 @@
   "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump": "scanner: liquidity",
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "analyst: score",
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
-  "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
+  "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "analyst: score",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "analyst: score",
   "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump": "scanner: market cap",
@@ -4927,7 +4927,7 @@
   "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": "scanner: liquidity",
   "2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3": "scanner: liquidity",
   "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": "analyst: score",
-  "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "analyst: score",
+  "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "risk:Cash is under the $10 ticket.",
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": "scanner: market cap",
   "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": "scanner: liquidity",
   "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": "risk:Cash is under the $10 ticket.",
@@ -4970,5 +4970,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797909149688
+ "lastScanAt": 1797909648531
 }
