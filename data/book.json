@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797964070472,
+   "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
+   "pool": "3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju",
+   "symbol": "KESTREL",
+   "name": "KESTREL",
+   "marketCap": 142863.113286743,
+   "liquidity": 22999.451,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000150758930295151,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1797964070472-G64dLM-risk: block",
+   "pacific": "Dec 22, 10:27:50 PT"
+  },
+  {
    "at": 1797963570630,
    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
    "id": "1797907149889-jnBQ9i-risk: block",
    "pacific": "Dec 21, 18:39:09 PT"
-  },
-  {
-   "at": 1797906643906,
-   "mint": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
-   "pool": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14",
-   "symbol": "PEARL",
-   "name": "PEARL",
-   "marketCap": 423660.776442914,
-   "liquidity": 47945.5051,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00044600400359777486,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1797906643906-ZEZr9G-risk: block",
-   "pacific": "Dec 21, 18:30:43 PT"
   }
  ],
  "trades": [
@@ -4959,7 +4959,7 @@
   "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
-  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "analyst: score"
+  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-22",
@@ -4979,5 +4979,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797963570630
+ "lastScanAt": 1797964070472
 }
