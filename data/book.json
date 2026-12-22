@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797913129091,
+   "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
+   "pool": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
+   "symbol": "ZOL",
+   "name": "ZOL",
+   "marketCap": 75746.4202186568,
+   "liquidity": 21328.95,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000823779811780923,
+   "why": "Score 59, need 70. Weakest layer: Momentum (already extended). No order sent.",
+   "id": "1797913129091-UQLWvk-analyst: score",
+   "pacific": "Dec 21, 20:18:49 PT"
+  },
+  {
    "at": 1797912634030,
    "mint": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
    "pool": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $19.2K is under the $20K floor. No order sent.",
    "id": "1797865852859-cZ7ARP-scanner: liquidity",
    "pacific": "Dec 21, 07:10:52 PT"
-  },
-  {
-   "at": 1797865356052,
-   "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
-   "pool": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
-   "symbol": "MIRIN",
-   "name": "MIRIN",
-   "marketCap": 90250.73806,
-   "liquidity": 20047.0479,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0000917551349635041,
-   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797865356052-cZ7ARP-analyst: score",
-   "pacific": "Dec 21, 07:02:36 PT"
   }
  ],
  "trades": [
@@ -4650,7 +4650,7 @@
   "FuKY3dk7QmpbDdQRjzbjB3G6PiCuqKNvN4dAWDpwpump": "drop:score",
   "3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump": "drop:rug",
   "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump": "scanner: market cap",
-  "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": "risk:Cash is under the $10 ticket.",
+  "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": "analyst: score",
   "93uamrbDerKbUh8MSjNF1wDtxYvEUD1CS9BcHn1apump": "analyst: score",
   "7cFiqdT46zs7ooHWLFiLSaSQKLMibtokh9dBinsspump": "scanner: liquidity",
   "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": "risk:Night loss stop. No new tickets.",
@@ -4971,5 +4971,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797912634030
+ "lastScanAt": 1797913129091
 }
