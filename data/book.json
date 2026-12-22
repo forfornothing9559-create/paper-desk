@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1797962561089,
+   "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
+   "pool": "3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju",
+   "symbol": "KESTREL",
+   "name": "KESTREL",
+   "marketCap": 134727.332928995,
+   "liquidity": 22632.9815,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013653289297567306,
+   "why": "Score 68, need 70. Weakest layer: Momentum (already extended). No order sent.",
+   "id": "1797962561089-G64dLM-analyst: score",
+   "pacific": "Dec 22, 10:02:41 PT"
+  },
+  {
    "at": 1797962060621,
    "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
    "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
@@ -3186,22 +3202,6 @@
    "why": "Score 68, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797906143519-7jHGjf-analyst: score",
    "pacific": "Dec 21, 18:22:23 PT"
-  },
-  {
-   "at": 1797905643468,
-   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-   "symbol": "LAURA",
-   "name": "LAURA",
-   "marketCap": 799585.971380521,
-   "liquidity": 94252.9518,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008695222707036073,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1797905643468-CEiGQG-risk: block",
-   "pacific": "Dec 21, 18:14:03 PT"
   }
  ],
  "trades": [
@@ -4959,7 +4959,7 @@
   "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
-  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "risk:Cash is under the $10 ticket."
+  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-22",
@@ -4979,5 +4979,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797962060621
+ "lastScanAt": 1797962561089
 }
