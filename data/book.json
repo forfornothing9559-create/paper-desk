@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1797990206773,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "symbol": "Qavvi",
+   "name": "Qavvi",
+   "marketCap": 109767.388436463,
+   "liquidity": 22391.0924,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010999701564194665,
+   "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
+   "id": "1797990206773-F1GWmp-risk: block",
+   "pacific": "Dec 22, 17:43:26 PT"
+  },
+  {
+   "at": 1797990206773,
+   "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+   "pool": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
+   "symbol": "RYOSHI",
+   "name": "RYOSHI",
+   "marketCap": 112685.643323516,
+   "liquidity": 23613.5398,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001151604571844004,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1797990206773-DKTPwb-risk: block",
+   "pacific": "Dec 22, 17:43:26 PT"
+  },
+  {
    "at": 1797989209683,
    "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
    "pool": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1797930827187-5yC9BM-risk: block",
    "pacific": "Dec 22, 01:13:47 PT"
-  },
-  {
-   "at": 1797930827187,
-   "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
-   "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
-   "symbol": "OBLIT",
-   "name": "OBLIT",
-   "marketCap": 160177.593149144,
-   "liquidity": 28917.2768,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001641947497674617,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797930827187-6tnF34-analyst: score",
-   "pacific": "Dec 22, 01:13:47 PT"
-  },
-  {
-   "at": 1797930310854,
-   "mint": "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump",
-   "pool": "AQkwELWhPXkx6BP8btCzdedZ13Ek7jP4BqVp6y855La2",
-   "symbol": "EMBERVANE",
-   "name": "EMBERVANE",
-   "marketCap": 7386.3100842955,
-   "liquidity": 4991.9684,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000007784130819857013,
-   "why": "Liquidity $5K is under the $20K floor. No order sent.",
-   "id": "1797930310854-D5d2br-scanner: liquidity",
-   "pacific": "Dec 22, 01:05:10 PT"
   }
  ],
  "trades": [
@@ -4956,13 +4956,13 @@
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
   "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "risk:Cash is under the $10 ticket.",
-  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "analyst: score",
+  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
   "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "scanner: liquidity",
   "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": "scanner: liquidity",
   "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": "scanner: liquidity",
-  "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "analyst: score"
+  "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-22",
@@ -4982,5 +4982,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1797989707562
+ "lastScanAt": 1797990206773
 }
