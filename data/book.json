@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798026793502,
+   "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+   "pool": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
+   "symbol": "GRINCH",
+   "name": "GRINCH",
+   "marketCap": 170703.4116,
+   "liquidity": 30608.9997,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00016945317230967507,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798026793502-6n6cTt-analyst: score",
+   "pacific": "Dec 23, 03:53:13 PT"
+  },
+  {
    "at": 1798026291071,
    "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
    "pool": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
    "id": "1797963067415-G64dLM-risk: block",
    "pacific": "Dec 22, 10:11:07 PT"
-  },
-  {
-   "at": 1797963067415,
-   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "symbol": "SOLC",
-   "name": "SOLC",
-   "marketCap": 2381740.77699197,
-   "liquidity": 128673.3211,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0024222526168142283,
-   "why": "Cash is under the $10 ticket. Score was 85. No order sent.",
-   "id": "1797963067415-9Dhqtq-risk: block",
-   "pacific": "Dec 22, 10:11:07 PT"
   }
  ],
  "trades": [
@@ -4968,7 +4968,7 @@
   "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": "scanner: liquidity",
   "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": "risk:Cash is under the $10 ticket.",
   "56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": "risk:Cash is under the $10 ticket.",
-  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "risk:Cash is under the $10 ticket."
+  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-23",
@@ -4988,5 +4988,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798026291071
+ "lastScanAt": 1798026793502
 }
