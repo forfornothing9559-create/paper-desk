@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798013256027,
+   "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+   "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
+   "symbol": "DOUGH",
+   "name": "DOUGH",
+   "marketCap": 53209.85,
+   "liquidity": 15235.7085,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00005193550483203861,
+   "why": "Liquidity $15.2K is under the $20K floor. No order sent.",
+   "id": "1798013256027-H9yaab-scanner: liquidity",
+   "pacific": "Dec 23, 00:07:36 PT"
+  },
+  {
    "at": 1798012737816,
    "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
    "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797954012810-A18Vnt-analyst: score",
    "pacific": "Dec 22, 07:40:12 PT"
-  },
-  {
-   "at": 1797954012810,
-   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "symbol": "Grinch",
-   "name": "Grinch",
-   "marketCap": 827185.8738,
-   "liquidity": 64666.1669,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008239068386505821,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1797954012810-FmfvfV-risk: block",
-   "pacific": "Dec 22, 07:40:12 PT"
   }
  ],
  "trades": [
@@ -4962,10 +4962,11 @@
   "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "scanner: liquidity",
   "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": "scanner: liquidity",
   "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": "scanner: liquidity",
-  "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "analyst: score"
+  "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "analyst: score",
+  "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": "scanner: liquidity"
  },
  "tradesTonight": 0,
- "nightKey": "2026-12-22",
+ "nightKey": "2026-12-23",
  "nightStartEquity": 8.27754109019023,
  "paused": false,
  "settings": {
@@ -4982,5 +4983,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798012737816
+ "lastScanAt": 1798013256027
 }
