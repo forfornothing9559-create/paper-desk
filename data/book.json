@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798030317025,
+   "mint": "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W",
+   "pool": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
+   "symbol": "SAPLING",
+   "name": "SAPLING",
+   "marketCap": 896878.927541842,
+   "liquidity": 169926.9676,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0011882158356290398,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798030317025-BZFYNP-risk: block",
+   "pacific": "Dec 23, 04:51:57 PT"
+  },
+  {
    "at": 1798029812378,
    "mint": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
    "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797967584353-A18Vnt-analyst: score",
    "pacific": "Dec 22, 11:26:24 PT"
-  },
-  {
-   "at": 1797966563567,
-   "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
-   "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
-   "symbol": "OBLIT",
-   "name": "OBLIT",
-   "marketCap": 278012.788891969,
-   "liquidity": 39240.2943,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00027901705122440775,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1797966563567-6tnF34-risk: block",
-   "pacific": "Dec 22, 11:09:23 PT"
   }
  ],
  "trades": [
@@ -4968,7 +4968,8 @@
   "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": "scanner: liquidity",
   "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": "risk:Cash is under the $10 ticket.",
   "56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": "risk:Cash is under the $10 ticket.",
-  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "risk:Cash is under the $10 ticket."
+  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "risk:Cash is under the $10 ticket.",
+  "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-23",
@@ -4988,5 +4989,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798029812378
+ "lastScanAt": 1798030317025
 }
