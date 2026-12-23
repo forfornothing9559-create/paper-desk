@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798016278358,
+   "mint": "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
+   "pool": "G7nR24eLFiW1WkTwHbyCYwfnWVyjkfFMMonrrgCzWstG",
+   "symbol": "MEOWI",
+   "name": "MEOWI",
+   "marketCap": 2237276.25907314,
+   "liquidity": 102531.9003,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0023441464336877993,
+   "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
+   "id": "1798016278358-Bwwc9n-risk: block",
+   "pacific": "Dec 23, 00:57:58 PT"
+  },
+  {
+   "at": 1798016278358,
+   "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+   "pool": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
+   "symbol": "RYOSHI",
+   "name": "RYOSHI",
+   "marketCap": 111219.304096525,
+   "liquidity": 23956.6102,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00011328862651866443,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798016278358-DKTPwb-risk: block",
+   "pacific": "Dec 23, 00:57:58 PT"
+  },
+  {
    "at": 1798015776925,
    "mint": "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
    "pool": "G7nR24eLFiW1WkTwHbyCYwfnWVyjkfFMMonrrgCzWstG",
@@ -3170,38 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1797957049373-7jHGjf-analyst: score",
    "pacific": "Dec 22, 08:30:49 PT"
-  },
-  {
-   "at": 1797956548275,
-   "mint": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
-   "pool": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
-   "symbol": "Rings",
-   "name": "Rings",
-   "marketCap": 3107355.1903292,
-   "liquidity": 182022.9136,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0032740843270395704,
-   "why": "Score 62, need 70. Weakest layer: Flow (60 buys / 12 sells). No order sent.",
-   "id": "1797956548275-65iH8k-analyst: score",
-   "pacific": "Dec 22, 08:22:28 PT"
-  },
-  {
-   "at": 1797956548275,
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-   "symbol": "mihao",
-   "name": "mihao",
-   "marketCap": 3956888.4951193,
-   "liquidity": 250111.3527,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0042059389894054154,
-   "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1797956548275-4CxjZy-analyst: score",
-   "pacific": "Dec 22, 08:22:28 PT"
   }
  ],
  "trades": [
@@ -4945,7 +4945,7 @@
   "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
-  "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "analyst: score",
+  "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "risk:Cash is under the $10 ticket.",
   "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": "risk:Cash is under the $10 ticket.",
   "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": "analyst: score",
   "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": "analyst: score",
@@ -4956,7 +4956,7 @@
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
   "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "risk:Cash is under the $10 ticket.",
-  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "analyst: score",
+  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
   "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "scanner: liquidity",
@@ -4983,5 +4983,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798015776925
+ "lastScanAt": 1798016278358
 }
