@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798048013909,
+   "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+   "pool": "Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
+   "symbol": "SYRUP",
+   "name": "SYRUP",
+   "marketCap": 70668.3912479521,
+   "liquidity": 19559.8661,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007317497449565759,
+   "why": "Liquidity $19.6K is under the $20K floor. No order sent.",
+   "id": "1798048013909-R5cJa4-scanner: liquidity",
+   "pacific": "Dec 23, 09:46:53 PT"
+  },
+  {
+   "at": 1798048013909,
+   "mint": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
+   "pool": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
+   "symbol": "ZSHIB",
+   "name": "ZSHIB",
+   "marketCap": 199896.666462958,
+   "liquidity": 29479.0452,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00020001019993267022,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1798048013909-2uVrGF-risk: block",
+   "pacific": "Dec 23, 09:46:53 PT"
+  },
+  {
    "at": 1798047514045,
    "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
    "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1797998744151-F1GWmp-risk: block",
    "pacific": "Dec 22, 20:05:44 PT"
-  },
-  {
-   "at": 1797998744151,
-   "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
-   "pool": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
-   "symbol": "RYOSHI",
-   "name": "RYOSHI",
-   "marketCap": 85801.9857411974,
-   "liquidity": 20523.8923,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008775893636096474,
-   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797998744151-DKTPwb-analyst: score",
-   "pacific": "Dec 22, 20:05:44 PT"
-  },
-  {
-   "at": 1797998744151,
-   "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
-   "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
-   "symbol": "OBLIT",
-   "name": "OBLIT",
-   "marketCap": 212430.638356651,
-   "liquidity": 35611.9806,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00021712443335035678,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1797998744151-6tnF34-risk: block",
-   "pacific": "Dec 22, 20:05:44 PT"
   }
  ],
  "trades": [
@@ -4966,12 +4966,12 @@
   "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": "risk:Cash is under the $10 ticket.",
   "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": "risk:Cash is under the $10 ticket.",
   "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": "scanner: liquidity",
-  "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": "analyst: score",
+  "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": "scanner: liquidity",
   "56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": "analyst: score",
   "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "risk:Cash is under the $10 ticket.",
   "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": "analyst: score",
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": "risk:Cash is under the $10 ticket.",
-  "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": "analyst: score",
+  "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": "risk:Cash is under the $10 ticket.",
   "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -4992,5 +4992,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798047514045
+ "lastScanAt": 1798048013909
 }
