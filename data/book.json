@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798044447606,
+   "mint": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
+   "pool": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
+   "symbol": "ZSHIB",
+   "name": "ZSHIB",
+   "marketCap": 184431.566911162,
+   "liquidity": 28272.5113,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00018450904760986022,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798044447606-2uVrGF-analyst: score",
+   "pacific": "Dec 23, 08:47:27 PT"
+  },
+  {
    "at": 1798043933910,
    "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
    "pool": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1797988713057-F1GWmp-analyst: score",
    "pacific": "Dec 22, 17:18:33 PT"
-  },
-  {
-   "at": 1797987713806,
-   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
-   "symbol": "AgenC",
-   "name": "AgenC",
-   "marketCap": 2459417.37748671,
-   "liquidity": 204345.5415,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0024659132313192586,
-   "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1797987713806-5yC9BM-analyst: score",
-   "pacific": "Dec 22, 17:01:53 PT"
   }
  ],
  "trades": [
@@ -4971,7 +4971,7 @@
   "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "risk:Cash is under the $10 ticket.",
   "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": "risk:Cash is under the $10 ticket.",
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": "analyst: score",
-  "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": "risk:Cash is under the $10 ticket."
+  "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-23",
@@ -4991,5 +4991,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798043933910
+ "lastScanAt": 1798044447606
 }
