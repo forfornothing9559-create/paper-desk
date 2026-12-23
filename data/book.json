@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798013757891,
+   "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+   "pool": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
+   "symbol": "RYOSHI",
+   "name": "RYOSHI",
+   "marketCap": 119770.170105853,
+   "liquidity": 24695.9511,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001251032457252114,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1798013757891-DKTPwb-risk: block",
+   "pacific": "Dec 23, 00:15:57 PT"
+  },
+  {
+   "at": 1798013757891,
+   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "symbol": "Qavvi",
+   "name": "Qavvi",
+   "marketCap": 182892.927547707,
+   "liquidity": 29809.293,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00018327552916972846,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1798013757891-F1GWmp-risk: block",
+   "pacific": "Dec 23, 00:15:57 PT"
+  },
+  {
    "at": 1798013256027,
    "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
    "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1797954515498-65iH8k-risk: block",
    "pacific": "Dec 22, 07:48:35 PT"
-  },
-  {
-   "at": 1797954515498,
-   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-   "symbol": "Grinch",
-   "name": "Grinch",
-   "marketCap": 833296.3492,
-   "liquidity": 66125.535,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008381402639000981,
-   "why": "Score 64, need 70. Weakest layer: Turnover (turnover looks washed). No order sent.",
-   "id": "1797954515498-FmfvfV-analyst: score",
-   "pacific": "Dec 22, 07:48:35 PT"
-  },
-  {
-   "at": 1797954012810,
-   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "pool": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
-   "symbol": "BANTHROPIC",
-   "name": "BANTHROPIC",
-   "marketCap": 1033806.5999324,
-   "liquidity": 71979.4764,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001031014602021583,
-   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797954012810-A18Vnt-analyst: score",
-   "pacific": "Dec 22, 07:40:12 PT"
   }
  ],
  "trades": [
@@ -4956,13 +4956,13 @@
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
   "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "risk:Cash is under the $10 ticket.",
-  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "analyst: score",
+  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
   "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": "scanner: liquidity",
   "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": "scanner: liquidity",
   "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": "scanner: liquidity",
-  "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "analyst: score",
+  "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "risk:Cash is under the $10 ticket.",
   "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -4983,5 +4983,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798013256027
+ "lastScanAt": 1798013757891
 }
