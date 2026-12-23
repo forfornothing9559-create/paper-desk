@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798028811516,
+   "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+   "pool": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
+   "symbol": "GRINCH",
+   "name": "GRINCH",
+   "marketCap": 167830.8482,
+   "liquidity": 29928.301,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001698119756690719,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798028811516-6n6cTt-risk: block",
+   "pacific": "Dec 23, 04:26:51 PT"
+  },
+  {
+   "at": 1798028811516,
+   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+   "symbol": "Pilly",
+   "name": "Pilly",
+   "marketCap": 291733.943356799,
+   "liquidity": 58486.5538,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000302670722619349,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798028811516-5b5prU-risk: block",
+   "pacific": "Dec 23, 04:26:51 PT"
+  },
+  {
    "at": 1798028312482,
    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -3170,38 +3202,6 @@
    "why": "Score 67, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1797965565800-7jHGjf-analyst: score",
    "pacific": "Dec 22, 10:52:45 PT"
-  },
-  {
-   "at": 1797965565800,
-   "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-   "pool": "3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju",
-   "symbol": "KESTREL",
-   "name": "KESTREL",
-   "marketCap": 166390.165067465,
-   "liquidity": 25397.6559,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001709151721063096,
-   "why": "Score 69, need 70. Weakest layer: Momentum (already extended). No order sent.",
-   "id": "1797965565800-G64dLM-analyst: score",
-   "pacific": "Dec 22, 10:52:45 PT"
-  },
-  {
-   "at": 1797965066523,
-   "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
-   "pool": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
-   "symbol": "RYOSHI",
-   "name": "RYOSHI",
-   "marketCap": 145290.763956318,
-   "liquidity": 26512.623,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001484816549108722,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1797965066523-DKTPwb-analyst: score",
-   "pacific": "Dec 22, 10:44:26 PT"
   }
  ],
  "trades": [
@@ -4951,7 +4951,7 @@
   "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": "analyst: score",
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": "scanner: market cap",
   "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": "scanner: liquidity",
-  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": "analyst: score",
+  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": "risk:Cash is under the $10 ticket.",
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": "risk:Cash is under the $10 ticket.",
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
@@ -4968,7 +4968,7 @@
   "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": "scanner: liquidity",
   "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": "analyst: score",
   "56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": "risk:Cash is under the $10 ticket.",
-  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "analyst: score"
+  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-23",
@@ -4988,5 +4988,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798028312482
+ "lastScanAt": 1798028811516
 }
