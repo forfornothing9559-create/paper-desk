@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798087648393,
+   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "symbol": "CLANKER",
+   "name": "CLANKER",
+   "marketCap": 95035.2072982076,
+   "liquidity": 24901.9646,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009503728887196063,
+   "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798087648393-jnBQ9i-analyst: score",
+   "pacific": "Dec 23, 20:47:28 PT"
+  },
+  {
    "at": 1798087149682,
    "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
    "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 91. No order sent.",
    "id": "1798050012224-R5cJa4-risk: block",
    "pacific": "Dec 23, 10:20:12 PT"
-  },
-  {
-   "at": 1798050012224,
-   "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
-   "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
-   "symbol": "GRIFFAIN",
-   "name": "GRIFFAIN",
-   "marketCap": 7762076.62056635,
-   "liquidity": 1086075.3205,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007763294465024723,
-   "why": "Score 62, need 70. Weakest layer: Flow (648 buys / 909 sells). No order sent.",
-   "id": "1798050012224-KENJSU-analyst: score",
-   "pacific": "Dec 23, 10:20:12 PT"
   }
  ],
  "trades": [
@@ -4889,7 +4889,7 @@
   "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump": "scanner: liquidity",
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "analyst: score",
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
-  "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
+  "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "analyst: score",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "scanner: liquidity",
   "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump": "scanner: market cap",
@@ -4996,5 +4996,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798087149682
+ "lastScanAt": 1798087648393
 }
