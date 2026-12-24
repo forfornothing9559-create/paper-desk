@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798134361848,
+   "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
+   "pool": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
+   "symbol": "GPRO",
+   "name": "GPRO",
+   "marketCap": 171899.373687686,
+   "liquidity": 41039.5743,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00017601644706914926,
+   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798134361848-CUHZfD-analyst: score",
+   "pacific": "Dec 24, 09:46:01 PT"
+  },
+  {
+   "at": 1798134361848,
+   "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+   "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
+   "symbol": "DOUGH",
+   "name": "DOUGH",
+   "marketCap": 124423.637702581,
+   "liquidity": 26243.0842,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001289864018642132,
+   "why": "Score 64, need 70. Weakest layer: Flow (76 buys / 95 sells). No order sent.",
+   "id": "1798134361848-H9yaab-analyst: score",
+   "pacific": "Dec 24, 09:46:01 PT"
+  },
+  {
    "at": 1798133848197,
    "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
    "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
@@ -3170,38 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Flow (268 buys / 331 sells). No order sent.",
    "id": "1798102702315-FmfvfV-analyst: score",
    "pacific": "Dec 24, 00:58:22 PT"
-  },
-  {
-   "at": 1798102702315,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 8037825.57644907,
-   "liquidity": 446845.8838,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.008503743779882214,
-   "why": "Market cap $8M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1798102702315-2j5SaS-scanner: market cap",
-   "pacific": "Dec 24, 00:58:22 PT"
-  },
-  {
-   "at": 1798102200242,
-   "mint": "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH",
-   "pool": "BpGrPWCEdcVYUwEp1trczxQHj8hHuzzup4DXcjF57VHn",
-   "symbol": "GPRO",
-   "name": "GPRO",
-   "marketCap": 208661.987831959,
-   "liquidity": 75842.3247,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.67299373092548,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1798102200242-GPRR2u-risk: block",
-   "pacific": "Dec 24, 00:50:00 PT"
   }
  ],
  "trades": [
@@ -4963,7 +4963,7 @@
   "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": "scanner: liquidity",
   "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": "scanner: liquidity",
   "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": "analyst: score",
-  "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": "risk:Cash is under the $10 ticket.",
+  "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": "analyst: score",
   "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": "risk:Cash is under the $10 ticket.",
   "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": "scanner: liquidity",
   "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": "analyst: score",
@@ -4978,7 +4978,7 @@
   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": "analyst: score",
   "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": "risk:Cash is under the $10 ticket.",
   "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": "risk:Cash is under the $10 ticket.",
-  "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": "risk:Cash is under the $10 ticket.",
+  "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": "analyst: score",
   "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": "risk:Cash is under the $10 ticket.",
   "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": "risk:Cash is under the $10 ticket.",
   "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": "analyst: score",
@@ -5004,5 +5004,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798133848197
+ "lastScanAt": 1798134361848
 }
