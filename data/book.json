@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798105206784,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 8060313.84705218,
+   "liquidity": 448880.7038,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008527535599132892,
+   "why": "Market cap $8.1M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1798105206784-2j5SaS-scanner: market cap",
+   "pacific": "Dec 24, 01:40:06 PT"
+  },
+  {
    "at": 1798104704599,
    "mint": "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR",
    "pool": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798070089303-KENJSU-analyst: score",
    "pacific": "Dec 23, 15:54:49 PT"
-  },
-  {
-   "at": 1798070089303,
-   "mint": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
-   "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
-   "symbol": "67",
-   "name": "67",
-   "marketCap": 1401985.06795099,
-   "liquidity": 226853.3327,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0014026124545271357,
-   "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798070089303-9Avytn-analyst: score",
-   "pacific": "Dec 23, 15:54:49 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -5000,5 +5000,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798104704599
+ "lastScanAt": 1798105206784
 }
