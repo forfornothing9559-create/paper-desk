@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798131335076,
+   "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+   "pool": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
+   "symbol": "QSOLC",
+   "name": "QSOLC",
+   "marketCap": 613188.045119816,
+   "liquidity": 75779.3845,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006165568124709997,
+   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798131335076-ToMBSV-analyst: score",
+   "pacific": "Dec 24, 08:55:35 PT"
+  },
+  {
    "at": 1798130835634,
    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -3186,22 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798099209680-7jHGjf-analyst: score",
    "pacific": "Dec 24, 00:00:09 PT"
-  },
-  {
-   "at": 1798099209680,
-   "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
-   "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-   "symbol": "DOUGH",
-   "name": "DOUGH",
-   "marketCap": 130281.617115552,
-   "liquidity": 25924.6723,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013314478821418847,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798099209680-H9yaab-risk: block",
-   "pacific": "Dec 24, 00:00:09 PT"
   }
  ],
  "trades": [
@@ -4982,7 +4982,7 @@
   "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": "risk:Cash is under the $10 ticket.",
   "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": "risk:Cash is under the $10 ticket.",
   "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": "risk:Cash is under the $10 ticket.",
-  "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": "risk:Cash is under the $10 ticket.",
+  "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": "analyst: score",
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": "analyst: score"
  },
  "tradesTonight": 0,
@@ -5003,5 +5003,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798130835634
+ "lastScanAt": 1798131335076
 }
