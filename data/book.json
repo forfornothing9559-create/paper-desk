@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798084127500,
+   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "symbol": "CLANKER",
+   "name": "CLANKER",
+   "marketCap": 77022.2746384373,
+   "liquidity": 23228.7662,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007702396167025876,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798084127500-jnBQ9i-risk: block",
+   "pacific": "Dec 23, 19:48:47 PT"
+  },
+  {
+   "at": 1798084127500,
+   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "symbol": "Grinch",
+   "name": "Grinch",
+   "marketCap": 120643.760918947,
+   "liquidity": 28587.6953,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00012518237635172216,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1798084127500-FmfvfV-risk: block",
+   "pacific": "Dec 23, 19:48:47 PT"
+  },
+  {
    "at": 1798083627098,
    "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
    "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
@@ -3170,38 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798047514045-BZFYNP-analyst: score",
    "pacific": "Dec 23, 09:38:34 PT"
-  },
-  {
-   "at": 1798047514045,
-   "mint": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
-   "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
-   "symbol": "67",
-   "name": "67",
-   "marketCap": 1202769.81373343,
-   "liquidity": 209268.064,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0012033080476368076,
-   "why": "Score 62, need 70. Weakest layer: Flow (79 buys / 163 sells). No order sent.",
-   "id": "1798047514045-9Avytn-analyst: score",
-   "pacific": "Dec 23, 09:38:34 PT"
-  },
-  {
-   "at": 1798047014515,
-   "mint": "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR",
-   "pool": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo",
-   "symbol": "GUAC",
-   "name": "GUAC",
-   "marketCap": 805426.3112124,
-   "liquidity": 209404.2053,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 8.239153372051772e-9,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1798047014515-AZsHEM-risk: block",
-   "pacific": "Dec 23, 09:30:14 PT"
   }
  ],
  "trades": [
@@ -4889,7 +4889,7 @@
   "BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump": "scanner: liquidity",
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": "analyst: score",
   "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw": "scanner: liquidity",
-  "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "analyst: score",
+  "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": "risk:Cash is under the $10 ticket.",
   "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": "risk:Cash is under the $10 ticket.",
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": "scanner: liquidity",
   "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump": "scanner: market cap",
@@ -4955,7 +4955,7 @@
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": "risk:Cash is under the $10 ticket.",
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
-  "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "analyst: score",
+  "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "risk:Cash is under the $10 ticket.",
   "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
@@ -4996,5 +4996,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798083627098
+ "lastScanAt": 1798084127500
 }
