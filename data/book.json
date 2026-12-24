@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798119267651,
+   "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+   "pool": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
+   "symbol": "LEAR",
+   "name": "LEAR",
+   "marketCap": 89898.8580468756,
+   "liquidity": 26546.6033,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009717633611487394,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798119267651-6dC6bN-analyst: score",
+   "pacific": "Dec 24, 05:34:27 PT"
+  },
+  {
+   "at": 1798119267651,
+   "mint": "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR",
+   "pool": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo",
+   "symbol": "GUAC",
+   "name": "GUAC",
+   "marketCap": 1112821.03352459,
+   "liquidity": 246826.8462,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 1.1324467979337043e-8,
+   "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798119267651-AZsHEM-analyst: score",
+   "pacific": "Dec 24, 05:34:27 PT"
+  },
+  {
    "at": 1798118766586,
    "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
    "pool": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
    "id": "1798086155014-5UPruf-risk: block",
    "pacific": "Dec 23, 20:22:35 PT"
-  },
-  {
-   "at": 1798086155014,
-   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
-   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
-   "symbol": "CLANKER",
-   "name": "CLANKER",
-   "marketCap": 86328.3355062539,
-   "liquidity": 23961.917,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008633022636588481,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1798086155014-jnBQ9i-risk: block",
-   "pacific": "Dec 23, 20:22:35 PT"
-  },
-  {
-   "at": 1798086155014,
-   "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
-   "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
-   "symbol": "GRIFFAIN",
-   "name": "GRIFFAIN",
-   "marketCap": 7950536.85277233,
-   "liquidity": 1099641.7253,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007996808269361718,
-   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
-   "id": "1798086155014-KENJSU-risk: block",
-   "pacific": "Dec 23, 20:22:35 PT"
   }
  ],
  "trades": [
@@ -4972,7 +4972,7 @@
   "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": "analyst: score",
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": "analyst: score",
   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": "risk:Cash is under the $10 ticket.",
-  "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": "risk:Cash is under the $10 ticket.",
+  "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": "analyst: score",
   "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4": "scanner: liquidity",
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": "scanner: market cap",
   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": "analyst: score",
@@ -4981,7 +4981,7 @@
   "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": "risk:Cash is under the $10 ticket.",
   "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": "risk:Cash is under the $10 ticket.",
   "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": "risk:Cash is under the $10 ticket.",
-  "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": "risk:Cash is under the $10 ticket."
+  "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-24",
@@ -5001,5 +5001,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798118766586
+ "lastScanAt": 1798119267651
 }
