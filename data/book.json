@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798091162443,
+   "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+   "pool": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
+   "symbol": "PLAY",
+   "name": "PLAY",
+   "marketCap": 409822.5586,
+   "liquidity": 45185.9815,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00040982255858419437,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798091162443-5UPruf-analyst: score",
+   "pacific": "Dec 23, 21:46:02 PT"
+  },
+  {
    "at": 1798090661844,
    "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
    "pool": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1798052514579-6n6cTt-risk: block",
    "pacific": "Dec 23, 11:01:54 PT"
-  },
-  {
-   "at": 1798052514579,
-   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
-   "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
-   "symbol": "Pilly",
-   "name": "Pilly",
-   "marketCap": 706566.33834292,
-   "liquidity": 94795.4969,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000726898393619733,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1798052514579-5b5prU-risk: block",
-   "pacific": "Dec 23, 11:01:54 PT"
   }
  ],
  "trades": [
@@ -4975,7 +4975,7 @@
   "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": "analyst: score",
   "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4": "scanner: liquidity",
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": "scanner: market cap",
-  "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": "risk:Cash is under the $10 ticket.",
+  "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": "analyst: score",
   "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": "analyst: score",
   "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": "risk:Cash is under the $10 ticket."
  },
@@ -4997,5 +4997,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798090661844
+ "lastScanAt": 1798091162443
 }
