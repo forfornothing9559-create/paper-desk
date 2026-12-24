@@ -4,6 +4,54 @@
  "watches": [],
  "log": [
   {
+   "at": 1798125300036,
+   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+   "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "symbol": "Grinch",
+   "name": "Grinch",
+   "marketCap": 171026.799255532,
+   "liquidity": 35517.2892,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00017815711992299503,
+   "why": "Score 55, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798125300036-FmfvfV-analyst: score",
+   "pacific": "Dec 24, 07:15:00 PT"
+  },
+  {
+   "at": 1798125300036,
+   "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+   "pool": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
+   "symbol": "Ladder",
+   "name": "Ladder",
+   "marketCap": 229145.137515196,
+   "liquidity": 35651.6629,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002424551297969294,
+   "why": "Score 61, need 70. Weakest layer: Flow (364 buys / 468 sells). No order sent.",
+   "id": "1798125300036-4MXBHE-analyst: score",
+   "pacific": "Dec 24, 07:15:00 PT"
+  },
+  {
+   "at": 1798125300036,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 8009017.13189442,
+   "liquidity": 452222.5553,
+   "rule": "scanner: market cap",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008473265433544866,
+   "why": "Market cap $8M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
+   "id": "1798125300036-2j5SaS-scanner: market cap",
+   "pacific": "Dec 24, 07:15:00 PT"
+  },
+  {
    "at": 1798124800106,
    "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
    "pool": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
@@ -3154,54 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1798093199786-4MXBHE-analyst: score",
    "pacific": "Dec 23, 22:19:59 PT"
-  },
-  {
-   "at": 1798093199786,
-   "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
-   "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
-   "symbol": "GRIFFAIN",
-   "name": "GRIFFAIN",
-   "marketCap": 8017691.74438948,
-   "liquidity": 1105682.0551,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.008018949693859067,
-   "why": "Market cap $8M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1798093199786-KENJSU-scanner: market cap",
-   "pacific": "Dec 23, 22:19:59 PT"
-  },
-  {
-   "at": 1798093199786,
-   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
-   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
-   "symbol": "CLANKER",
-   "name": "CLANKER",
-   "marketCap": 110540.182920174,
-   "liquidity": 22115.976,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011054260413282345,
-   "why": "Score 61, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1798093199786-jnBQ9i-analyst: score",
-   "pacific": "Dec 23, 22:19:59 PT"
-  },
-  {
-   "at": 1798093199786,
-   "mint": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
-   "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
-   "symbol": "67",
-   "name": "67",
-   "marketCap": 1326416.4856845,
-   "liquidity": 221522.7291,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0013270100557433604,
-   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798093199786-9Avytn-analyst: score",
-   "pacific": "Dec 23, 22:19:59 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "scanner: market cap",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -4955,7 +4955,7 @@
   "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": "risk:Cash is under the $10 ticket.",
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
-  "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "risk:Cash is under the $10 ticket.",
+  "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "analyst: score",
   "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "risk:Cash is under the $10 ticket.",
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "analyst: score",
   "E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump": "scanner: liquidity",
@@ -4977,7 +4977,7 @@
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": "scanner: market cap",
   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": "risk:Cash is under the $10 ticket.",
   "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": "risk:Cash is under the $10 ticket.",
-  "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": "risk:Cash is under the $10 ticket.",
+  "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": "analyst: score",
   "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": "risk:Cash is under the $10 ticket.",
   "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": "risk:Cash is under the $10 ticket.",
   "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": "risk:Cash is under the $10 ticket.",
@@ -5002,5 +5002,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798124800106
+ "lastScanAt": 1798125300036
 }
