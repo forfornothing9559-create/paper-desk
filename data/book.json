@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798088149585,
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
+   "symbol": "SKYNET",
+   "name": "SKYNET",
+   "marketCap": 5686374.62443344,
+   "liquidity": 197485.2602,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.005710633852772145,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798088149585-2s9ycN-risk: block",
+   "pacific": "Dec 23, 20:55:49 PT"
+  },
+  {
    "at": 1798087648393,
    "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
    "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
@@ -3186,22 +3202,6 @@
    "why": "Score 60, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798050509596-AZsHEM-analyst: score",
    "pacific": "Dec 23, 10:28:29 PT"
-  },
-  {
-   "at": 1798050012224,
-   "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
-   "pool": "Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
-   "symbol": "SYRUP",
-   "name": "SYRUP",
-   "marketCap": 104006.502143903,
-   "liquidity": 23569.0774,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010683100795571619,
-   "why": "Cash is under the $10 ticket. Score was 91. No order sent.",
-   "id": "1798050012224-R5cJa4-risk: block",
-   "pacific": "Dec 23, 10:20:12 PT"
   }
  ],
  "trades": [
@@ -4870,7 +4870,7 @@
   "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump": "risk:Cash is under the $10 ticket.",
   "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU": "analyst: score",
   "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": "analyst: score",
-  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": "analyst: score",
+  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": "risk:Cash is under the $10 ticket.",
   "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH": "risk:Cash is under the $10 ticket.",
   "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump": "scanner: liquidity",
   "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": "analyst: score",
@@ -4996,5 +4996,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798087648393
+ "lastScanAt": 1798088149585
 }
