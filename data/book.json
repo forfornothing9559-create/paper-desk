@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798221915453,
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
+   "symbol": "SANT",
+   "name": "SANT",
+   "marketCap": 949909.701374807,
+   "liquidity": 68361.6657,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0009466690749210556,
+   "why": "Score 65, need 70. Weakest layer: Flow (9691 buys / 12927 sells). No order sent.",
+   "id": "1798221915453-4CbZj9-analyst: score",
+   "pacific": "Dec 25, 10:05:15 PT"
+  },
+  {
    "at": 1798221414197,
    "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump",
    "pool": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
@@ -3186,22 +3202,6 @@
    "why": "Score 68, need 70. Weakest layer: Flow (203 buys / 249 sells). No order sent.",
    "id": "1798179556758-FThrNp-analyst: score",
    "pacific": "Dec 24, 22:19:16 PT"
-  },
-  {
-   "at": 1798179057424,
-   "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
-   "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1",
-   "symbol": "DOUGH",
-   "name": "DOUGH",
-   "marketCap": 182447.412717855,
-   "liquidity": 32073.4717,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001891379900096899,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798179057424-H9yaab-analyst: score",
-   "pacific": "Dec 24, 22:10:57 PT"
   }
  ],
  "trades": [
@@ -4997,7 +4997,7 @@
   "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": "scanner: liquidity",
   "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": "analyst: score",
   "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": "risk:Cash is under the $10 ticket.",
-  "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": "risk:Cash is under the $10 ticket."
+  "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-25",
@@ -5017,5 +5017,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798221414197
+ "lastScanAt": 1798221915453
 }
