@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798208839394,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 7560436.49965986,
+   "liquidity": 438784.3175,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007998682613317045,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798208839394-2j5SaS-risk: block",
+   "pacific": "Dec 25, 06:27:19 PT"
+  },
+  {
    "at": 1798208341710,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798168984547-EpFTb2-analyst: score",
    "pacific": "Dec 24, 19:23:04 PT"
-  },
-  {
-   "at": 1798168984547,
-   "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
-   "pool": "6Kmx8Uvr8TjGP9J75QrWSRBTUAJmPQry3Re8CzsPwien",
-   "symbol": "GOAT",
-   "name": "GOAT",
-   "marketCap": 105331.096969018,
-   "liquidity": 22333.9373,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00010645512460487517,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1798168984547-6bctRe-risk: block",
-   "pacific": "Dec 24, 19:23:04 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -5015,5 +5015,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798208341710
+ "lastScanAt": 1798208839394
 }
