@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798230905389,
+   "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "pool": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+   "symbol": "2099",
+   "name": "2099",
+   "marketCap": 104081.576470016,
+   "liquidity": 24753.9888,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010763987332730894,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798230905389-GFDABg-analyst: score",
+   "pacific": "Dec 25, 12:35:05 PT"
+  },
+  {
    "at": 1798229387662,
    "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
    "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
@@ -3186,22 +3202,6 @@
    "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798185581950-F1GWmp-analyst: score",
    "pacific": "Dec 24, 23:59:41 PT"
-  },
-  {
-   "at": 1798185083772,
-   "mint": "GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump",
-   "pool": "imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH",
-   "symbol": "ZReaL",
-   "name": "ZReaL",
-   "marketCap": 1272343.05072094,
-   "liquidity": 100357.4983,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001272344280676476,
-   "why": "Score 48, need 70. Weakest layer: Flow (thin print count). No order sent.",
-   "id": "1798185083772-GnFMf6-analyst: score",
-   "pacific": "Dec 24, 23:51:23 PT"
   }
  ],
  "trades": [
@@ -4991,7 +4991,7 @@
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": "analyst: score",
   "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump": "scanner: liquidity",
   "GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump": "analyst: score",
-  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": "risk:Cash is under the $10 ticket.",
+  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": "analyst: score",
   "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": "risk:Cash is under the $10 ticket.",
   "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": "risk:Cash is under the $10 ticket.",
   "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": "scanner: liquidity",
@@ -5018,5 +5018,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798230407944
+ "lastScanAt": 1798230905389
 }
