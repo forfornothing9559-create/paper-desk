@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798213341980,
+   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "symbol": "JOB",
+   "name": "JOB",
+   "marketCap": 644107.828016019,
+   "liquidity": 113403.0683,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006607602142399221,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1798213341980-9Pq7aL-risk: block",
+   "pacific": "Dec 25, 07:42:21 PT"
+  },
+  {
    "at": 1798212841919,
    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1798170983242-FThrNp-risk: block",
    "pacific": "Dec 24, 19:56:23 PT"
-  },
-  {
-   "at": 1798170478119,
-   "mint": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
-   "pool": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1",
-   "symbol": "Imagine",
-   "name": "Imagine",
-   "marketCap": 1659197.6577101,
-   "liquidity": 120260.1125,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0017526056895797032,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1798170478119-EpFTb2-risk: block",
-   "pacific": "Dec 24, 19:47:58 PT"
   }
  ],
  "trades": [
@@ -4698,7 +4698,7 @@
   "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": "analyst: score",
   "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump": "scanner: liquidity",
   "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump": "scanner: liquidity",
-  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "analyst: score",
+  "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": "risk:Cash is under the $10 ticket.",
   "viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6": "scanner: liquidity",
   "4HdH4EKBKCVaPD9f4TxdGhcWyhm259qKa7JHSGhMpump": "scanner: liquidity",
   "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": "scanner: liquidity",
@@ -5016,5 +5016,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798212841919
+ "lastScanAt": 1798213341980
 }
