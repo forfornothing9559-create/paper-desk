@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798235914015,
+   "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "pool": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+   "symbol": "2099",
+   "name": "2099",
+   "marketCap": 101467.813935097,
+   "liquidity": 24114.8288,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010323922031811667,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798235914015-GFDABg-analyst: score",
+   "pacific": "Dec 25, 13:58:34 PT"
+  },
+  {
    "at": 1798235410649,
    "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
    "pool": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
@@ -3186,22 +3202,6 @@
    "why": "Score 63, need 70. Weakest layer: Momentum (flat). No order sent.",
    "id": "1798190816575-FmfvfV-analyst: score",
    "pacific": "Dec 25, 01:26:56 PT"
-  },
-  {
-   "at": 1798190816575,
-   "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-   "symbol": "Qavvi",
-   "name": "Qavvi",
-   "marketCap": 370119.646358571,
-   "liquidity": 47734.6652,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0003764375625894744,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1798190816575-F1GWmp-risk: block",
-   "pacific": "Dec 25, 01:26:56 PT"
   }
  ],
  "trades": [
@@ -4991,7 +4991,7 @@
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": "analyst: score",
   "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump": "scanner: liquidity",
   "GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump": "analyst: score",
-  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": "risk:Cash is under the $10 ticket.",
+  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": "analyst: score",
   "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": "risk:Cash is under the $10 ticket.",
   "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": "risk:Cash is under the $10 ticket.",
   "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": "scanner: liquidity",
@@ -5018,5 +5018,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798235410649
+ "lastScanAt": 1798235914015
 }
