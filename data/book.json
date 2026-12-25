@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798195330394,
+   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "symbol": "AgenC",
+   "name": "AgenC",
+   "marketCap": 2312975.07684395,
+   "liquidity": 203336.579,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.002315129608127707,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798195330394-5yC9BM-risk: block",
+   "pacific": "Dec 25, 02:42:10 PT"
+  },
+  {
    "at": 1798194831931,
    "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
    "pool": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1798156944670-2j5SaS-risk: block",
    "pacific": "Dec 24, 16:02:24 PT"
-  },
-  {
-   "at": 1798156424542,
-   "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-   "pool": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
-   "symbol": "QSOLC",
-   "name": "QSOLC",
-   "marketCap": 189307.290138275,
-   "liquidity": 33906.4652,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001924720149632709,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1798156424542-ToMBSV-risk: block",
-   "pacific": "Dec 24, 15:53:44 PT"
   }
  ],
  "trades": [
@@ -4842,7 +4842,7 @@
   "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump": "analyst: score",
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": "risk:Cash is under the $10 ticket.",
   "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": "analyst: score",
-  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "analyst: score",
+  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": "risk:Cash is under the $10 ticket.",
   "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump": "analyst: score",
   "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump": "analyst: score",
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": "scanner: liquidity",
@@ -5012,5 +5012,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798194831931
+ "lastScanAt": 1798195330394
 }
