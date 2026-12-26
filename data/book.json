@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798299208298,
+   "mint": "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump",
+   "pool": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah",
+   "symbol": "ARRAKEEN",
+   "name": "ARRAKEEN",
+   "marketCap": 1607125.30238388,
+   "liquidity": 86680.7388,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0016129354055395445,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1798299208298-3oUZob-risk: block",
+   "pacific": "Dec 26, 07:33:28 PT"
+  },
+  {
+   "at": 1798299208298,
+   "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+   "pool": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+   "symbol": "Scanny",
+   "name": "Scanny",
+   "marketCap": 100061.063440315,
+   "liquidity": 21888.087,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010290544582550958,
+   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
+   "id": "1798299208298-FLweqp-risk: block",
+   "pacific": "Dec 26, 07:33:28 PT"
+  },
+  {
    "at": 1798298713031,
    "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
    "pool": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 90. No order sent.",
    "id": "1798248474281-GFDABg-risk: block",
    "pacific": "Dec 25, 17:27:54 PT"
-  },
-  {
-   "at": 1798248474281,
-   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-   "symbol": "ZECT",
-   "name": "ZECT",
-   "marketCap": 165309.544855025,
-   "liquidity": 41091.8446,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001733301487711845,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798248474281-699K4k-analyst: score",
-   "pacific": "Dec 25, 17:27:54 PT"
-  },
-  {
-   "at": 1798248474281,
-   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
-   "symbol": "SANT",
-   "name": "SANT",
-   "marketCap": 422548.221554986,
-   "liquidity": 47656.1554,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00042326023414007675,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1798248474281-4CbZj9-risk: block",
-   "pacific": "Dec 25, 17:27:54 PT"
   }
  ],
  "trades": [
@@ -5003,12 +5003,12 @@
   "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": "analyst: score",
   "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": "risk:Cash is under the $10 ticket.",
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": "risk:Cash is under the $10 ticket.",
-  "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "analyst: score",
+  "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "risk:Cash is under the $10 ticket.",
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": "scanner: liquidity",
   "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": "scanner: liquidity",
   "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "analyst: score",
   "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "analyst: score",
-  "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": "analyst: score"
+  "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-26",
@@ -5028,5 +5028,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798298713031
+ "lastScanAt": 1798299208298
 }
