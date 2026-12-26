@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798289126420,
+   "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+   "pool": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+   "symbol": "Freenet",
+   "name": "Freenet",
+   "marketCap": 228570.15857784,
+   "liquidity": 35464.7429,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0002399499624688177,
+   "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
+   "id": "1798289126420-4fLuSi-risk: block",
+   "pacific": "Dec 26, 04:45:26 PT"
+  },
+  {
    "at": 1798288626269,
    "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
    "pool": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
    "id": "1798234412027-9Dhqtq-risk: block",
    "pacific": "Dec 25, 13:33:32 PT"
-  },
-  {
-   "at": 1798233908661,
-   "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
-   "pool": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
-   "symbol": "Ladder",
-   "name": "Ladder",
-   "marketCap": 73013.9483324001,
-   "liquidity": 20184.5126,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007801633130952863,
-   "why": "Score 61, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1798233908661-4MXBHE-analyst: score",
-   "pacific": "Dec 25, 13:25:08 PT"
   }
  ],
  "trades": [
@@ -5007,7 +5007,7 @@
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": "scanner: liquidity",
   "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": "scanner: liquidity",
   "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "risk:Cash is under the $10 ticket.",
-  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "analyst: score"
+  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-26",
@@ -5027,5 +5027,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798288626269
+ "lastScanAt": 1798289126420
 }
