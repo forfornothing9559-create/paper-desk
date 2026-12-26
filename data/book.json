@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798266053818,
+   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+   "symbol": "ZECT",
+   "name": "ZECT",
+   "marketCap": 100933.75850317,
+   "liquidity": 31343.4969,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010578232907979046,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798266053818-699K4k-analyst: score",
+   "pacific": "Dec 25, 22:20:53 PT"
+  },
+  {
    "at": 1798265540410,
    "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
    "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
@@ -3186,22 +3202,6 @@
    "why": "Score 64, need 70. Weakest layer: Flow (89 buys / 113 sells). No order sent.",
    "id": "1798215866356-4MXBHE-analyst: score",
    "pacific": "Dec 25, 08:24:26 PT"
-  },
-  {
-   "at": 1798215364302,
-   "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-   "symbol": "JOB",
-   "name": "JOB",
-   "marketCap": 582089.818857352,
-   "liquidity": 108406.5196,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0005981627816492849,
-   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798215364302-9Pq7aL-analyst: score",
-   "pacific": "Dec 25, 08:16:04 PT"
   }
  ],
  "trades": [
@@ -4986,7 +4986,7 @@
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": "scanner: liquidity",
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": "analyst: score",
   "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": "scanner: liquidity",
-  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": "risk:Cash is under the $10 ticket.",
+  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": "analyst: score",
   "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": "scanner: liquidity",
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": "analyst: score",
   "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump": "scanner: liquidity",
@@ -5022,5 +5022,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798265540410
+ "lastScanAt": 1798266053818
 }
