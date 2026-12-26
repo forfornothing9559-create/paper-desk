@@ -4,6 +4,54 @@
  "watches": [],
  "log": [
   {
+   "at": 1798316255671,
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "symbol": "SOLC",
+   "name": "SOLC",
+   "marketCap": 1254732.95011058,
+   "liquidity": 104863.3782,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0012848454213342496,
+   "why": "Score 58, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798316255671-9Dhqtq-analyst: score",
+   "pacific": "Dec 26, 12:17:35 PT"
+  },
+  {
+   "at": 1798316255671,
+   "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
+   "pool": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
+   "symbol": "DEXDATA",
+   "name": "DEXDATA",
+   "marketCap": 171210.351215668,
+   "liquidity": 34828.1271,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00018640997755299847,
+   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
+   "id": "1798316255671-63jDWW-risk: block",
+   "pacific": "Dec 26, 12:17:35 PT"
+  },
+  {
+   "at": 1798316255671,
+   "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+   "pool": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+   "symbol": "Freenet",
+   "name": "Freenet",
+   "marketCap": 102704.317110786,
+   "liquidity": 24222.2706,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010515565431611953,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798316255671-4fLuSi-analyst: score",
+   "pacific": "Dec 26, 12:17:35 PT"
+  },
+  {
    "at": 1798315759736,
    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
@@ -3154,54 +3202,6 @@
    "why": "Score 50, need 70. Weakest layer: Flow (94 buys / 22 sells). No order sent.",
    "id": "1798271575132-FeMbDo-analyst: score",
    "pacific": "Dec 25, 23:52:55 PT"
-  },
-  {
-   "at": 1798271575132,
-   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "symbol": "SOLC",
-   "name": "SOLC",
-   "marketCap": 1323621.09193642,
-   "liquidity": 107166.332,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001358222744519662,
-   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798271575132-9Dhqtq-analyst: score",
-   "pacific": "Dec 25, 23:52:55 PT"
-  },
-  {
-   "at": 1798271575132,
-   "mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
-   "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-   "symbol": "HELP",
-   "name": "HELP",
-   "marketCap": 1538686.99623568,
-   "liquidity": 89976.4021,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0015524970225891392,
-   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
-   "id": "1798271575132-2is7Hz-risk: block",
-   "pacific": "Dec 25, 23:52:55 PT"
-  },
-  {
-   "at": 1798271061269,
-   "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-   "pool": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
-   "symbol": "$1",
-   "name": "$1",
-   "marketCap": 646215.542450511,
-   "liquidity": 239277.4851,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0006462550633447039,
-   "why": "Score 63, need 70. Weakest layer: Flow (100 buys / 137 sells). No order sent.",
-   "id": "1798271061269-GHichs-analyst: score",
-   "pacific": "Dec 25, 23:44:21 PT"
   }
  ],
  "trades": [
@@ -4683,7 +4683,7 @@
   "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump": "scanner: liquidity",
   "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump": "risk:Cash is under the $10 ticket.",
   "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": "analyst: score",
-  "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": "analyst: score",
+  "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": "risk:Cash is under the $10 ticket.",
   "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": "analyst: score",
   "G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump": "risk:Cash is under the $10 ticket.",
   "DG2EJSEtPBge5F7zBCTZG78p27LTCiq8tUkJ39qupump": "scanner: liquidity",
@@ -4942,7 +4942,7 @@
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "analyst: score",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "analyst: score",
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
   "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "analyst: score",
@@ -5007,7 +5007,7 @@
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": "scanner: liquidity",
   "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": "scanner: liquidity",
   "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "scanner: liquidity",
-  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "risk:Cash is under the $10 ticket.",
+  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "analyst: score",
   "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": "analyst: score",
   "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": "scanner: liquidity"
  },
@@ -5029,5 +5029,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798315759736
+ "lastScanAt": 1798316255671
 }
