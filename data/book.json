@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798274088358,
+   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+   "symbol": "ZECT",
+   "name": "ZECT",
+   "marketCap": 97277.3726796128,
+   "liquidity": 30955.9133,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000101879573459367,
+   "why": "Score 62, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1798274088358-699K4k-analyst: score",
+   "pacific": "Dec 26, 00:34:48 PT"
+  },
+  {
    "at": 1798273584332,
    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 88. No order sent.",
    "id": "1798221414197-5yC9BM-risk: block",
    "pacific": "Dec 25, 09:56:54 PT"
-  },
-  {
-   "at": 1798220902471,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 7378692.52799098,
-   "liquidity": 431881.0371,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007806403722189087,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798220902471-2j5SaS-risk: block",
-   "pacific": "Dec 25, 09:48:22 PT"
   }
  ],
  "trades": [
@@ -4986,7 +4986,7 @@
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": "scanner: liquidity",
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": "analyst: score",
   "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": "scanner: liquidity",
-  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": "risk:Cash is under the $10 ticket.",
+  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": "analyst: score",
   "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": "scanner: liquidity",
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": "analyst: score",
   "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump": "scanner: liquidity",
@@ -5023,5 +5023,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798273584332
+ "lastScanAt": 1798274088358
 }
