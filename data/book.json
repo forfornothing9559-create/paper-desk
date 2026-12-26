@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798307202861,
+   "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+   "pool": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+   "symbol": "Scanny",
+   "name": "Scanny",
+   "marketCap": 96970.267611073,
+   "liquidity": 21790.6049,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00009972678957204167,
+   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798307202861-FLweqp-analyst: score",
+   "pacific": "Dec 26, 09:46:42 PT"
+  },
+  {
+   "at": 1798307202861,
+   "mint": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
+   "pool": "4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP",
+   "symbol": "GOAT",
+   "name": "GOAT",
+   "marketCap": 91271.2326503489,
+   "liquidity": 24332.7796,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010151972418882249,
+   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798307202861-tWptfE-analyst: score",
+   "pacific": "Dec 26, 09:46:42 PT"
+  },
+  {
    "at": 1798306207303,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3170,38 +3202,6 @@
    "why": "Liquidity $19.9K is under the $20K floor. No order sent.",
    "id": "1798258952708-8zD4ck-scanner: liquidity",
    "pacific": "Dec 25, 20:22:32 PT"
-  },
-  {
-   "at": 1798258952708,
-   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
-   "symbol": "SANT",
-   "name": "SANT",
-   "marketCap": 86145.5388443614,
-   "liquidity": 20802.6206,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0000861733169374955,
-   "why": "Score 59, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798258952708-4CbZj9-analyst: score",
-   "pacific": "Dec 25, 20:22:32 PT"
-  },
-  {
-   "at": 1798258452370,
-   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-   "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
-   "symbol": "SANT",
-   "name": "SANT",
-   "marketCap": 76394.1654707434,
-   "liquidity": 19711.1177,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007702459368689969,
-   "why": "Liquidity $19.7K is under the $20K floor. No order sent.",
-   "id": "1798258452370-4CbZj9-scanner: liquidity",
-   "pacific": "Dec 25, 20:14:12 PT"
   }
  ],
  "trades": [
@@ -5000,10 +5000,10 @@
   "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": "scanner: liquidity",
   "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": "risk:Cash is under the $10 ticket.",
   "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": "scanner: liquidity",
-  "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": "risk:Cash is under the $10 ticket.",
+  "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": "analyst: score",
   "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": "risk:Cash is under the $10 ticket.",
   "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": "risk:Cash is under the $10 ticket.",
-  "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "risk:Cash is under the $10 ticket.",
+  "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "analyst: score",
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": "scanner: liquidity",
   "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": "scanner: liquidity",
   "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "risk:Cash is under the $10 ticket.",
@@ -5028,5 +5028,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798306704456
+ "lastScanAt": 1798307202861
 }
