@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798369557090,
+   "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+   "pool": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
+   "symbol": "Hedwig",
+   "name": "Hedwig",
+   "marketCap": 359226.901432084,
+   "liquidity": 43118.2041,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00037237510768799333,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1798369557090-Hu7o93-risk: block",
+   "pacific": "Dec 27, 03:05:57 PT"
+  },
+  {
    "at": 1798369054627,
    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (already extended). No order sent.",
    "id": "1798313253372-FLweqp-analyst: score",
    "pacific": "Dec 26, 11:27:33 PT"
-  },
-  {
-   "at": 1798313253372,
-   "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
-   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-   "symbol": "JELLYT",
-   "name": "JELLYT",
-   "marketCap": 219362.827921184,
-   "liquidity": 39301.9354,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00022851056522927654,
-   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
-   "id": "1798313253372-FYgaJc-risk: block",
-   "pacific": "Dec 26, 11:27:33 PT"
   }
  ],
  "trades": [
@@ -5020,7 +5020,7 @@
   "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": "scanner: liquidity",
   "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq": "scanner: liquidity",
   "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": "analyst: score",
-  "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": "analyst: score"
+  "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-27",
@@ -5040,5 +5040,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798369054627
+ "lastScanAt": 1798369557090
 }
