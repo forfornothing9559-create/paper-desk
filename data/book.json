@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798362032132,
+   "mint": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
+   "pool": "2TBQ9xsoxH84tHLVsfsgzzRUMmz2Wt5LRthhNfRPsc6a",
+   "symbol": "INFR",
+   "name": "INFR",
+   "marketCap": 121434.056032268,
+   "liquidity": 38908.8239,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00012222467229560695,
+   "why": "Score 46, need 70. Weakest layer: Flow (7 buys / 27 sells). No order sent.",
+   "id": "1798362032132-AHAsan-analyst: score",
+   "pacific": "Dec 27, 01:00:32 PT"
+  },
+  {
    "at": 1798361534498,
    "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
    "pool": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
@@ -3186,22 +3202,6 @@
    "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1798308718067-tWptfE-analyst: score",
    "pacific": "Dec 26, 10:11:58 PT"
-  },
-  {
-   "at": 1798308718067,
-   "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
-   "pool": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
-   "symbol": "Freenet",
-   "name": "Freenet",
-   "marketCap": 89867.5679997302,
-   "liquidity": 22513.6037,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008995633566717153,
-   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798308718067-4fLuSi-analyst: score",
-   "pacific": "Dec 26, 10:11:58 PT"
   }
  ],
  "trades": [
@@ -5019,7 +5019,7 @@
   "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": "risk:Cash is under the $10 ticket.",
   "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": "scanner: liquidity",
   "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq": "scanner: liquidity",
-  "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": "risk:Cash is under the $10 ticket."
+  "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-27",
@@ -5039,5 +5039,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798361534498
+ "lastScanAt": 1798362032132
 }
