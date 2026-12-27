@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798400114016,
+   "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
+   "pool": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+   "symbol": "486",
+   "name": "486",
+   "marketCap": 242151.809762158,
+   "liquidity": 37231.7827,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00024871200542998816,
+   "why": "Score 55, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798400114016-9tVxVh-analyst: score",
+   "pacific": "Dec 27, 11:35:14 PT"
+  },
+  {
    "at": 1798399593989,
    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $13.6K is under the $20K floor. No order sent.",
    "id": "1798351966853-77jmiN-scanner: liquidity",
    "pacific": "Dec 26, 22:12:46 PT"
-  },
-  {
-   "at": 1798351468637,
-   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-   "symbol": "ZECT",
-   "name": "ZECT",
-   "marketCap": 176424.41044782,
-   "liquidity": 53917.2427,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00018477116100471525,
-   "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798351468637-699K4k-analyst: score",
-   "pacific": "Dec 26, 22:04:28 PT"
   }
  ],
  "trades": [
@@ -5016,7 +5016,7 @@
   "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": "scanner: liquidity",
   "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": "scanner: liquidity",
   "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": "scanner: liquidity",
-  "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": "risk:Cash is under the $10 ticket.",
+  "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": "analyst: score",
   "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": "scanner: liquidity",
   "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq": "scanner: liquidity",
   "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": "analyst: score",
@@ -5043,5 +5043,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798399593989
+ "lastScanAt": 1798400114016
 }
