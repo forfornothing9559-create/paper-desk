@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798342291484,
+   "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+   "pool": "2s3q4rGCtwZju46dRbhrfum1CNfW4XseGEsk8k9FPji5",
+   "symbol": "$1PILLY",
+   "name": "$1PILLY",
+   "marketCap": 1109427.84809312,
+   "liquidity": 71826.1681,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0011289484834285544,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1798342291484-2qTro7-risk: block",
+   "pacific": "Dec 26, 19:31:31 PT"
+  },
+  {
+   "at": 1798342291484,
+   "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+   "pool": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+   "symbol": "FlyTrader",
+   "name": "FlyTrader",
+   "marketCap": 66600.8570401002,
+   "liquidity": 19117.4975,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00006784940775484532,
+   "why": "Liquidity $19.1K is under the $20K floor. No order sent.",
+   "id": "1798342291484-8vNF7p-scanner: liquidity",
+   "pacific": "Dec 26, 19:31:31 PT"
+  },
+  {
    "at": 1798341273235,
    "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
    "pool": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
@@ -3170,38 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798294675763-GHichs-analyst: score",
    "pacific": "Dec 26, 06:17:55 PT"
-  },
-  {
-   "at": 1798294675763,
-   "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-   "pool": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-   "symbol": "ZECT",
-   "name": "ZECT",
-   "marketCap": 73356.5054410625,
-   "liquidity": 26869.1489,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007682700802369072,
-   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798294675763-699K4k-analyst: score",
-   "pacific": "Dec 26, 06:17:55 PT"
-  },
-  {
-   "at": 1798294675763,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 7499818.09559016,
-   "liquidity": 433326.2973,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007934550463350924,
-   "why": "Score 62, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798294675763-2j5SaS-analyst: score",
-   "pacific": "Dec 26, 06:17:55 PT"
   }
  ],
  "trades": [
@@ -5006,14 +5006,15 @@
   "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "analyst: score",
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": "scanner: liquidity",
   "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": "scanner: liquidity",
-  "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "risk:Cash is under the $10 ticket.",
+  "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "scanner: liquidity",
   "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "scanner: liquidity",
   "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": "risk:Cash is under the $10 ticket.",
   "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": "scanner: liquidity",
   "JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump": "scanner: liquidity",
   "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": "scanner: market cap",
   "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": "risk:Cash is under the $10 ticket.",
-  "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": "scanner: liquidity"
+  "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": "scanner: liquidity",
+  "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-26",
@@ -5033,5 +5034,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798341774777
+ "lastScanAt": 1798342291484
 }
