@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798413633988,
+   "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
+   "pool": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
+   "symbol": "TESTNET",
+   "name": "TESTNET",
+   "marketCap": 169235.746244123,
+   "liquidity": 28852.1854,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00017461230364177404,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1798413633988-DSenzx-risk: block",
+   "pacific": "Dec 27, 15:20:33 PT"
+  },
+  {
+   "at": 1798413633988,
+   "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+   "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
+   "symbol": "PERC",
+   "name": "PERC",
+   "marketCap": 75167.40739,
+   "liquidity": 20522.3049,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0000747952348977576,
+   "why": "Score 69, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
+   "id": "1798413633988-2egvfk-analyst: score",
+   "pacific": "Dec 27, 15:20:33 PT"
+  },
+  {
    "at": 1798413135811,
    "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
    "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 78. No order sent.",
    "id": "1798366068143-9Dhqtq-risk: block",
    "pacific": "Dec 27, 02:07:48 PT"
-  },
-  {
-   "at": 1798366068143,
-   "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
-   "pool": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-   "symbol": "DEXDATA",
-   "name": "DEXDATA",
-   "marketCap": 124954.891430034,
-   "liquidity": 29336.0509,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013604812097158423,
-   "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798366068143-63jDWW-analyst: score",
-   "pacific": "Dec 27, 02:07:48 PT"
-  },
-  {
-   "at": 1798365568597,
-   "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
-   "pool": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-   "symbol": "DEXDATA",
-   "name": "DEXDATA",
-   "marketCap": 122053.516065694,
-   "liquidity": 29480.8945,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00013477166489494244,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798365568597-63jDWW-risk: block",
-   "pacific": "Dec 27, 01:59:28 PT"
   }
  ],
  "trades": [
@@ -5023,8 +5023,8 @@
   "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": "risk:Cash is under the $10 ticket.",
   "DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": "scanner: liquidity",
   "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": "risk:Cash is under the $10 ticket.",
-  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "analyst: score",
-  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "scanner: liquidity",
+  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "risk:Cash is under the $10 ticket.",
+  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "analyst: score",
   "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -5045,5 +5045,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798413135811
+ "lastScanAt": 1798413633988
 }
