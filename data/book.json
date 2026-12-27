@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798355469798,
+   "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+   "pool": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+   "symbol": "FlyTrader",
+   "name": "FlyTrader",
+   "marketCap": 70467.5743636469,
+   "liquidity": 19855.6618,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007155736762864425,
+   "why": "Liquidity $19.9K is under the $20K floor. No order sent.",
+   "id": "1798355469798-8vNF7p-scanner: liquidity",
+   "pacific": "Dec 26, 23:11:09 PT"
+  },
+  {
    "at": 1798354468554,
    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1798301221480-699K4k-risk: block",
    "pacific": "Dec 26, 08:07:01 PT"
-  },
-  {
-   "at": 1798301221480,
-   "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
-   "pool": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
-   "symbol": "FlyTrader",
-   "name": "FlyTrader",
-   "marketCap": 116993.709751389,
-   "liquidity": 25069.186,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011918696345321869,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798301221480-8vNF7p-analyst: score",
-   "pacific": "Dec 26, 08:07:01 PT"
   }
  ],
  "trades": [
@@ -5006,7 +5006,7 @@
   "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": "analyst: score",
   "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": "scanner: liquidity",
   "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": "scanner: liquidity",
-  "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "analyst: score",
+  "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": "scanner: liquidity",
   "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": "scanner: liquidity",
   "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": "risk:Cash is under the $10 ticket.",
   "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": "scanner: liquidity",
@@ -5037,5 +5037,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798354971105
+ "lastScanAt": 1798355469798
 }
