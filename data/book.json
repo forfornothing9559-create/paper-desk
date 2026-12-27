@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798381556869,
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "symbol": "TWO",
+   "name": "TWO",
+   "marketCap": 843394.741420262,
+   "liquidity": 94259.8837,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0008795235710623097,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1798381556869-7jHGjf-risk: block",
+   "pacific": "Dec 27, 06:25:56 PT"
+  },
+  {
    "at": 1798381061171,
    "mint": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
    "pool": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1798324249254-2j5SaS-risk: block",
    "pacific": "Dec 26, 14:30:49 PT"
-  },
-  {
-   "at": 1798323749148,
-   "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-   "pool": "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
-   "symbol": "neet",
-   "name": "neet",
-   "marketCap": 36140205.1654081,
-   "liquidity": 1524015.6175,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.036149428600180195,
-   "why": "Market cap $36.1M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1798323749148-Ce2gx9-scanner: market cap",
-   "pacific": "Dec 26, 14:22:29 PT"
   }
  ],
  "trades": [
@@ -4816,7 +4816,7 @@
   "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": "scanner: liquidity",
   "LRxbtkvPfpctgR6MS52MAwtobrCCY9KiJgKMmpPpump": "analyst: score",
   "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "analyst: score",
-  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "analyst: score",
+  "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": "risk:Cash is under the $10 ticket.",
   "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": "risk:Cash is under the $10 ticket.",
   "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": "scanner: liquidity",
   "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": "analyst: score",
@@ -5042,5 +5042,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798381061171
+ "lastScanAt": 1798381556869
 }
