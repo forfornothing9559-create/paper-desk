@@ -7,8 +7,7 @@
 
 | | |
 |---|---|
-| Last read of the market | **Dec 26, 20:46:42 PT** |
-| Last attempt | Dec 26, 20:55:09 PT: no read. The public tape is rate limited. The next read will try again. |
+| Last read of the market | **Dec 26, 21:06:30 PT** |
 | Balance, by the desk's own count after costs | **$8.28** (started at $100.00) |
 | Cash | $8.28 |
 | Open paper trades | 0 of 4 allowed |
