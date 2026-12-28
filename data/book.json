@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798453241858,
+   "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
+   "pool": "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM",
+   "symbol": "BONNIE",
+   "name": "BONNIE",
+   "marketCap": 1006469.54568608,
+   "liquidity": 67685.7383,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.001010768860632229,
+   "why": "Score 63, need 70. Weakest layer: Flow (10077 buys / 137 sells). No order sent.",
+   "id": "1798453241858-CBXQ4k-analyst: score",
+   "pacific": "Dec 28, 02:20:41 PT"
+  },
+  {
    "at": 1798452744673,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1798412141316-FYgaJc-analyst: score",
    "pacific": "Dec 27, 14:55:41 PT"
-  },
-  {
-   "at": 1798412141316,
-   "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-   "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
-   "symbol": "PERC",
-   "name": "PERC",
-   "marketCap": 89943.62275,
-   "liquidity": 21513.9917,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00008994362275367894,
-   "why": "Score 69, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
-   "id": "1798412141316-2egvfk-analyst: score",
-   "pacific": "Dec 27, 14:55:41 PT"
   }
  ],
  "trades": [
@@ -5028,7 +5028,7 @@
   "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket.",
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "analyst: score",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
-  "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "risk:Cash is under the $10 ticket.",
+  "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": "risk:Cash is under the $10 ticket.",
   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": "risk:Cash is under the $10 ticket.",
   "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": "risk:Cash is under the $10 ticket."
@@ -5051,5 +5051,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798452744673
+ "lastScanAt": 1798453241858
 }
