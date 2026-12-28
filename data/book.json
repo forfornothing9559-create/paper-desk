@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798492401654,
+   "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+   "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
+   "symbol": "PERC",
+   "name": "PERC",
+   "marketCap": 81633.0611630629,
+   "liquidity": 21338.2831,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008175477152876425,
+   "why": "Score 50, need 70. Weakest layer: Flow (62 buys / 76 sells). No order sent.",
+   "id": "1798492401654-2egvfk-analyst: score",
+   "pacific": "Dec 28, 13:13:21 PT"
+  },
+  {
+   "at": 1798492401654,
+   "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+   "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm",
+   "symbol": "RUSH",
+   "name": "RUSH",
+   "marketCap": 3639328.19632641,
+   "liquidity": 477062.6233,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 111.20686377451382,
+   "why": "Score 65, need 70. Weakest layer: Flow (46 buys / 63 sells). No order sent.",
+   "id": "1798492401654-SATqS9-analyst: score",
+   "pacific": "Dec 28, 13:13:21 PT"
+  },
+  {
    "at": 1798491903186,
    "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
    "pool": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
@@ -3170,38 +3202,6 @@
    "why": "Score 53, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1798456240437-CBXQ4k-analyst: score",
    "pacific": "Dec 28, 03:10:40 PT"
-  },
-  {
-   "at": 1798456240437,
-   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-   "symbol": "SOLC",
-   "name": "SOLC",
-   "marketCap": 755347.650172519,
-   "liquidity": 80888.4467,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007797007099631576,
-   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1798456240437-9Dhqtq-analyst: score",
-   "pacific": "Dec 28, 03:10:40 PT"
-  },
-  {
-   "at": 1798456240437,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 6196377.07043264,
-   "liquidity": 390244.6541,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.006555554777674788,
-   "why": "Score 62, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798456240437-2j5SaS-analyst: score",
-   "pacific": "Dec 28, 03:10:40 PT"
   }
  ],
  "trades": [
@@ -5024,8 +5024,8 @@
   "DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": "scanner: liquidity",
   "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": "analyst: score",
   "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "analyst: score",
-  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "risk:Cash is under the $10 ticket.",
-  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket.",
+  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "analyst: score",
+  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "analyst: score",
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "analyst: score",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
   "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
@@ -5056,5 +5056,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798491903186
+ "lastScanAt": 1798492401654
 }
