@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798484853121,
+   "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+   "pool": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+   "symbol": "Max",
+   "name": "Max",
+   "marketCap": 239006.568266455,
+   "liquidity": 35665.122,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00023952193635832765,
+   "why": "Cash is under the $10 ticket. Score was 92. No order sent.",
+   "id": "1798484853121-6n4ev4-risk: block",
+   "pacific": "Dec 28, 11:07:33 PT"
+  },
+  {
+   "at": 1798484853121,
+   "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+   "pool": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8",
+   "symbol": "LOOKSMAX",
+   "name": "LOOKSMAX",
+   "marketCap": 209751.49121548,
+   "liquidity": 56233.8558,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00021965234476386031,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1798484853121-GPzpoX-risk: block",
+   "pacific": "Dec 28, 11:07:33 PT"
+  },
+  {
    "at": 1798484334498,
    "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
    "pool": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8",
@@ -3170,38 +3202,6 @@
    "why": "Score 65, need 70. Weakest layer: Flow (6201 buys / 715 sells). No order sent.",
    "id": "1798445229616-CBXQ4k-analyst: score",
    "pacific": "Dec 28, 00:07:09 PT"
-  },
-  {
-   "at": 1798445229616,
-   "mint": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
-   "pool": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
-   "symbol": "OpiumBird",
-   "name": "OpiumBird",
-   "marketCap": 759922.061419426,
-   "liquidity": 84982.8382,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007616109925381065,
-   "why": "Score 57, need 70. Weakest layer: Flow (151 buys / 217 sells). No order sent.",
-   "id": "1798445229616-HmCxqp-analyst: score",
-   "pacific": "Dec 28, 00:07:09 PT"
-  },
-  {
-   "at": 1798445229616,
-   "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
-   "pool": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
-   "symbol": "Hedwig",
-   "name": "Hedwig",
-   "marketCap": 123627.564830942,
-   "liquidity": 26281.3936,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012680879043505973,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1798445229616-Hu7o93-risk: block",
-   "pacific": "Dec 28, 00:07:09 PT"
   }
  ],
  "trades": [
@@ -5026,14 +5026,15 @@
   "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "analyst: score",
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "analyst: score",
   "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket.",
-  "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "analyst: score",
+  "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "risk:Cash is under the $10 ticket.",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
   "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": "analyst: score",
   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": "risk:Cash is under the $10 ticket.",
   "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": "risk:Cash is under the $10 ticket.",
   "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": "risk:Cash is under the $10 ticket.",
-  "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": "scanner: market cap"
+  "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": "scanner: market cap",
+  "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-28",
@@ -5053,5 +5054,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798484334498
+ "lastScanAt": 1798484853121
 }
