@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798438212378,
+   "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
+   "pool": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
+   "symbol": "CLAVICULAR",
+   "name": "CLAVICULAR",
+   "marketCap": 1361006.87846365,
+   "liquidity": 79022.5375,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0013798771625830064,
+   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
+   "id": "1798438212378-Gz2GAi-risk: block",
+   "pacific": "Dec 27, 22:10:12 PT"
+  },
+  {
+   "at": 1798438212378,
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "symbol": "SOLC",
+   "name": "SOLC",
+   "marketCap": 676436.078517247,
+   "liquidity": 76913.7912,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006984722228552347,
+   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1798438212378-9Dhqtq-analyst: score",
+   "pacific": "Dec 27, 22:10:12 PT"
+  },
+  {
    "at": 1798437713679,
    "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
    "pool": "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM",
@@ -3170,38 +3202,6 @@
    "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798395564781-9Pq7aL-analyst: score",
    "pacific": "Dec 27, 10:19:24 PT"
-  },
-  {
-   "at": 1798395564781,
-   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
-   "symbol": "AgenC",
-   "name": "AgenC",
-   "marketCap": 1776394.21541229,
-   "liquidity": 177472.3368,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0017902118774835918,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798395564781-5yC9BM-risk: block",
-   "pacific": "Dec 27, 10:19:24 PT"
-  },
-  {
-   "at": 1798395564781,
-   "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
-   "pool": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
-   "symbol": "FlyTrader",
-   "name": "FlyTrader",
-   "marketCap": 71848.2894475042,
-   "liquidity": 20452.4819,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007319631270576605,
-   "why": "Score 68, need 70. Weakest layer: Momentum (already extended). No order sent.",
-   "id": "1798395564781-8vNF7p-analyst: score",
-   "pacific": "Dec 27, 10:19:24 PT"
   }
  ],
  "trades": [
@@ -4942,7 +4942,7 @@
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "analyst: score",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "analyst: score",
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
   "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "analyst: score",
@@ -5028,7 +5028,8 @@
   "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "analyst: score",
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "risk:Cash is under the $10 ticket.",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "analyst: score",
-  "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "risk:Cash is under the $10 ticket."
+  "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "risk:Cash is under the $10 ticket.",
+  "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-27",
@@ -5048,5 +5049,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798437713679
+ "lastScanAt": 1798438212378
 }
