@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798486391099,
+   "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+   "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
+   "symbol": "PERC",
+   "name": "PERC",
+   "marketCap": 72100.0345332148,
+   "liquidity": 20081.2933,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007261066337375243,
+   "why": "Score 59, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798486391099-2egvfk-analyst: score",
+   "pacific": "Dec 28, 11:33:11 PT"
+  },
+  {
+   "at": 1798486391099,
+   "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+   "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm",
+   "symbol": "RUSH",
+   "name": "RUSH",
+   "marketCap": 3501237.42580694,
+   "liquidity": 471942.5968,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 106.98722743578138,
+   "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798486391099-SATqS9-analyst: score",
+   "pacific": "Dec 28, 11:33:11 PT"
+  },
+  {
    "at": 1798485890589,
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
    "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
@@ -3170,38 +3202,6 @@
    "why": "Score 65, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798446723812-GPzpoX-analyst: score",
    "pacific": "Dec 28, 00:32:03 PT"
-  },
-  {
-   "at": 1798446723812,
-   "mint": "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR",
-   "pool": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
-   "symbol": "OpiumBird",
-   "name": "OpiumBird",
-   "marketCap": 725444.864285103,
-   "liquidity": 83696.4968,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007270571696087767,
-   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1798446723812-HmCxqp-analyst: score",
-   "pacific": "Dec 28, 00:32:03 PT"
-  },
-  {
-   "at": 1798446723812,
-   "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
-   "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm",
-   "symbol": "RUSH",
-   "name": "RUSH",
-   "marketCap": 2932312.61472077,
-   "liquidity": 407806.2745,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 89.6026057277568,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798446723812-SATqS9-risk: block",
-   "pacific": "Dec 28, 00:32:03 PT"
   }
  ],
  "trades": [
@@ -5024,8 +5024,8 @@
   "DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": "scanner: liquidity",
   "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": "analyst: score",
   "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "analyst: score",
-  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "risk:Cash is under the $10 ticket.",
-  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket.",
+  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "analyst: score",
+  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "analyst: score",
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "risk:Cash is under the $10 ticket.",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
   "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
@@ -5054,5 +5054,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798485890589
+ "lastScanAt": 1798486391099
 }
