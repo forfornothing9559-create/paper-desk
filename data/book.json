@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798458738700,
+   "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+   "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm",
+   "symbol": "RUSH",
+   "name": "RUSH",
+   "marketCap": 3137830.76973948,
+   "liquidity": 456820.5067,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 97.12563242024913,
+   "why": "Score 63, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798458738700-SATqS9-analyst: score",
+   "pacific": "Dec 28, 03:52:18 PT"
+  },
+  {
    "at": 1798458240253,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
    "id": "1798416659944-2egvfk-analyst: score",
    "pacific": "Dec 27, 16:10:59 PT"
-  },
-  {
-   "at": 1798416156750,
-   "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
-   "pool": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
-   "symbol": "TESTNET",
-   "name": "TESTNET",
-   "marketCap": 145356.771353827,
-   "liquidity": 26448.5021,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00015015971806791592,
-   "why": "Score 69, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798416156750-DSenzx-analyst: score",
-   "pacific": "Dec 27, 16:02:36 PT"
   }
  ],
  "trades": [
@@ -5025,7 +5025,7 @@
   "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": "analyst: score",
   "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "risk:Cash is under the $10 ticket.",
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "scanner: liquidity",
-  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket.",
+  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "analyst: score",
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "analyst: score",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
   "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
@@ -5051,5 +5051,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798458240253
+ "lastScanAt": 1798458738700
 }
