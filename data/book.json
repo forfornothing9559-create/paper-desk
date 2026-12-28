@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798459239476,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 6157215.76147786,
+   "liquidity": 388409.5145,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0065412681751880735,
+   "why": "Score 62, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798459239476-2j5SaS-analyst: score",
+   "pacific": "Dec 28, 04:00:39 PT"
+  },
+  {
    "at": 1798458738700,
    "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
    "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1798416659944-DSenzx-risk: block",
    "pacific": "Dec 27, 16:10:59 PT"
-  },
-  {
-   "at": 1798416659944,
-   "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-   "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
-   "symbol": "PERC",
-   "name": "PERC",
-   "marketCap": 166270.7005,
-   "liquidity": 30310.9271,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00016907641712935,
-   "why": "Score 61, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
-   "id": "1798416659944-2egvfk-analyst: score",
-   "pacific": "Dec 27, 16:10:59 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -5051,5 +5051,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798458738700
+ "lastScanAt": 1798459239476
 }
