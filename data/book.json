@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798543747011,
+   "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+   "pool": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+   "symbol": "QUANT",
+   "name": "QUANT",
+   "marketCap": 372888.250327759,
+   "liquidity": 43342.1784,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000383367885939911,
+   "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
+   "id": "1798543747011-BVLW7v-risk: block",
+   "pacific": "Dec 29, 03:29:07 PT"
+  },
+  {
    "at": 1798543230063,
    "mint": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
    "pool": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
    "id": "1798496911439-8LfGm2-risk: block",
    "pacific": "Dec 28, 14:28:31 PT"
-  },
-  {
-   "at": 1798496415006,
-   "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-   "pool": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8",
-   "symbol": "LOOKSMAX",
-   "name": "LOOKSMAX",
-   "marketCap": 189602.416084726,
-   "liquidity": 53223.7968,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001982932781549762,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1798496415006-GPzpoX-risk: block",
-   "pacific": "Dec 28, 14:20:15 PT"
   }
  ],
  "trades": [
@@ -5043,7 +5043,8 @@
   "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS": "scanner: market cap",
   "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": "scanner: liquidity",
   "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump": "risk:Cash is under the $10 ticket.",
-  "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": "risk:Cash is under the $10 ticket."
+  "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": "risk:Cash is under the $10 ticket.",
+  "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-29",
@@ -5063,5 +5064,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798543230063
+ "lastScanAt": 1798543747011
 }
