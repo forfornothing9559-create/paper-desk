@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798567799790,
+   "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
+   "pool": "tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q",
+   "symbol": "FUDEL",
+   "name": "FUDEL",
+   "marketCap": 29935.7200990298,
+   "liquidity": 12237.025,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.000030753265896825745,
+   "why": "Liquidity $12.2K is under the $20K floor. No order sent.",
+   "id": "1798567799790-6YyT8u-scanner: liquidity",
+   "pacific": "Dec 29, 10:09:59 PT"
+  },
+  {
    "at": 1798567280532,
    "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
    "pool": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
    "id": "1798521806914-2j5SaS-risk: block",
    "pacific": "Dec 28, 21:23:26 PT"
-  },
-  {
-   "at": 1798521806914,
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "symbol": "Punch",
-   "name": "Punch",
-   "marketCap": 858120.402419557,
-   "liquidity": 216664.4544,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0008584179171317809,
-   "why": "Score 69, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798521806914-NV2RYH-analyst: score",
-   "pacific": "Dec 28, 21:23:26 PT"
   }
  ],
  "trades": [
@@ -5045,7 +5045,8 @@
   "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump": "scanner: liquidity",
   "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": "scanner: liquidity",
   "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": "risk:Cash is under the $10 ticket.",
-  "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": "scanner: liquidity"
+  "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": "scanner: liquidity",
+  "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": "scanner: liquidity"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-29",
@@ -5065,5 +5066,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798567280532
+ "lastScanAt": 1798567799790
 }
