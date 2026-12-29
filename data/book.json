@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798557672502,
+   "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+   "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
+   "symbol": "OBLIT",
+   "name": "OBLIT",
+   "marketCap": 283594.971058841,
+   "liquidity": 45044.208,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00028918811944591996,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1798557672502-6tnF34-risk: block",
+   "pacific": "Dec 29, 07:21:12 PT"
+  },
+  {
    "at": 1798557154483,
    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
    "pool": "Dof7Jc8Ms4tLZyUquoDnZUjzvfCJJcoZ9m8gDH3a2wHZ",
@@ -3186,22 +3202,6 @@
    "why": "Score 64, need 70. Weakest layer: Momentum (already extended). No order sent.",
    "id": "1798511231413-8LfGm2-analyst: score",
    "pacific": "Dec 28, 18:27:11 PT"
-  },
-  {
-   "at": 1798510047456,
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "symbol": "Punch",
-   "name": "Punch",
-   "marketCap": 970628.322885729,
-   "liquidity": 231799.1138,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0009709648435742691,
-   "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798510047456-NV2RYH-analyst: score",
-   "pacific": "Dec 28, 18:07:27 PT"
   }
  ],
  "trades": [
@@ -4952,7 +4952,7 @@
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": "scanner: market cap",
   "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": "scanner: liquidity",
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": "risk:Cash is under the $10 ticket.",
-  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": "analyst: score",
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": "risk:Cash is under the $10 ticket.",
   "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump": "scanner: liquidity",
   "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": "scanner: liquidity",
   "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": "analyst: score",
@@ -5064,5 +5064,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798557154483
+ "lastScanAt": 1798557672502
 }
