@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798577845157,
+   "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+   "pool": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
+   "symbol": "FIDEL",
+   "name": "FIDEL",
+   "marketCap": 68804.2320161571,
+   "liquidity": 19815.1421,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007237425348696733,
+   "why": "Liquidity $19.8K is under the $20K floor. No order sent.",
+   "id": "1798577845157-4DQuaT-scanner: liquidity",
+   "pacific": "Dec 29, 12:57:25 PT"
+  },
+  {
    "at": 1798577345305,
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
    "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
@@ -3186,22 +3202,6 @@
    "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798527350657-GHichs-analyst: score",
    "pacific": "Dec 28, 22:55:50 PT"
-  },
-  {
-   "at": 1798526848723,
-   "mint": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
-   "pool": "AX5TaQPvnkxjZUzpKqLcTtr6MrEj2GFrvKsiPF6xpega",
-   "symbol": "UNRESTRICTED",
-   "name": "UNRESTRICTED",
-   "marketCap": 34783.82189,
-   "liquidity": 12153.8547,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000034783821886264506,
-   "why": "Liquidity $12.2K is under the $20K floor. No order sent.",
-   "id": "1798526848723-J5FdtL-scanner: liquidity",
-   "pacific": "Dec 28, 22:47:28 PT"
   }
  ],
  "trades": [
@@ -5039,7 +5039,7 @@
   "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump": "scanner: liquidity",
   "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump": "scanner: liquidity",
   "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": "scanner: liquidity",
-  "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": "analyst: score",
+  "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": "scanner: liquidity",
   "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS": "scanner: market cap",
   "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": "risk:Cash is under the $10 ticket.",
   "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump": "scanner: liquidity",
@@ -5066,5 +5066,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798577345305
+ "lastScanAt": 1798577845157
 }
