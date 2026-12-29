@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798540725585,
+   "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+   "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm",
+   "symbol": "RUSH",
+   "name": "RUSH",
+   "marketCap": 4176963.53510161,
+   "liquidity": 532794.4189,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 127.63734466887303,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1798540725585-SATqS9-risk: block",
+   "pacific": "Dec 29, 02:38:45 PT"
+  },
+  {
    "at": 1798540225328,
    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
    "pool": "Dof7Jc8Ms4tLZyUquoDnZUjzvfCJJcoZ9m8gDH3a2wHZ",
@@ -3186,22 +3202,6 @@
    "why": "Score 66, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798493398726-9Dhqtq-analyst: score",
    "pacific": "Dec 28, 13:29:58 PT"
-  },
-  {
-   "at": 1798493398726,
-   "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-   "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv",
-   "symbol": "PERC",
-   "name": "PERC",
-   "marketCap": 68249.3260798285,
-   "liquidity": 19624.6039,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00006835108204072074,
-   "why": "Liquidity $19.6K is under the $20K floor. No order sent.",
-   "id": "1798493398726-2egvfk-scanner: liquidity",
-   "pacific": "Dec 28, 13:29:58 PT"
   }
  ],
  "trades": [
@@ -5025,7 +5025,7 @@
   "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": "analyst: score",
   "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": "analyst: score",
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": "scanner: liquidity",
-  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "analyst: score",
+  "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": "risk:Cash is under the $10 ticket.",
   "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": "analyst: score",
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
   "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
@@ -5062,5 +5062,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798540225328
+ "lastScanAt": 1798540725585
 }
