@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798661751512,
+   "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+   "pool": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
+   "symbol": "2028",
+   "name": "2028",
+   "marketCap": 135767.943576842,
+   "liquidity": 29190.9412,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00013851838251087022,
+   "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798661751512-DomJ37-analyst: score",
+   "pacific": "Dec 30, 12:15:51 PT"
+  },
+  {
+   "at": 1798661751512,
+   "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+   "pool": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
+   "symbol": "2027",
+   "name": "2027",
+   "marketCap": 782949.634807225,
+   "liquidity": 80861.3404,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0008175897747278316,
+   "why": "Cash is under the $10 ticket. Score was 83. No order sent.",
+   "id": "1798661751512-8LfGm2-risk: block",
+   "pacific": "Dec 30, 12:15:51 PT"
+  },
+  {
    "at": 1798661254803,
    "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
    "pool": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
@@ -3170,38 +3202,6 @@
    "why": "Score 64, need 70. Weakest layer: Flow (36 buys / 8 sells). No order sent.",
    "id": "1798617652749-Hg5Ja5-analyst: score",
    "pacific": "Dec 30, 00:00:52 PT"
-  },
-  {
-   "at": 1798617652749,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 6680257.4632773,
-   "liquidity": 410464.7848,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.007067484682508572,
-   "why": "Score 53, need 70. Weakest layer: Flow (91 buys / 123 sells). No order sent.",
-   "id": "1798617652749-2j5SaS-analyst: score",
-   "pacific": "Dec 30, 00:00:52 PT"
-  },
-  {
-   "at": 1798617153003,
-   "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-   "pool": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
-   "symbol": "PCT",
-   "name": "PCT",
-   "marketCap": 126508.290150597,
-   "liquidity": 29105.7685,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00012817256376370455,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798617153003-5kaXfQ-risk: block",
-   "pacific": "Dec 29, 23:52:33 PT"
   }
  ],
  "trades": [
@@ -5030,7 +5030,7 @@
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": "risk:Cash is under the $10 ticket.",
   "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": "analyst: score",
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": "analyst: score",
-  "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": "analyst: score",
+  "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": "risk:Cash is under the $10 ticket.",
   "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": "risk:Cash is under the $10 ticket.",
   "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": "risk:Cash is under the $10 ticket.",
   "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": "scanner: market cap",
@@ -5047,7 +5047,7 @@
   "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": "risk:Cash is under the $10 ticket.",
   "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": "scanner: liquidity",
   "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": "scanner: liquidity",
-  "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": "risk:Cash is under the $10 ticket.",
+  "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": "analyst: score",
   "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": "scanner: liquidity",
   "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump": "scanner: liquidity",
   "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": "scanner: liquidity",
@@ -5077,5 +5077,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798661254803
+ "lastScanAt": 1798661751512
 }
