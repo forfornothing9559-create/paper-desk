@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798650235225,
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "symbol": "SOLC",
+   "name": "SOLC",
+   "marketCap": 1159221.62821083,
+   "liquidity": 103251.2165,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.001196598161108953,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1798650235225-9Dhqtq-risk: block",
+   "pacific": "Dec 30, 09:03:55 PT"
+  },
+  {
    "at": 1798649737978,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Liquidity $19.4K is under the $20K floor. No order sent.",
    "id": "1798597988183-DomJ37-scanner: liquidity",
    "pacific": "Dec 29, 18:33:08 PT"
-  },
-  {
-   "at": 1798597489496,
-   "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
-   "pool": "tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q",
-   "symbol": "FUDEL",
-   "name": "FUDEL",
-   "marketCap": 67580.6773991592,
-   "liquidity": 19271.4757,
-   "rule": "scanner: liquidity",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00007017590900180387,
-   "why": "Liquidity $19.3K is under the $20K floor. No order sent.",
-   "id": "1798597489496-6YyT8u-scanner: liquidity",
-   "pacific": "Dec 29, 18:24:49 PT"
   }
  ],
  "trades": [
@@ -4942,7 +4942,7 @@
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "analyst: score",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "analyst: score",
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
   "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "analyst: score",
@@ -5075,5 +5075,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798649737978
+ "lastScanAt": 1798650235225
 }
