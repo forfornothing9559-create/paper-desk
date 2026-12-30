@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798592423777,
+   "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+   "pool": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
+   "symbol": "2028",
+   "name": "2028",
+   "marketCap": 106101.351,
+   "liquidity": 24204.0559,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00010627931894409522,
+   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
+   "id": "1798592423777-DomJ37-risk: block",
+   "pacific": "Dec 29, 17:00:23 PT"
+  },
+  {
+   "at": 1798592423777,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 7791586.18619294,
+   "liquidity": 441394.4517,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.008243232383225404,
+   "why": "Score 65, need 70. Weakest layer: Flow (92 buys / 143 sells). No order sent.",
+   "id": "1798592423777-2j5SaS-analyst: score",
+   "pacific": "Dec 29, 17:00:23 PT"
+  },
+  {
    "at": 1798591904474,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3170,38 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
    "id": "1798540225328-2j5SaS-analyst: score",
    "pacific": "Dec 29, 02:30:25 PT"
-  },
-  {
-   "at": 1798539727882,
-   "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
-   "pool": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
-   "symbol": "GPRO",
-   "name": "GPRO",
-   "marketCap": 186896.850553795,
-   "liquidity": 51461.8746,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0001913756862854217,
-   "why": "Score 67, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798539727882-CUHZfD-analyst: score",
-   "pacific": "Dec 29, 02:22:07 PT"
-  },
-  {
-   "at": 1798539727882,
-   "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
-   "pool": "Dof7Jc8Ms4tLZyUquoDnZUjzvfCJJcoZ9m8gDH3a2wHZ",
-   "symbol": "NIFE",
-   "name": "NIFE",
-   "marketCap": 61567.564845064,
-   "liquidity": 23487.0553,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00006600806533611237,
-   "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
-   "id": "1798539727882-HpLedm-risk: block",
-   "pacific": "Dec 29, 02:22:07 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -5047,7 +5047,7 @@
   "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": "risk:Cash is under the $10 ticket.",
   "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": "scanner: liquidity",
   "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": "analyst: score",
-  "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": "analyst: score"
+  "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-29",
@@ -5067,5 +5067,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798591904474
+ "lastScanAt": 1798592423777
 }
