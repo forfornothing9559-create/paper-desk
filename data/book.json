@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798695301289,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 6795135.6003586,
+   "liquidity": 418561.9812,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.007189021942512563,
+   "why": "Score 62, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
+   "id": "1798695301289-2j5SaS-analyst: score",
+   "pacific": "Dec 30, 21:35:01 PT"
+  },
+  {
    "at": 1798694804945,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Score 65, need 70. Weakest layer: Flow (107 buys / 146 sells). No order sent.",
    "id": "1798653249300-BVLW7v-analyst: score",
    "pacific": "Dec 30, 09:54:09 PT"
-  },
-  {
-   "at": 1798653249300,
-   "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
-   "pool": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
-   "symbol": "Claudinator",
-   "name": "Claudinator",
-   "marketCap": 44065.3312066729,
-   "liquidity": 20106.7568,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00004165952589962256,
-   "why": "Score 68, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798653249300-GGUBQz-analyst: score",
-   "pacific": "Dec 30, 09:54:09 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -5081,5 +5081,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798694804945
+ "lastScanAt": 1798695301289
 }
