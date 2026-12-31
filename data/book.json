@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798691279871,
+   "mint": "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump",
+   "pool": "E4cPVeSHf5c1pbrXuYSHRKrBKybbhyuCSGbEApySz7it",
+   "symbol": "PNN",
+   "name": "PNN",
+   "marketCap": 76115.5019594065,
+   "liquidity": 19316.2691,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00007771676775001738,
+   "why": "Liquidity $19.3K is under the $20K floor. No order sent.",
+   "id": "1798691279871-2ALBRv-scanner: liquidity",
+   "pacific": "Dec 30, 20:27:59 PT"
+  },
+  {
    "at": 1798690781186,
    "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
    "pool": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
@@ -3186,22 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1798650734010-BDuoxk-analyst: score",
    "pacific": "Dec 30, 09:12:14 PT"
-  },
-  {
-   "at": 1798650734010,
-   "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-   "pool": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
-   "symbol": "PCT",
-   "name": "PCT",
-   "marketCap": 178688.000199442,
-   "liquidity": 34850.3714,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00018103887290295053,
-   "why": "Score 61, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798650734010-5kaXfQ-analyst: score",
-   "pacific": "Dec 30, 09:12:14 PT"
   }
  ],
  "trades": [
@@ -5059,7 +5059,7 @@
   "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": "risk:Cash is under the $10 ticket.",
   "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": "risk:Cash is under the $10 ticket.",
   "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": "analyst: score",
-  "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": "risk:Cash is under the $10 ticket.",
+  "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": "scanner: liquidity",
   "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -5080,5 +5080,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798690781186
+ "lastScanAt": 1798691279871
 }
