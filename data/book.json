@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798719426810,
+   "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+   "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+   "symbol": "SIR",
+   "name": "SIR",
+   "marketCap": 380374.814097545,
+   "liquidity": 42932.3537,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00041986751272928095,
+   "why": "Score 52, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798719426810-9D1vMK-analyst: score",
+   "pacific": "Dec 31, 04:17:06 PT"
+  },
+  {
    "at": 1798718894796,
    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
    "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 80. No order sent.",
    "id": "1798664764558-DomJ37-risk: block",
    "pacific": "Dec 30, 13:06:04 PT"
-  },
-  {
-   "at": 1798664764558,
-   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-   "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-   "symbol": "AINN",
-   "name": "AINN",
-   "marketCap": 437169.664611036,
-   "liquidity": 50506.6336,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0004533623075102508,
-   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
-   "id": "1798664764558-kYviW4-risk: block",
-   "pacific": "Dec 30, 13:06:04 PT"
   }
  ],
  "trades": [
@@ -5066,7 +5066,7 @@
   "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": "scanner: liquidity",
   "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": "analyst: score",
   "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": "scanner: liquidity",
-  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "risk:Cash is under the $10 ticket."
+  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "analyst: score"
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-31",
@@ -5086,5 +5086,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798718894796
+ "lastScanAt": 1798719426810
 }
