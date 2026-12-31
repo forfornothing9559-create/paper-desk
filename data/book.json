@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798749402286,
+   "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+   "pool": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
+   "symbol": "SAM",
+   "name": "SAM",
+   "marketCap": 174194.092413107,
+   "liquidity": 30473.9223,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00017392297397703798,
+   "why": "Score 69, need 70. Weakest layer: Momentum (already extended). No order sent.",
+   "id": "1798749402286-EsFhxX-analyst: score",
+   "pacific": "Dec 31, 12:36:42 PT"
+  },
+  {
+   "at": 1798749402286,
+   "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+   "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+   "symbol": "SIR",
+   "name": "SIR",
+   "marketCap": 390622.321409916,
+   "liquidity": 44589.2652,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00039138892194800394,
+   "why": "Cash is under the $10 ticket. Score was 75. No order sent.",
+   "id": "1798749402286-9D1vMK-risk: block",
+   "pacific": "Dec 31, 12:36:42 PT"
+  },
+  {
    "at": 1798748411508,
    "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
    "pool": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
@@ -3170,38 +3202,6 @@
    "why": "Score 60, need 70. Weakest layer: Momentum (falling). No order sent.",
    "id": "1798693283441-4rHDzk-analyst: score",
    "pacific": "Dec 30, 21:01:23 PT"
-  },
-  {
-   "at": 1798692777393,
-   "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-   "pool": "GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D",
-   "symbol": "mimbo",
-   "name": "mimbo",
-   "marketCap": 115082.705416368,
-   "liquidity": 25457.0291,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011869924063857166,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798692777393-4rHDzk-risk: block",
-   "pacific": "Dec 30, 20:52:57 PT"
-  },
-  {
-   "at": 1798692278047,
-   "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-   "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
-   "symbol": "POPCAT",
-   "name": "POPCAT",
-   "marketCap": 31498330.8331794,
-   "liquidity": 2306594.4991,
-   "rule": "scanner: market cap",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.032239041918803266,
-   "why": "Market cap $31.5M is over the $8M ceiling. This desk hunts smaller coins. No order sent.",
-   "id": "1798692278047-7GCihg-scanner: market cap",
-   "pacific": "Dec 30, 20:44:38 PT"
   }
  ],
  "trades": [
@@ -5066,8 +5066,8 @@
   "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": "scanner: liquidity",
   "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": "risk:Cash is under the $10 ticket.",
   "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": "scanner: liquidity",
-  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "analyst: score",
-  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": "risk:Cash is under the $10 ticket.",
+  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "risk:Cash is under the $10 ticket.",
+  "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": "analyst: score",
   "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": "scanner: liquidity"
  },
  "tradesTonight": 0,
@@ -5088,5 +5088,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798748907234
+ "lastScanAt": 1798749402286
 }
