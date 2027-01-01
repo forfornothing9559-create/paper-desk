@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798831386534,
+   "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
+   "pool": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
+   "symbol": "SX3",
+   "name": "SX3",
+   "marketCap": 198554.870216468,
+   "liquidity": 28899.0941,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00019936988657950916,
+   "why": "Cash is under the $10 ticket. Score was 82. No order sent.",
+   "id": "1798831386534-E4LGPw-risk: block",
+   "pacific": "Jan 01, 11:23:06 PT"
+  },
+  {
    "at": 1798830879290,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3186,22 +3202,6 @@
    "why": "Score 59, need 70. Weakest layer: Flow (980 buys / 1402 sells). No order sent.",
    "id": "1798798133840-GsAMBQ-analyst: score",
    "pacific": "Jan 01, 02:08:53 PT"
-  },
-  {
-   "at": 1798798133840,
-   "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-   "pool": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
-   "symbol": "$LEANBOY",
-   "name": "$LEANBOY",
-   "marketCap": 582402.959068631,
-   "liquidity": 61169.6912,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.000601760258720091,
-   "why": "Score 45, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798798133840-5C2PmN-analyst: score",
-   "pacific": "Jan 01, 02:08:53 PT"
   }
  ],
  "trades": [
@@ -5081,7 +5081,7 @@
   "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump": "scanner: market cap",
   "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": "analyst: score",
   "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": "analyst: score",
-  "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": "analyst: score"
+  "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2027-01-01",
@@ -5101,5 +5101,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798830879290
+ "lastScanAt": 1798831386534
 }
