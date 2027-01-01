@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798763776701,
+   "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+   "pool": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
+   "symbol": "$LEANBOY",
+   "name": "$LEANBOY",
+   "marketCap": 674468.659734309,
+   "liquidity": 63885.1115,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0006826591584671061,
+   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
+   "id": "1798763776701-5C2PmN-risk: block",
+   "pacific": "Dec 31, 16:36:16 PT"
+  },
+  {
+   "at": 1798763776701,
+   "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+   "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+   "symbol": "SIR",
+   "name": "SIR",
+   "marketCap": 396589.4270566,
+   "liquidity": 45066.0067,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00041844510890756546,
+   "why": "Score 62, need 70. Weakest layer: Momentum (falling). No order sent.",
+   "id": "1798763776701-9D1vMK-analyst: score",
+   "pacific": "Dec 31, 16:36:16 PT"
+  },
+  {
    "at": 1798763283774,
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 79. No order sent.",
    "id": "1798717379992-9Dhqtq-risk: block",
    "pacific": "Dec 31, 03:42:59 PT"
-  },
-  {
-   "at": 1798717379992,
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "symbol": "Punch",
-   "name": "Punch",
-   "marketCap": 1096174.68358628,
-   "liquidity": 249867.0865,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0010965559852486712,
-   "why": "Score 61, need 70. Weakest layer: Turnover (quiet tape). No order sent.",
-   "id": "1798717379992-NV2RYH-analyst: score",
-   "pacific": "Dec 31, 03:42:59 PT"
-  },
-  {
-   "at": 1798717379992,
-   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-   "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-   "symbol": "AINN",
-   "name": "AINN",
-   "marketCap": 1519763.4974656,
-   "liquidity": 103243.4292,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0015730404381991132,
-   "why": "Score 64, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798717379992-kYviW4-analyst: score",
-   "pacific": "Dec 31, 03:42:59 PT"
   }
  ],
  "trades": [
@@ -5066,11 +5066,11 @@
   "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": "scanner: liquidity",
   "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": "analyst: score",
   "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": "scanner: liquidity",
-  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "risk:Cash is under the $10 ticket.",
+  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "analyst: score",
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": "risk:Cash is under the $10 ticket.",
   "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": "scanner: liquidity",
   "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": "scanner: liquidity",
-  "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": "analyst: score"
+  "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
  "nightKey": "2026-12-31",
@@ -5090,5 +5090,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798763283774
+ "lastScanAt": 1798763776701
 }
