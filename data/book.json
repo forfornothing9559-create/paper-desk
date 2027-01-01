@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798773219423,
+   "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+   "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+   "symbol": "SIR",
+   "name": "SIR",
+   "marketCap": 542509.264327035,
+   "liquidity": 53066.1349,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0005808430814387506,
+   "why": "Score 64, need 70. Weakest layer: Flow (448 buys / 586 sells). No order sent.",
+   "id": "1798773219423-9D1vMK-analyst: score",
+   "pacific": "Dec 31, 19:13:39 PT"
+  },
+  {
    "at": 1798772724547,
    "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
    "pool": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 84. No order sent.",
    "id": "1798724939265-6Hk8DB-risk: block",
    "pacific": "Dec 31, 05:48:59 PT"
-  },
-  {
-   "at": 1798724426529,
-   "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-   "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
-   "symbol": "SIR",
-   "name": "SIR",
-   "marketCap": 427950.105928473,
-   "liquidity": 46611.2399,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00045620709442760997,
-   "why": "Cash is under the $10 ticket. Score was 84. No order sent.",
-   "id": "1798724426529-9D1vMK-risk: block",
-   "pacific": "Dec 31, 05:40:26 PT"
   }
  ],
  "trades": [
@@ -5066,7 +5066,7 @@
   "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": "scanner: liquidity",
   "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": "risk:Cash is under the $10 ticket.",
   "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": "scanner: liquidity",
-  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "risk:Cash is under the $10 ticket.",
+  "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "analyst: score",
   "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": "risk:Cash is under the $10 ticket.",
   "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": "scanner: liquidity",
   "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": "scanner: liquidity",
@@ -5090,5 +5090,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798772724547
+ "lastScanAt": 1798773219423
 }
