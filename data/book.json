@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798796142918,
+   "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+   "pool": "3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn",
+   "symbol": "free",
+   "name": "free",
+   "marketCap": 65225.1376137678,
+   "liquidity": 18504.6052,
+   "rule": "scanner: liquidity",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00006664167925325438,
+   "why": "Liquidity $18.5K is under the $20K floor. No order sent.",
+   "id": "1798796142918-no8XwM-scanner: liquidity",
+   "pacific": "Jan 01, 01:35:42 PT"
+  },
+  {
+   "at": 1798796142918,
+   "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+   "pool": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+   "symbol": "Max",
+   "name": "Max",
+   "marketCap": 2964126.1395003,
+   "liquidity": 159714.5373,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.003025996013822338,
+   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
+   "id": "1798796142918-6n4ev4-risk: block",
+   "pacific": "Jan 01, 01:35:42 PT"
+  },
+  {
    "at": 1798795648329,
    "mint": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
    "pool": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
@@ -3170,38 +3202,6 @@
    "why": "Score 62, need 70. Weakest layer: Flow (433 buys / 560 sells). No order sent.",
    "id": "1798752871517-3dCmpC-analyst: score",
    "pacific": "Dec 31, 13:34:31 PT"
-  },
-  {
-   "at": 1798752375988,
-   "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
-   "pool": "GDYJ7L6dy6PgEfuer8pVN9MumoGMnhHJQzKDbxdD2i3N",
-   "symbol": "GABL",
-   "name": "GABL",
-   "marketCap": 117558.970668317,
-   "liquidity": 23973.0645,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00011970856317679343,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798752375988-HE1eE6-risk: block",
-   "pacific": "Dec 31, 13:26:15 PT"
-  },
-  {
-   "at": 1798752375988,
-   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-   "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-   "symbol": "AINN",
-   "name": "AINN",
-   "marketCap": 1307546.98228747,
-   "liquidity": 96232.8705,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.001360084239292414,
-   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
-   "id": "1798752375988-kYviW4-risk: block",
-   "pacific": "Dec 31, 13:26:15 PT"
   }
  ],
  "trades": [
@@ -5034,7 +5034,7 @@
   "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": "risk:Cash is under the $10 ticket.",
   "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": "risk:Cash is under the $10 ticket.",
   "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": "scanner: market cap",
-  "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": "analyst: score",
+  "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": "risk:Cash is under the $10 ticket.",
   "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": "scanner: liquidity",
   "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump": "scanner: liquidity",
   "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump": "scanner: liquidity",
@@ -5071,7 +5071,7 @@
   "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": "scanner: liquidity",
   "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": "scanner: liquidity",
   "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": "analyst: score",
-  "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": "analyst: score",
+  "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": "scanner: liquidity",
   "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": "scanner: liquidity",
   "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": "analyst: score",
   "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS": "risk:Cash is under the $10 ticket.",
@@ -5095,5 +5095,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798795648329
+ "lastScanAt": 1798796142918
 }
