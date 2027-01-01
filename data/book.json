@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798840880395,
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "symbol": "CLAUDIA",
+   "name": "CLAUDIA",
+   "marketCap": 5214836.39528277,
+   "liquidity": 361161.168,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.005517119246271328,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798840880395-2j5SaS-risk: block",
+   "pacific": "Jan 01, 14:01:20 PT"
+  },
+  {
    "at": 1798840380758,
    "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
    "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 70. No order sent.",
    "id": "1798803612858-NV2RYH-risk: block",
    "pacific": "Jan 01, 03:40:12 PT"
-  },
-  {
-   "at": 1798803612858,
-   "mint": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
-   "pool": "4GcrkeUNJmtVJgUEQ2JSFyxJrPxbCzswMRDc6H11x1fF",
-   "symbol": "SF",
-   "name": "SF",
-   "marketCap": 367341.005767142,
-   "liquidity": 66942.3975,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0003776362981216945,
-   "why": "Score 65, need 70. Weakest layer: Momentum (flat). No order sent.",
-   "id": "1798803612858-Dw6jWC-analyst: score",
-   "pacific": "Jan 01, 03:40:12 PT"
   }
  ],
  "trades": [
@@ -4612,7 +4612,7 @@
  ],
  "priorGap": null,
  "lastSig": {
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "analyst: score",
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "risk:Cash is under the $10 ticket.",
   "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": "risk:Cash is under the $10 ticket.",
   "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": "analyst: score",
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": "analyst: score",
@@ -5102,5 +5102,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798840380758
+ "lastScanAt": 1798840880395
 }
