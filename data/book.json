@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798857852691,
+   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+   "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
+   "symbol": "AINN",
+   "name": "AINN",
+   "marketCap": 996269.415906587,
+   "liquidity": 84843.8892,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0010312029217133584,
+   "why": "Cash is under the $10 ticket. Score was 77. No order sent.",
+   "id": "1798857852691-kYviW4-risk: block",
+   "pacific": "Jan 01, 18:44:12 PT"
+  },
+  {
    "at": 1798857357174,
    "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
    "pool": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
@@ -3186,22 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 72. No order sent.",
    "id": "1798814068646-no8XwM-risk: block",
    "pacific": "Jan 01, 06:34:28 PT"
-  },
-  {
-   "at": 1798813572416,
-   "mint": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
-   "pool": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
-   "symbol": "KINS",
-   "name": "KINS",
-   "marketCap": 1232563.28569771,
-   "liquidity": 143508.8103,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0012440565903807626,
-   "why": "Cash is under the $10 ticket. Score was 76. No order sent.",
-   "id": "1798813572416-Tqj8yF-risk: block",
-   "pacific": "Jan 01, 06:26:12 PT"
   }
  ],
  "trades": [
@@ -5052,7 +5052,7 @@
   "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump": "scanner: liquidity",
   "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": "scanner: liquidity",
   "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump": "scanner: liquidity",
-  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": "analyst: score",
+  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": "risk:Cash is under the $10 ticket.",
   "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump": "scanner: liquidity",
   "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": "scanner: liquidity",
   "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": "risk:Cash is under the $10 ticket.",
@@ -5102,5 +5102,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798857357174
+ "lastScanAt": 1798857852691
 }
