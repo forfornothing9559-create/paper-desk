@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798867796613,
+   "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "symbol": "SOLC",
+   "name": "SOLC",
+   "marketCap": 1119666.63643109,
+   "liquidity": 102397.8183,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.001158575990887785,
+   "why": "Score 66, need 70. Weakest layer: Momentum (flat). No order sent.",
+   "id": "1798867796613-9Dhqtq-analyst: score",
+   "pacific": "Jan 01, 21:29:56 PT"
+  },
+  {
+   "at": 1798867796613,
+   "mint": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
+   "pool": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
+   "symbol": "KINS",
+   "name": "KINS",
+   "marketCap": 2225657.81728803,
+   "liquidity": 191632.4187,
+   "rule": "analyst: score",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0022850006592777454,
+   "why": "Score 62, need 70. Weakest layer: Flow (198 buys / 415 sells). No order sent.",
+   "id": "1798867796613-Tqj8yF-analyst: score",
+   "pacific": "Jan 01, 21:29:56 PT"
+  },
+  {
    "at": 1798867303611,
    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
@@ -3170,38 +3202,6 @@
    "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
    "id": "1798823971228-EsFhxX-risk: block",
    "pacific": "Jan 01, 09:19:31 PT"
-  },
-  {
-   "at": 1798823460690,
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "symbol": "CLAUDIA",
-   "name": "CLAUDIA",
-   "marketCap": 5500767.82893175,
-   "liquidity": 377277.6578,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.005819624961486564,
-   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
-   "id": "1798823460690-2j5SaS-risk: block",
-   "pacific": "Jan 01, 09:11:00 PT"
-  },
-  {
-   "at": 1798823460690,
-   "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
-   "pool": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
-   "symbol": "Opium",
-   "name": "Opium",
-   "marketCap": 249527.05904703,
-   "liquidity": 36234.2404,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0002446761559604157,
-   "why": "Score 34, need 70. Weakest layer: Momentum (chasing a spike). No order sent.",
-   "id": "1798823460690-AfAVzw-analyst: score",
-   "pacific": "Jan 01, 09:11:00 PT"
   }
  ],
  "trades": [
@@ -4942,7 +4942,7 @@
   "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": "analyst: score",
   "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": "analyst: score",
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": "scanner: liquidity",
-  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "risk:Cash is under the $10 ticket.",
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "analyst: score",
   "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": "scanner: liquidity",
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": "scanner: liquidity",
   "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": "analyst: score",
@@ -5073,7 +5073,7 @@
   "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": "analyst: score",
   "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": "scanner: liquidity",
   "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": "scanner: liquidity",
-  "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": "risk:Cash is under the $10 ticket.",
+  "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": "analyst: score",
   "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS": "risk:Cash is under the $10 ticket.",
   "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": "scanner: liquidity",
   "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": "scanner: liquidity",
@@ -5103,5 +5103,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798867303611
+ "lastScanAt": 1798867796613
 }
