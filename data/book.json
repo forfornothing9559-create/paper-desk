@@ -4,6 +4,38 @@
  "watches": [],
  "log": [
   {
+   "at": 1798862820680,
+   "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+   "pool": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
+   "symbol": "Opium",
+   "name": "Opium",
+   "marketCap": 86452.9075866969,
+   "liquidity": 21153.9198,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00008775082472484162,
+   "why": "Cash is under the $10 ticket. Score was 81. No order sent.",
+   "id": "1798862820680-AfAVzw-risk: block",
+   "pacific": "Jan 01, 20:07:00 PT"
+  },
+  {
+   "at": 1798862820680,
+   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "pool": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+   "symbol": "LM",
+   "name": "LM",
+   "marketCap": 128953.860933922,
+   "liquidity": 26203.5576,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.0001288856518383437,
+   "why": "Cash is under the $10 ticket. Score was 73. No order sent.",
+   "id": "1798862820680-H85jjT-risk: block",
+   "pacific": "Jan 01, 20:07:00 PT"
+  },
+  {
    "at": 1798862326189,
    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
    "pool": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
@@ -3170,38 +3202,6 @@
    "why": "Score 69, need 70. Weakest layer: Flow (266 buys / 387 sells). No order sent.",
    "id": "1798819998988-Tqj8yF-analyst: score",
    "pacific": "Jan 01, 08:13:18 PT"
-  },
-  {
-   "at": 1798819998988,
-   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-   "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-   "symbol": "AINN",
-   "name": "AINN",
-   "marketCap": 771345.730925154,
-   "liquidity": 75412.3523,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.0007973118476741732,
-   "why": "Score 63, need 70. Weakest layer: Momentum (falling). No order sent.",
-   "id": "1798819998988-kYviW4-analyst: score",
-   "pacific": "Jan 01, 08:13:18 PT"
-  },
-  {
-   "at": 1798819505407,
-   "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
-   "pool": "J81fjAHABpapDEUAGqxj1PhwZY3vKzR4pR9Ba2svwRBA",
-   "symbol": "MARGARET",
-   "name": "MARGARET",
-   "marketCap": 207465.043281099,
-   "liquidity": 32819.9139,
-   "rule": "risk: block",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00021272001061688135,
-   "why": "Cash is under the $10 ticket. Score was 74. No order sent.",
-   "id": "1798819505407-2Qdssq-risk: block",
-   "pacific": "Jan 01, 08:05:05 PT"
   }
  ],
  "trades": [
@@ -5080,9 +5080,9 @@
   "F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump": "scanner: liquidity",
   "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump": "scanner: market cap",
   "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": "scanner: liquidity",
-  "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": "analyst: score",
+  "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": "risk:Cash is under the $10 ticket.",
   "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": "risk:Cash is under the $10 ticket.",
-  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": "analyst: score",
+  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": "risk:Cash is under the $10 ticket.",
   "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": "risk:Cash is under the $10 ticket."
  },
  "tradesTonight": 0,
@@ -5103,5 +5103,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798862326189
+ "lastScanAt": 1798862820680
 }
