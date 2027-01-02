@@ -4,6 +4,22 @@
  "watches": [],
  "log": [
   {
+   "at": 1798876739829,
+   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "pool": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+   "symbol": "LM",
+   "name": "LM",
+   "marketCap": 129579.573248646,
+   "liquidity": 26532.2017,
+   "rule": "risk: block",
+   "side": "buy",
+   "paperSize": 0,
+   "paperPrice": 0.00012973542283228824,
+   "why": "Cash is under the $10 ticket. Score was 71. No order sent.",
+   "id": "1798876739829-H85jjT-risk: block",
+   "pacific": "Jan 01, 23:58:59 PT"
+  },
+  {
    "at": 1798876241720,
    "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
    "pool": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
@@ -3186,22 +3202,6 @@
    "why": "Score 66, need 70. Weakest layer: Flow (2193 buys / 3111 sells). No order sent.",
    "id": "1798830879290-Tqj8yF-analyst: score",
    "pacific": "Jan 01, 11:14:39 PT"
-  },
-  {
-   "at": 1798830879290,
-   "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
-   "pool": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
-   "symbol": "SX3",
-   "name": "SX3",
-   "marketCap": 204036.388175338,
-   "liquidity": 28898.4177,
-   "rule": "analyst: score",
-   "side": "buy",
-   "paperSize": 0,
-   "paperPrice": 0.00020640261478572548,
-   "why": "Score 60, need 70. Weakest layer: Flow (760 buys / 953 sells). No order sent.",
-   "id": "1798830879290-E4LGPw-analyst: score",
-   "pacific": "Jan 01, 11:14:39 PT"
   }
  ],
  "trades": [
@@ -5082,7 +5082,7 @@
   "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": "scanner: liquidity",
   "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": "risk:Cash is under the $10 ticket.",
   "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": "risk:Cash is under the $10 ticket.",
-  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": "analyst: score",
+  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": "risk:Cash is under the $10 ticket.",
   "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": "risk:Cash is under the $10 ticket.",
   "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump": "scanner: liquidity"
  },
@@ -5104,5 +5104,5 @@
   "ticketUsd": 10
  },
  "locked": true,
- "lastScanAt": 1798876241720
+ "lastScanAt": 1798876739829
 }
